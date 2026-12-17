@@ -1,0 +1,5 @@
+{
+  "name": "HSK Graded Reader",
+  "description": "Interactive Mandarin Chinese graded reading and audio listening library for HSK levels 1 through 6.",
+  "requestFramePermissions": []
+}
