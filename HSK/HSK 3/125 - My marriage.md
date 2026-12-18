@@ -1,8 +1,8 @@
 # My marriage
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/My_marriage_-_3112.mp3)
+🎧 [Audio](125%20-%20My%20marriage.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/My_marriage_-_3112.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/My_marriage_-_3112.mp3"></audio>
+<audio controls src="125%20-%20My%20marriage.mp3"></audio>
 
 Source: https://mandarinbean.com/my-marriage/
 
@@ -12,11 +12,19 @@ Source: https://mandarinbean.com/my-marriage/
 
 Когда мы только поженились, я была обычным врачом, а муж — школьным учителем; наша жизнь текла размеренно: каждое утро мы вместе завтракали, смотрели новости, вместе выходили на работу и были очень счастливы.
 
+When we first got married, I was just an ordinary doctor and my husband was a middle school teacher; every day our life was very regular—every morning after getting up, we ate breakfast together, watched the news, and then headed to work together; life was very happy.
+
 * 普通 (pǔtōng) — обычный (HSK 5)
 * 规律 (guīlǜ) — размеренный, регулярный (HSK 5)
 * 俩 (liǎ) — двое, вдвоём (HSK 4)
 * 早餐 (zǎocān) — завтрак (вне HSK)
 * 幸福 (xìngfú) — счастливый (HSK 4)
+
+* 普通 (pǔtōng) — ordinary (HSK 5)
+* 规律 (guīlǜ) — regular (HSK 5)
+* 俩 (liǎ) — the two (of them) (HSK 4)
+* 早餐 (zǎocān) — breakfast (outside HSK)
+* 幸福 (xìngfú) — happy, fortunate (HSK 4)
 
 ---
 
@@ -24,9 +32,15 @@ Source: https://mandarinbean.com/my-marriage/
 
 Прошло десять лет: теперь он стал директором школы, а я — заведующей отделением в больнице; наши должности росли, работы становилось всё больше — по утрам я его уже не заставала, а когда возвращалась вечером, он уже спал.
 
+Ten years passed; now he is already a school principal, and I have become a department head at the hospital—our positions got higher and higher and our work got busier and busier; every morning after waking up I wouldn't see him, and when I came home at night he was already asleep.
+
 * 成为 (chéngwéi) — становиться (HSK 4)
 * 主任 (zhǔrèn) — заведующий, начальник (HSK 5)
 * 职位 (zhíwèi) — должность (HSK 5)
+
+* 成为 (chéngwéi) — to become (HSK 4)
+* 主任 (zhǔrèn) — director, head (HSK 5)
+* 职位 (zhíwèi) — position, post (HSK 5)
 
 ---
 
@@ -34,8 +48,13 @@ Source: https://mandarinbean.com/my-marriage/
 
 Возможностей поужинать и поговорить вместе оставалось всё меньше, а когда изредка удавалось увидеться, мы уже не знали, о чём говорить.
 
+Our chances to eat together and talk became fewer and fewer, and when we occasionally saw each other, we didn't even know what to say anymore.
+
 * 交流 (jiāoliú) — общаться (HSK 4)
 * 偶尔 (ǒu'ěr) — изредка, порой (HSK 4)
+
+* 交流 (jiāoliú) — to communicate (HSK 4)
+* 偶尔 (ǒu'ěr) — occasionally (HSK 4)
 
 ---
 
@@ -43,11 +62,19 @@ Source: https://mandarinbean.com/my-marriage/
 
 Когда-то я надеялась, что совещаний станет меньше, отдыха больше и мы снова будем часто проводить время вместе, но никто из нас не захотел жертвовать карьерой — и в конце концов нам пришлось развестись.
 
+I once hoped we could have fewer meetings and more rest so we could spend time together often like before, yet neither of us was willing to give up our career, and in the end we had no choice but to divorce.
+
 * 曾经 (céngjīng) — когда-то, прежде (HSK 5)
 * 会议 (huìyì) — совещание, собрание (HSK 4)
 * 放弃 (fàngqì) — отказываться от (HSK 4)
 * 事业 (shìyè) — карьера, дело (HSK 5)
 * 离婚 (líhūn) — развестись (вне HSK)
+
+* 曾经 (céngjīng) — once, previously (HSK 5)
+* 会议 (huìyì) — meeting (HSK 4)
+* 放弃 (fàngqì) — to give up (HSK 4)
+* 事业 (shìyè) — career (HSK 5)
+* 离婚 (líhūn) — to get divorced (outside HSK)
 
 ---
 

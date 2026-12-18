@@ -1,8 +1,8 @@
 # Minor Heat
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Minor_Heat_-_3027.mp3)
+🎧 [Audio](46%20-%20Minor%20Heat.mp3) · [online](https://traffic.libsyn.com/learnchinese/Minor_Heat_-_3027.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Minor_Heat_-_3027.mp3"></audio>
+<audio controls src="46%20-%20Minor%20Heat.mp3"></audio>
 
 Source: https://mandarinbean.com/minor-heat/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/minor-heat/
 
 Сяошу (Малая жара) — одиннадцатый из двадцати четырёх сезонов лунного календаря и пятый сезон лета.
 
+Xiaoshu (Minor Heat) is the eleventh of the 24 lunar solar terms, and also the fifth solar term of summer.
+
 * 小暑 (Xiǎoshǔ) — Малая жара (11-й сезон) (вне HSK)
 * 农历 (nónglì) — лунный календарь (вне HSK)
 * 节气 (jiéqì) — солнечный сезон (вне HSK)
+
+* 小暑 (Xiǎoshǔ) — Minor Heat (11th solar term) (outside HSK)
+* 农历 (nónglì) — lunar calendar (outside HSK)
+* 节气 (jiéqì) — solar term (outside HSK)
 
 ---
 
@@ -22,8 +28,13 @@ Source: https://mandarinbean.com/minor-heat/
 
 Наступление Сяошу знаменует официальное начало разгара лета.
 
+The arrival of Xiaoshu also marks the official beginning of summer.
+
 * 表示 (biǎoshì) — означать, выражать (HSK 4)
 * 正式 (zhèngshì) — официальный (HSK 4)
+
+* 表示 (biǎoshì) — to indicate, to express (HSK 4)
+* 正式 (zhèngshì) — official, formal (HSK 4)
 
 ---
 
@@ -31,7 +42,11 @@ Source: https://mandarinbean.com/minor-heat/
 
 Иероглиф «шу» означает зной, поэтому «Сяошу» — это умеренная жара, когда ещё не наступил самый сильный пекло.
 
+"Shu" means scorching heat, so Xiaoshu means minor heat—not yet overwhelmingly hot.
+
 * 炎热 (yánrè) — знойный, палящий (вне HSK)
+
+* 炎热 (yánrè) — sweltering, scorching (outside HSK)
 
 ---
 
@@ -39,13 +54,19 @@ Source: https://mandarinbean.com/minor-heat/
 
 Обычно Сяошу приходится на 6, 7 или 8 июля.
 
+Xiaoshu usually falls on July 6, July 7, or July 8 each year.
+
 ---
 
 这个节气人们习惯吃饺子。
 
 В этот сезон принято есть пельмени.
 
+During this solar term, people customarily eat dumplings.
+
 * 饺子 (jiǎozi) — пельмени (HSK 4)
+
+* 饺子 (jiǎozi) — dumplings (HSK 4)
 
 ---
 
@@ -53,8 +74,13 @@ Source: https://mandarinbean.com/minor-heat/
 
 На юге Китая в этот период также начинается сезон ливней.
 
+Southern China also enters the torrential rain season during this period.
+
 * 进入 (jìnrù) — вступать, входить (HSK 5)
 * 暴雨 (bàoyǔ) — ливень, проливной дождь (вне HSK)
+
+* 进入 (jìnrù) — to enter (HSK 5)
+* 暴雨 (bàoyǔ) — torrential rain, downpour (outside HSK)
 
 ---
 

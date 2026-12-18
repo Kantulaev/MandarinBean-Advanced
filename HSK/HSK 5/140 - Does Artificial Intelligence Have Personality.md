@@ -1,8 +1,8 @@
 # Does Artificial Intelligence Have Personality?
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5132.mp3)
+🎧 [Audio](140%20-%20Does%20Artificial%20Intelligence%20Have%20Personality.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5132.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5132.mp3"></audio>
+<audio controls src="140%20-%20Does%20Artificial%20Intelligence%20Have%20Personality.mp3"></audio>
 
 Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 Недавно один бывший старший инженер Google заявил, что одна из систем искусственного интеллекта компании обрела личность и способна мыслить и рассуждать, как человек.
 
+Recently a former senior Google engineer claimed that one of the company's AI systems had developed a personality and could think and reason like a human.
+
 * 人格 (réngé) — личность (HSK 6)
 * 推理 (tuīlǐ) — рассуждать, делать логические выводы (HSK 6)
+
+* 人格 (réngé) — personality (HSK 6)
+* 推理 (tuīlǐ) — to reason, to draw logical conclusions (HSK 6)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 Речь идёт о созданном в Google ИИ-проекте LaMDA, предназначенном для разработки чат-ботов — вроде тех всплывающих окон чата на сайтах, которые предлагают пользователям простые услуги.
 
+This was an AI project created by Google called LaMDA, whose function is building chatbots—like the chat boxes that pop up from time to time when you open a website, offering simple services you might need.
+
 * 创建 (chuàngjiàn) — создавать, основывать (вне HSK)
+
+* 创建 (chuàngjiàn) — to create, to set up (outside HSK)
 
 ---
 
@@ -29,7 +38,11 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 В Google стремятся к тому, чтобы такие чат-боты как можно точнее имитировали живой человеческий диалог.
 
+And Google wanted these chatbots to simulate real human conversation as closely as possible.
+
 * 模拟 (mónǐ) — моделировать, имитировать (HSK 6)
+
+* 模拟 (mónǐ) — to simulate, to imitate (HSK 6)
 
 ---
 
@@ -37,11 +50,15 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 По сообщениям, инженер провёл беседу с этим чат-ботом, задав ему серию вопросов, и полученные ответы во всех отношениях оказались весьма любопытными.
 
+Reportedly, the engineer held a conversation with this chatbot, asked a series of questions, and got answers that looked fascinating in every way.
+
 ---
 
 比如，工程师问：你喜欢《悲惨世界》的故事吗？
 
 Например, инженер спросил: «Тебе нравится история „Отверженных“?»
+
+For example, the engineer asked: 'Do you like the story of Les Misérables?'
 
 ---
 
@@ -49,11 +66,15 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 Чат-бот ответил, что ему грустно за одного из персонажей.
 
+The chatbot replied that it felt sad for one of the characters.
+
 ---
 
 它也说自己害怕死亡，害怕被关机，甚至说了自己对幸福和悲伤的理解。
 
 Он также сказал, что боится смерти и выключения, и даже изложил своё понимание счастья и печали.
+
+It also said it was afraid of death and afraid of being turned off, and even spoke about its understanding of happiness and sorrow.
 
 ---
 
@@ -61,8 +82,13 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 Эти ответы оказались куда более глубокими, чем обычно ожидают от чат-бота, что невольно вызывает изумление и даже страх.
 
+These replies were much more advanced than what we thought chatbots were capable of, inevitably making people feel amazed—or even fearful.
+
 * 不免 (bùmiǎn) — невольно, неизбежно (HSK 6)
 * 恐惧 (kǒngjù) — страх, ужас (HSK 6)
+
+* 不免 (bùmiǎn) — cannot help, inevitably (HSK 6)
+* 恐惧 (kǒngjù) — fear, terror (HSK 6)
 
 ---
 
@@ -70,11 +96,15 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 Неужели чат-боты, с которыми мы имеем дело сегодня, действительно обладают личностью?
 
+Do the chatbots we face today have personalities?
+
 ---
 
 谷歌据此也进行了回应：我们人类平时的沟通就会详细地说明主题，而这也是聊天机器人在做的。
 
 В Google прокомментировали это так: «В обычном общении люди подробно раскрывают тему разговора — ровно это же делает и чат-бот».
+
+Google responded accordingly: humans normally elaborate thoroughly on topics when communicating, and that is what the chatbot was doing as well.
 
 ---
 
@@ -82,7 +112,11 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 После бесчисленных проверок компания не нашла никаких признаков наличия личности у искусственного интеллекта.
 
+After countless tests, they found no signs whatsoever of AI developing a personality.
+
 * 迹象 (jìxiàng) — признак, симптом (HSK 6)
+
+* 迹象 (jìxiàng) — sign, indication (HSK 6)
 
 ---
 
@@ -90,8 +124,13 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 При этом Google обвинила инженера в разглашении конфиденциальной информации компании, а сам он возразил, что просто поделился разговором с «коллегой» и никаких секретов не выдавал.
 
+At the same time, Google accused the senior engineer of leaking confidential company information, whereas the engineer said he merely shared a conversation with a colleague and did not leak company secrets.
+
 * 指控 (zhǐkòng) — обвинять, предъявлять обвинение (HSK 6)
 * 泄露 (xièlòu) — разглашать (тайну), допускать утечку (HSK 6)
+
+* 指控 (zhǐkòng) — to accuse, to bring charges (HSK 6)
+* 泄露 (xièlòu) — to divulge (a secret), to leak (HSK 6)
 
 ---
 
@@ -99,11 +138,15 @@ Source: https://mandarinbean.com/does-artificial-intelligence-have-personality/
 
 Ведь одним из вопросов, которые он задал системе, был: «В каком качестве ты хочешь, чтобы я к тебе относился?»
 
+Because one of the questions he asked was: 'In what capacity do you want me to treat you?'
+
 ---
 
 聊天机器人回答说：像对待一名谷歌员工一样。
 
 И чат-бот ответил: «Как к сотруднику Google».
+
+The chatbot replied: 'Like a Google employee.'
 
 ---
 

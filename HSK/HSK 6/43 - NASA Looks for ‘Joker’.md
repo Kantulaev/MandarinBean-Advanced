@@ -1,8 +1,8 @@
 # NASA Looks for ‘Joker’
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/NASA_Looks_for_Joker-6055.mp3)
+🎧 [Audio](43%20-%20NASA%20Looks%20for%20%E2%80%98Joker%E2%80%99.mp3) · [online](https://traffic.libsyn.com/learnchinese/NASA_Looks_for_Joker-6055.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/NASA_Looks_for_Joker-6055.mp3"></audio>
+<audio controls src="43%20-%20NASA%20Looks%20for%20%E2%80%98Joker%E2%80%99.mp3"></audio>
 
 Source: https://mandarinbean.com/nasa-looks-for-joker/
 
@@ -12,14 +12,21 @@ Source: https://mandarinbean.com/nasa-looks-for-joker/
 
 Традиционный образ астронавта — это серьёзный и рассудительный человек с «нужными качествами», которому можно доверить управление аппаратурой стоимостью в миллиарды фунтов.
 
+Traditional astronauts are serious and rational, possessing "the right stuff," and can be trusted to fly equipment worth billions of pounds.
+
 ---
 
 但根据美国航天局(NASA)的研究，任何去往火星的任务都将需要一名"搞笑分子"或"班级小丑"式的人物才能获得成功。
 
 Однако, согласно исследованию NASA, для успеха любой миссии на Марс экипажу понадобится «весельчак» или человек вроде «школьного балагура».
 
+Yet according to NASA research, any mission to Mars will need a "joker" or "class clown" figure to succeed.
+
 * 搞笑 (gǎoxiào) — смешить, комичный (вне HSK)
 * 小丑 (xiǎochǒu) — клоун, шут (вне HSK)
+
+* 搞笑 (gǎoxiào) — hilarious, comical (outside HSK)
+* 小丑 (xiǎochǒu) — clown, jester (outside HSK)
 
 ---
 
@@ -27,8 +34,13 @@ Source: https://mandarinbean.com/nasa-looks-for-joker/
 
 Полёт на Марс займёт два года, и чувство юмора жизненно важно для поддержания боевого духа любого экипажа.
 
+Traveling to Mars takes two years, and a sense of humor is crucial for maintaining morale on any team heading to Mars.
+
 * 耗时 (hàoshí) — занимать время, требовать времени (вне HSK)
 * 士气 (shìqì) — боевой дух, моральный настрой (вне HSK)
+
+* 耗时 (hàoshí) — time-consuming, to take time (outside HSK)
+* 士气 (shìqì) — morale, fighting spirit (outside HSK)
 
 ---
 
@@ -36,7 +48,11 @@ Source: https://mandarinbean.com/nasa-looks-for-joker/
 
 Профессор антропологии Университета Флориды Джеффри Джонсон выступает консультантом программы NASA по имитации космических экспедиций, изучающей, как команды справляются с периодами крайней изоляции.
 
+Jeffrey Johnson, a professor of anthropology at the University of Florida, serves as an advisor to NASA's Human Exploration Research Analog project, which examines how teams cope with periods of extreme isolation.
+
 * 人类学 (rénlèixué) — антропология (вне HSK)
+
+* 人类学 (rénlèixué) — anthropology (outside HSK)
 
 ---
 
@@ -44,13 +60,19 @@ Source: https://mandarinbean.com/nasa-looks-for-joker/
 
 Он отметил: «Команды показывают наилучшие результаты, когда в них есть человек в роли весельчака. Такие люди умеют сплотить всех, сгладить разногласия в напряжённые моменты и по-настоящему поднять дух».
 
+He stated: "Teams perform best when someone in the team plays the role of class clown. These people have the ability to unite everyone, bridge divides when tense situations arise, and genuinely boost morale."
+
 * 弥合 (míhé) — сглаживать, преодолевать (разногласия) (вне HSK)
+
+* 弥合 (míhé) — to bridge, to smooth over (differences) (outside HSK)
 
 ---
 
 但他也补充说："光是轻松搞笑并不足以胜任这份工作。他们还必须是出色的科学家和工程师，能够通过严格的训练项目。"
 
 Однако он добавил: «Одного умения шутить для этой работы недостаточно. Они также должны быть блестящими учёными и инженерами, способными пройти жёсткую программу подготовки».
+
+Yet he also added: "Simply being lighthearted and funny is not enough to qualify for this job. They must also be outstanding scientists and engineers capable of passing rigorous training programs."
 
 ---
 

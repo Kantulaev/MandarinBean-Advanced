@@ -1,8 +1,8 @@
 # New Energy Vehicles and a Green Future
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6158.mp3)
+🎧 [Audio](113%20-%20New%20Energy%20Vehicles%20and%20a%20Green%20Future.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6158.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6158.mp3"></audio>
+<audio controls src="113%20-%20New%20Energy%20Vehicles%20and%20a%20Green%20Future.mp3"></audio>
 
 Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 С наступлением XXI века проблемы глобального потепления и загрязнения окружающей среды становятся всё острее, ставя перед человечеством беспрецедентные вызовы.
 
+Since the start of the 21st century, global warming and environmental pollution have grown increasingly severe, leaving humanity facing unprecedented challenges.
+
 * 前所未有 (qiánsuǒ wèiyǒu) — беспрецедентный (вне HSK)
+
+* 前所未有 (qiánsuǒ wèiyǒu) — unprecedented (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Чтобы защитить Землю, от которой зависит наше существование, страны всего мира активно ищут пути устойчивого развития.
 
+To protect the Earth we depend on for survival, countries around the world are actively seeking paths toward sustainable development.
+
 * 赖以生存 (làiyǐ shēngcún) — опираться на что-то ради выживания (вне HSK)
+
+* 赖以生存 (làiyǐ shēngcún) — to depend on for survival (outside HSK)
 
 ---
 
@@ -28,7 +36,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 В транспортной сфере появление и распространение автомобилей на новых источниках энергии считается эффективным решением для смягчения энергетического кризиса и снижения загрязнения воздуха.
 
+In the field of transportation, the emergence and popularization of new energy vehicles are regarded as an effective solution for easing energy crises and reducing air pollution.
+
 * 新能源 (xīnnéngyuán) — новые источники энергии (вне HSK)
+
+* 新能源 (xīnnéngyuán) — new energy sources (outside HSK)
 
 ---
 
@@ -36,7 +48,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 По сравнению с традиционными автомобилями на ископаемом топливе главное преимущество транспорта на новых источниках энергии — его экологичность.
 
+Compared with traditional fuel vehicles, the biggest advantage of new energy vehicles lies in their eco-friendly characteristics.
+
 * 燃油 (rányóu) — жидкое топливо (бензин/дизель) (вне HSK)
+
+* 燃油 (rányóu) — liquid fuel (gasoline/diesel) (outside HSK)
 
 ---
 
@@ -44,11 +60,15 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Обычные машины при движении выделяют большое количество вредных выхлопных газов, которые нарушают экологический баланс и угрожают здоровью горожан.
 
+Traditional cars emit large amounts of harmful exhaust gases while driving; these gases not only disrupt ecological balance, but also pose a threat to the health of urban residents.
+
 ---
 
 而新能源汽车主要依靠电池提供能量，在运行阶段几乎不产生任何污染。
 
 Автомобили на новых источниках энергии питаются преимущественно от аккумуляторов и во время езды практически не производят выбросов.
+
+New energy vehicles, by contrast, rely primarily on batteries for power and produce virtually no pollution while running.
 
 ---
 
@@ -56,7 +76,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Кроме того, по мере освоения ветровой, солнечной и других видов возобновляемой энергии сами источники питания для такого транспорта становятся всё чище.
 
+At the same time, with the development and utilization of renewable resources such as wind and solar energy, the power sources of new energy vehicles have also become cleaner.
+
 * 可再生 (kězàishēng) — возобновляемый (вне HSK)
+
+* 可再生 (kězàishēng) — renewable (outside HSK)
 
 ---
 
@@ -64,11 +88,15 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Это, без сомнения, вносит огромный вклад в улучшение качества городского воздуха и борьбу с изменением климата.
 
+This has undoubtedly made a huge contribution to improving urban air quality and combating climate change.
+
 ---
 
 尽管新能源汽车有着广阔的发展前景，但在推广的过程中，依然存在一些需要克服的困难。
 
 Несмотря на широкие перспективы развития, при массовом внедрении таких автомобилей всё ещё остаются трудности, которые предстоит преодолеть.
+
+Although new energy vehicles have broad prospects for development, there are still some difficulties to overcome during their promotion.
 
 ---
 
@@ -76,7 +104,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Например, запас хода аккумуляторов пока нуждается в увеличении, и многие покупатели опасаются оказаться в неловкой ситуации с разряженной батареей в дальней дороге.
 
+For example, current battery range still needs improvement, and many consumers worry about running into the awkward situation of insufficient power on long trips.
+
 * 续航能力 (xùháng nénglì) — запас хода, автономность работы батареи (вне HSK)
+
+* 续航能力 (xùháng nénglì) — driving range, battery autonomy (outside HSK)
 
 ---
 
@@ -84,7 +116,11 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Кроме того, зарядная инфраструктура развита ещё недостаточно, особенно в отдалённых сельских районах, где найти зарядную станцию по-прежнему непросто.
 
+In addition, charging infrastructure is not yet well developed; especially in some remote rural areas, finding a charging station remains troublesome.
+
 * 充电站 (chōngdiànzhàn) — зарядная станция (вне HSK)
+
+* 充电站 (chōngdiànzhàn) — charging station (outside HSK)
 
 ---
 
@@ -92,13 +128,19 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Чтобы решить эти задачи, крупные компании и научные институты постоянно наращивают инвестиции в разработки, стремясь совершить прорыв в технологиях батарей и новых материалов и продлить срок службы машин.
 
+To solve these problems, major enterprises and research institutions are continuously stepping up R&D efforts, trying to achieve breakthroughs in battery technology and new material applications to further extend vehicle lifespan.
+
 ---
 
 与此同时，政府也出台了一系列鼓励政策，比如降低购车税费，或者在城市中设立专用的免费停车位，以此来激发大众的消费意愿。
 
 Одновременно государство ввело ряд стимулирующих мер — например, снижение налогов при покупке и выделение специальных бесплатных парковочных мест в городах, — чтобы повысить интерес покупателей.
 
+At the same time, governments have introduced a series of incentive policies, such as reducing vehicle purchase taxes or setting up dedicated free parking spaces in cities, to stimulate public willingness to buy.
+
 * 税费 (shuìfèi) — налоги и сборы (вне HSK)
+
+* 税费 (shuìfèi) — taxes and fees (outside HSK)
 
 ---
 
@@ -106,13 +148,19 @@ Source: https://mandarinbean.com/new-energy-vehicles-and-a-green-future/
 
 Можно предвидеть, что по мере созревания технологий и развития сопутствующей инфраструктуры транспорт на новых источниках энергии неизбежно станет главным трендом будущего.
 
+It is foreseeable that as technology gradually matures and supporting facilities become increasingly complete, new energy vehicles will inevitably become the mainstream trend of future transportation.
+
 * 主流 (zhǔliú) — мейнстрим, главное направление (вне HSK)
+
+* 主流 (zhǔliú) — mainstream (outside HSK)
 
 ---
 
 这不仅是科技发展的必然结果，也是人类追求绿色、和谐生活的共同愿望。
 
 Это не только закономерный итог технологического прогресса, но и общее стремление человечества к экологичной и гармоничной жизни.
+
+This is not only an inevitable result of technological development, but also the shared aspiration of humanity in pursuing a green, harmonious life.
 
 ---
 

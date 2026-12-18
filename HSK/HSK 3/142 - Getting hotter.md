@@ -1,8 +1,8 @@
 # Getting hotter
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3130.mp3)
+🎧 [Audio](142%20-%20Getting%20hotter.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3130.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3130.mp3"></audio>
+<audio controls src="142%20-%20Getting%20hotter.mp3"></audio>
 
 Source: https://mandarinbean.com/getting-hotter/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/getting-hotter/
 
 Нынешнее лето выдалось особенным: и в Китае, и за границей, и на севере, и на юге стоит невыносимая жара и исключительно высокая температура.
 
+This summer is very unusual—from China to abroad, from the north to the south, the weather has been extremely hot and temperatures extraordinarily high.
+
 * 温度 (wēndù) — температура (HSK 4)
+
+* 温度 (wēndù) — temperature (HSK 4)
 
 ---
 
@@ -20,9 +24,15 @@ Source: https://mandarinbean.com/getting-hotter/
 
 Например, в Шанхае летом обычно бывает около тридцати пяти градусов.
 
+In Shanghai, for example, summer is normally around thirty-five degrees.
+
 * 比如 (bǐrú) — например (HSK 4)
 * 度 (dù) — градус (HSK 5)
 * 左右 (zuǒyòu) — около, примерно (HSK 4)
+
+* 比如 (bǐrú) — for example (HSK 4)
+* 度 (dù) — degree (HSK 5)
+* 左右 (zuǒyòu) — about, approximately (HSK 4)
 
 ---
 
@@ -30,7 +40,11 @@ Source: https://mandarinbean.com/getting-hotter/
 
 Но насколько же жарко этим летом?
 
+Yet how hot has this summer been?
+
 * 可是 (kěshì) — но, однако (HSK 4)
+
+* 可是 (kěshì) — but, however (HSK 4)
 
 ---
 
@@ -38,11 +52,15 @@ Source: https://mandarinbean.com/getting-hotter/
 
 В самые знойные дни столбик термометра почти каждый день поднимался выше сорока градусов.
 
+During the hottest stretch, it was over forty degrees almost every day.
+
 ---
 
 大家都说，这是最近二十年最热的夏天。
 
 Все говорят, что это самое жаркое лето за последние двадцать лет.
+
+Everyone says this is the hottest summer in the past twenty years.
 
 ---
 
@@ -50,12 +68,21 @@ Source: https://mandarinbean.com/getting-hotter/
 
 Некоторые эксперты объясняют это изменением климата и разрушением природы: в будущем подобная аномальная погода будет повторяться по всему миру каждый год, и нам пора всерьёз заняться защитой окружающей среды.
 
+Some experts say this is due to climate change and environmental destruction; in the future, the whole world will experience this kind of abnormal weather every year, so we must begin taking environmental protection seriously.
+
 * 专家 (zhuānjiā) — эксперт, специалист (HSK 5)
 * 气候 (qìhòu) — климат (HSK 4)
 * 破坏 (pòhuài) — разрушать (HSK 5)
 * 正常 (zhèngcháng) — нормальный (HSK 4)
 * 重视 (zhòngshì) — придавать важное значение (HSK 5)
 * 保护 (bǎohù) — защищать, охранять (HSK 4)
+
+* 专家 (zhuānjiā) — expert, specialist (HSK 5)
+* 气候 (qìhòu) — climate (HSK 4)
+* 破坏 (pòhuài) — to destroy, to damage (HSK 5)
+* 正常 (zhèngcháng) — normal (HSK 4)
+* 重视 (zhòngshì) — to attach importance to (HSK 5)
+* 保护 (bǎohù) — to protect (HSK 4)
 
 ---
 

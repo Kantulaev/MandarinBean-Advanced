@@ -1,8 +1,8 @@
 # Signature
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/2082.mp3)
+🎧 [Audio](50%20-%20Signature.mp3) · [online](https://traffic.libsyn.com/learnchinese/2082.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/2082.mp3"></audio>
+<audio controls src="50%20-%20Signature.mp3"></audio>
 
 Source: https://mandarinbean.com/signature-story/
 
@@ -12,11 +12,19 @@ Source: https://mandarinbean.com/signature-story/
 
 Однажды после контрольной по математике учитель велел всем прийти домой и попросить родителей расписаться на экзаменационном листе.
 
+One day, after a math exam, the teacher required everyone to go home and have their parents sign the test paper.
+
 * 数学 (shùxué) — математика (HSK 3)
 * 要求 (yāoqiú) — требовать (HSK 3)
 * 自己 (zìjǐ) — свой (HSK 3)
 * 试卷 (shìjuàn) — экзаменационный лист, контрольная (HSK 5)
 * 签名 (qiānmíng) — расписаться, поставить подпись (HSK 5)
+
+* 数学 (shùxué) — mathematics (HSK 3)
+* 要求 (yāoqiú) — to demand, to ask (HSK 3)
+* 自己 (zìjǐ) — one's own (HSK 3)
+* 试卷 (shìjuàn) — exam paper, test (HSK 5)
+* 签名 (qiānmíng) — to sign one's name (HSK 5)
 
 ---
 
@@ -24,7 +32,11 @@ Source: https://mandarinbean.com/signature-story/
 
 Сяомин написал контрольную не слишком хорошо и не хотел, чтобы родители увидели его оценку.
 
+Xiaoming hadn’t done very well and didn’t want his parents to see his grade.
+
 * 成绩 (chéngjì) — оценка, результат (HSK 3)
+
+* 成绩 (chéngjì) — grade, score (HSK 3)
 
 ---
 
@@ -32,8 +44,13 @@ Source: https://mandarinbean.com/signature-story/
 
 Поэтому он сказал папе: «Папочка, а ты умеешь написать своё имя на бумаге с закрытыми глазами?»
 
+So he said to his dad, “Dear Dad, can you write your name on paper with your eyes closed?”
+
 * 闭 (bì) — закрывать (глаза, рот) (HSK 5)
 * 纸 (zhǐ) — бумага (HSK 4)
+
+* 闭 (bì) — to close (eyes, mouth) (HSK 5)
+* 纸 (zhǐ) — paper (HSK 4)
 
 ---
 
@@ -41,8 +58,13 @@ Source: https://mandarinbean.com/signature-story/
 
 Папа ответил: «Конечно умею, это же очень легко».
 
+Dad replied, “Of course I can, that’s super easy.”
+
 * 当然 (dāngrán) — конечно (HSK 3)
 * 容易 (róngyì) — лёгкий, простой (HSK 3)
+
+* 当然 (dāngrán) — of course (HSK 3)
+* 容易 (róngyì) — easy, simple (HSK 3)
 
 ---
 
@@ -50,8 +72,13 @@ Source: https://mandarinbean.com/signature-story/
 
 Сын продолжил: «Тогда, папа, закрой глаза и напиши своё имя вот на этой контрольной».
 
+The son continued, “Dad, please close your eyes and sign your name on this test paper.”
+
 * 接着 (jiēzhe) — продолжая, затем (HSK 5)
 * 张 (zhāng) — счётное слово для листов (HSK 3)
+
+* 接着 (jiēzhe) — continuing, then (HSK 5)
+* 张 (zhāng) — measure word for sheets (HSK 3)
 
 ---
 

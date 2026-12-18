@@ -1,8 +1,8 @@
 # Traveler Xu Xiake
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6136.mp3)
+🎧 [Audio](146%20-%20Traveler%20Xu%20Xiake.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6136.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6136.mp3"></audio>
+<audio controls src="146%20-%20Traveler%20Xu%20Xiake.mp3"></audio>
 
 Source: https://mandarinbean.com/traveler-xu-xiake/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Сюй Сякэ — знаменитый китайский путешественник и литератор династии Мин, автор «Дневников путешествий Сюй Сякэ».
 
+Xu Xiake was a famous traveler and writer of China's Ming Dynasty, and also the author of "The Travels of Xu Xiake."
+
 * 游记 (yóujì) — путевые заметки (вне HSK)
+
+* 游记 (yóujì) — travelogue, travel notes (outside HSK)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Он родился в 1587 году, с детства отличался острым умом, но не питал интереса к традиционным императорским экзаменам и чиновничьей карьере.
 
+Born in 1587, he was bright from childhood yet uninterested in the traditional imperial examination path to officialdom.
+
 * 科举 (kējǔ) — система императорских экзаменов (вне HSK)
 * 仕途 (shìtú) — чиновничья карьера (вне HSK)
+
+* 科举 (kējǔ) — imperial examination system (outside HSK)
+* 仕途 (shìtú) — official career (outside HSK)
 
 ---
 
@@ -29,7 +38,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Он любил читать книги по географии и особенно восхищался древними странниками, объехавшими все стороны света.
 
+He loved reading geography books and especially admired ancient travelers who wandered far and wide.
+
 * 游历 (yóulì) — странствовать, путешествовать с познавательной целью (вне HSK)
+
+* 游历 (yóulì) — to travel around for study and exploration (outside HSK)
 
 ---
 
@@ -37,13 +50,19 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 С мыслью «мир так велик, я хочу его увидеть» Сюй Сякэ вступил на путь странствий и стал одним из первых в истории Китая великих путешественников, систематически исследовавших физическую географию.
 
+Carrying the thought that "the world is so big, I want to go see it," Xu Xiake began his life of travel and became one of the earliest great travelers in Chinese history to systematically investigate physical geography.
+
 ---
 
 徐霞客二十多岁时便开始游历名山大川，足迹遍布大半个中国。
 
 Уже в возрасте двадцати с лишним лет Сюй Сякэ начал обходить знаменитые горы и великие реки, исходив более половины Китая.
 
+Xu Xiake began traveling to famous mountains and great rivers in his twenties, leaving footprints across more than half of China.
+
 * 名山大川 (míngshān dàchuān) — знаменитые горы и великие реки (вне HSK)
+
+* 名山大川 (míngshān dàchuān) — famous mountains and great rivers (outside HSK)
 
 ---
 
@@ -51,7 +70,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Его привлекали не просто живописные виды — особую страсть он питал к дикой, причудливой и труднодоступной природе.
 
+He was not only interested in beautiful scenery, but held a special fondness for dramatic and treacherous nature.
+
 * 情有独钟 (qíngyǒu dúzhōng) — питать особую страсть/привязанность (вне HSK)
+
+* 情有独钟 (qíngyǒu dúzhōng) — to have a special fondness/passion for (outside HSK)
 
 ---
 
@@ -59,7 +82,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Более чем за тридцать лет он исследовал горы Тяньтайшань, Яньданшань, Хуаншань, Лушань, Уишань и многие другие вершины, спускался в десятки карстовых пещер и гротов и вёл подробнейшие записи наблюдений.
 
+Over more than thirty years, he surveyed numerous famous mountains including Mount Tiantai, Mount Yandang, Mount Huangshan, Mount Lu, and Mount Wuyi, and also ventured deep into many karst caves and caverns, writing detailed observations and records.
+
 * 溶洞 (róngdòng) — карстовая пещера (вне HSK)
+
+* 溶洞 (róngdòng) — karst cave (outside HSK)
 
 ---
 
@@ -67,8 +94,13 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Например, исследуя горы Хуаншань, он открыл, что они служат водоразделом между бассейнами рек Янцзы и Цяньтанцзян, и установил, что пик Лотоса (Ляньхуафэн) — высочайшая вершина Хуаншань.
 
+For example, while visiting Mount Huangshan, he discovered that Huangshan is the watershed between the Yangtze River system and the Qiantang River system, and determined that Lotus Peak is Huangshan's highest peak.
+
 * 水系 (shuǐxì) — речная система, водный бассейн (вне HSK)
 * 分水岭 (fēnshuǐlǐng) — водораздел (вне HSK)
+
+* 水系 (shuǐxì) — river system, water basin (outside HSK)
+* 分水岭 (fēnshuǐlǐng) — watershed, divide (outside HSK)
 
 ---
 
@@ -76,7 +108,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Его изыскания отличались не только исключительной наблюдательностью, но и подлинно научным духом, подарив потомкам бесценные материалы по географии и гидрологии.
 
+His surveys not only demonstrated keen powers of observation, but also embodied a scientific spirit, providing valuable materials for later generations studying geography and hydrology.
+
 * 水文 (shuǐwén) — гидрология (вне HSK)
+
+* 水文 (shuǐwén) — hydrology (outside HSK)
 
 ---
 
@@ -84,11 +120,15 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Путевые дневники Сюй Сякэ впоследствии были собраны в труд «Дневники путешествий Сюй Сякэ».
 
+Xu Xiake's travel diaries were later compiled into "The Travels of Xu Xiake."
+
 ---
 
 这部作品不仅是文学著作，更是一部包含文化、经济、地理等知识的科学著作。
 
 Это произведение — не только памятник литературы, но и научный труд, охватывающий сведения о культуре, экономике и географии.
+
+This work is not only a literary masterpiece, but also a scientific work encompassing culture, economy, geography, and other fields of knowledge.
 
 ---
 
@@ -96,7 +136,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 В книге описано множество природных чудес, а также запечатлено его несгибаемое упорство перед лицом суровой погоды и тяжелейших условий.
 
+The book describes many natural wonders and also records his perseverance in the face of harsh weather and difficult environments.
+
 * 坚韧 (jiānrèn) — стойкий, несгибаемый (вне HSK)
+
+* 坚韧 (jiānrèn) — resilient, unyielding (outside HSK)
 
 ---
 
@@ -104,7 +148,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Он писал: «Самые диковинные и величественные виды мира всегда скрываются в опасных и труднодоступных местах», — в этих словах проявился его бесстрашный дух первооткрывателя.
 
+He once said, "The most extraordinary and magnificent sights in the world are often found in perilous places," showing his fearless character and courage to explore.
+
 * 瑰丽 (guīlì) — великолепный, поразительно красивый (вне HSK)
+
+* 瑰丽 (guīlì) — magnificent, stunningly beautiful (outside HSK)
 
 ---
 
@@ -112,11 +160,15 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Сюй Сякэ почитается как символ традиционной культуры и единения с духом природы.
 
+Xu Xiake is regarded as a symbol of traditional culture and the spirit of nature.
+
 ---
 
 他的旅行精神和求真态度激励了无数人探索未知的世界。
 
 Его страсть к странствиям и стремление к истине вдохновили бесчисленное множество людей на познание неизведанного мира.
+
+His spirit of travel and truth-seeking attitude have inspired countless people to explore the unknown world.
 
 ---
 
@@ -124,11 +176,15 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Именно в память о нём был учреждён «День туризма Китая», призывающий людей быть ближе к природе и любить жизнь.
 
+"China Tourism Day" was established to commemorate him and encourage people to get close to nature and love life.
+
 ---
 
 他的《徐霞客游记》也成为珍贵的文化遗产，让后人从中感受到中华传统文化的魅力和智慧。
 
 А его «Дневники путешествий» стали драгоценным культурным наследием, позволяющим потомкам ощутить очарование и мудрость традиционной китайской культуры.
+
+His "The Travels of Xu Xiake" has also become a precious cultural heritage, letting later generations feel the charm and wisdom of traditional Chinese culture.
 
 ---
 
@@ -136,11 +192,15 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Вся жизнь Сюй Сякэ была наполнена поисками и открытиями.
 
+Xu Xiake's life was one filled with exploration and discovery.
+
 ---
 
 他不仅留下了精彩的旅行故事，也让我们学会如何用热爱与坚持面对人生。
 
 Он оставил нам не только увлекательные рассказы о странствиях, но и пример того, как идти по жизни со страстью и настойчивостью.
+
+He not only left behind wonderful travel stories, but also taught us how to face life with passion and perseverance.
 
 ---
 
@@ -148,7 +208,11 @@ Source: https://mandarinbean.com/traveler-xu-xiake/
 
 Как он сам писал, «дойти туда, куда не ступала нога других, и познать то, чего никто не знал»: его дневники прозвали «удивительной книгой веков», а сам он по праву носит титул «необыкновенного человека всех времён».
 
+Just as he wrote, "Reach where others have not reached; explore what others have not known," his travelogue is praised as "an extraordinary book for the ages," and he fully deserves the title of "an extraordinary figure for the ages."
+
 * 千古 (qiāngǔ) — в веках, на все времена (вне HSK)
+
+* 千古 (qiāngǔ) — through the ages, for all time (outside HSK)
 
 ---
 

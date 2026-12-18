@@ -1,8 +1,8 @@
 # Bad quality
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Bad_quality_-_5086.mp3)
+🎧 [Audio](98%20-%20Bad%20quality.mp3) · [online](https://traffic.libsyn.com/learnchinese/Bad_quality_-_5086.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Bad_quality_-_5086.mp3"></audio>
+<audio controls src="98%20-%20Bad%20quality.mp3"></audio>
 
 Source: https://mandarinbean.com/bad-quality/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/bad-quality/
 
 Никто из нас не любит дурные качества, но есть три «плохих» качества, которые могут оказаться тебе полезны.
 
+None of us likes bad qualities, yet there are three bad qualities that may actually help you.
+
 * 品质 (pǐnzhì) — качество (характера) (HSK 6)
+
+* 品质 (pǐnzhì) — quality (of character) (HSK 6)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/bad-quality/
 
 Первое — эгоизм. Все мы привыкли считать эгоизм жадным, бессердечным и дурным качеством.
 
+First, selfishness. We all think selfishness is a greedy and heartless trait, not a good quality.
+
 * 贪婪 (tānlán) — жадный, алчный (HSK 6)
 * 无情 (wúqíng) — бессердечный, безжалостный (вне HSK)
+
+* 贪婪 (tānlán) — greedy, avaricious (HSK 6)
+* 无情 (wúqíng) — heartless, ruthless (outside HSK)
 
 ---
 
@@ -29,11 +38,15 @@ Source: https://mandarinbean.com/bad-quality/
 
 Но на самом деле, уделяя первоочередное внимание собственным делам, ты не только становишься сильнее, но и получаешь возможность лучше помогать другим.
 
+In reality, however, prioritizing your own affairs will not only make you stronger, but also allow you to help others better.
+
 ---
 
 自私和帮助别人也并不矛盾。
 
 Здоровый эгоизм и помощь окружающим вовсе не противоречат друг другу.
+
+Selfishness and helping others are not contradictory either.
 
 ---
 
@@ -41,7 +54,11 @@ Source: https://mandarinbean.com/bad-quality/
 
 Второе — лень. Позволяя себе лениться в малозначительных делах, ты экономишь массу времени и избавляешься от лишнего стресса.
 
+Second, laziness. Being lazy about trivial matters will save you a lot of time and reduce unnecessary stress.
+
 * 无关紧要 (wúguān jǐnyào) — несущественный, не имеющий значения (вне HSK)
+
+* 无关紧要 (wúguān jǐnyào) — trivial, inconsequential (outside HSK)
 
 ---
 
@@ -49,13 +66,19 @@ Source: https://mandarinbean.com/bad-quality/
 
 Сделать как можно больше дел — не лучший выбор; лучший выбор — выполнить самые важные дела.
 
+Getting the most things done is not the best choice—getting the most important things done is the best choice.
+
 ---
 
 它能最大限度地提升你的生活。
 
 Это способно максимально улучшить качество твоей жизни.
 
+It can elevate your life to the greatest extent.
+
 * 提升 (tíshēng) — повышать, улучшать (HSK 6)
+
+* 提升 (tíshēng) — to elevate, to improve (HSK 6)
 
 ---
 
@@ -63,13 +86,19 @@ Source: https://mandarinbean.com/bad-quality/
 
 Чтобы жить разумно и гармонично, постарайся использовать плюсы лени и не трать колоссальных усилий на то, в чём нет необходимости.
 
+To live both smartly and in balance, make good use of the advantages of laziness and avoid putting in huge unnecessary effort.
+
 ---
 
 第三，冷酷无情多一点恰当的冷酷对我非常有帮助。
 
 Третье — хладнокровная жёсткость. Немного уместной твёрдости и беспристрастности очень помогает.
 
+Third, ruthlessness. A bit of appropriate ruthlessness has been very helpful to me.
+
 * 冷酷 (lěngkù) — холодный, жёсткий, безжалостный (HSK 6)
+
+* 冷酷 (lěngkù) — cold, harsh, ruthless (HSK 6)
 
 ---
 
@@ -77,13 +106,19 @@ Source: https://mandarinbean.com/bad-quality/
 
 Порой приходится принимать тяжёлые решения или отказываться от того, с чем не хочется расставаться, иначе ты не сможешь высвободить необходимые время и силы.
 
+Sometimes you must make harder decisions for yourself or give up things you don't want to give up; otherwise you won't free up the time and energy you need.
+
 * 腾出 (téngchū) — освободить (время, место) (вне HSK)
+
+* 腾出 (téngchū) — to free up (time, space) (outside HSK)
 
 ---
 
 你是自己生活的主人。
 
 Ты сам хозяин своей жизни.
+
+You are the master of your own life.
 
 ---
 

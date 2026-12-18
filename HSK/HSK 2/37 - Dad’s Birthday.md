@@ -1,8 +1,8 @@
 # Dad’s Birthday
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Dads_Birthday-2050.mp3)
+🎧 [Audio](37%20-%20Dad%E2%80%99s%20Birthday.mp3) · [online](https://traffic.libsyn.com/learnchinese/Dads_Birthday-2050.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Dads_Birthday-2050.mp3"></audio>
+<audio controls src="37%20-%20Dad%E2%80%99s%20Birthday.mp3"></audio>
 
 Source: https://mandarinbean.com/dads-birthday/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/dads-birthday/
 
 Вернувшись домой, папа радостно сказал пятилетнему сыну: «Сегодня мой день рождения, мы будем есть торт».
 
+After coming home, Dad happily said to his five-year-old son, “Today is my birthday—we’re eating cake today.”
+
 * 地 (de) — служебная частица для наречий (HSK 3)
 * 蛋糕 (dàngāo) — торт (HSK 3)
+
+* 地 (de) — adverbial particle (HSK 3)
+* 蛋糕 (dàngāo) — cake (HSK 3)
 
 ---
 
@@ -21,14 +26,21 @@ Source: https://mandarinbean.com/dads-birthday/
 
 Сын спросил: «А что значит “день рождения”?»
 
+The son asked, “What does ‘birthday’ mean?”
+
 ---
 
 爸爸回答:"生日就是出生的日子。”
 
 Папа ответил: «День рождения — это день, когда человек родился».
 
+Dad replied, “A birthday is the day you were born.”
+
 * 出生 (chūshēng) — родиться (HSK 4)
 * 日子 (rìzi) — день, дата (HSK 5)
+
+* 出生 (chūshēng) — to be born (HSK 4)
+* 日子 (rìzi) — day, date (HSK 5)
 
 ---
 
@@ -36,11 +48,19 @@ Source: https://mandarinbean.com/dads-birthday/
 
 Услышав это, сын очень удивился и спросил: «Папа, если сегодня день, когда ты родился, как же ты так сразу вырос таким большим?»
 
+Hearing this, the son felt very puzzled and asked, “Dad, today is the day you were born—then how did you grow so big right away!”
+
 * 感到 (gǎndào) — чувствовать (HSK 4)
 * 奇怪 (qíguài) — странный (HSK 3)
 * 马上 (mǎshàng) — сразу же (HSK 3)
 * 这么 (zhème) — такой, настолько (HSK 3)
 * 呀 (ya) — восклицательная частица (HSK 4)
+
+* 感到 (gǎndào) — to feel (HSK 4)
+* 奇怪 (qíguài) — strange (HSK 3)
+* 马上 (mǎshàng) — right away (HSK 3)
+* 这么 (zhème) — so, such (HSK 3)
+* 呀 (ya) — exclamatory particle (HSK 4)
 
 ---
 
@@ -48,7 +68,11 @@ Source: https://mandarinbean.com/dads-birthday/
 
 Папа со смехом ответил: «Глупыш, папа родился в этот день тридцать лет назад!»
 
+Dad laughed and replied, “Silly boy, Dad was born thirty years ago today!”
+
 * 傻 (shǎ) — глупый, глупыш (HSK 5)
+
+* 傻 (shǎ) — silly, foolish (HSK 5)
 
 ---
 

@@ -1,8 +1,8 @@
 # Belly Fat Bad for Brain
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Belly_Fat_Bad_for_Brain-6045.mp3)
+🎧 [Audio](34%20-%20Belly%20Fat%20Bad%20for%20Brain.mp3) · [online](https://traffic.libsyn.com/learnchinese/Belly_Fat_Bad_for_Brain-6045.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Belly_Fat_Bad_for_Brain-6045.mp3"></audio>
+<audio controls src="34%20-%20Belly%20Fat%20Bad%20for%20Brain.mp3"></audio>
 
 Source: https://mandarinbean.com/belly-fat-bad-for-brain/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/belly-fat-bad-for-brain/
 
 Долгое время считалось, что ожирение в области живота крайне вредно для сердца, но теперь новое исследование доказало, что оно может вредить и мозгу.
 
+People have long believed that abdominal obesity is very harmful to heart health, yet a new study now proves that abdominal obesity may also be harmful to the human brain.
+
 * 腹部 (fùbù) — область живота, брюшной отдел (вне HSK)
+
+* 腹部 (fùbù) — abdomen, abdominal region (outside HSK)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/belly-fat-bad-for-brain/
 
 Это британское исследование показало, что по сравнению с людьми со здоровым весом у людей с ожирением и высоким соотношением талии и бёдер (показатель абдоминального ожирения) средний объём мозга несколько меньше.
 
+This UK study found that compared with people of healthy weight, people who are obese and have a high waist-to-hip ratio (a measure of abdominal obesity) have a slightly smaller brain volume on average.
+
 * 腰臀比 (yāotúnbǐ) — соотношение обхвата талии и бёдер (вне HSK)
 * 脑容量 (nǎoróngliàng) — объём мозга (вне HSK)
+
+* 腰臀比 (yāotúnbǐ) — waist-to-hip ratio (outside HSK)
+* 脑容量 (nǎoróngliàng) — brain volume (outside HSK)
 
 ---
 
@@ -29,8 +38,13 @@ Source: https://mandarinbean.com/belly-fat-bad-for-brain/
 
 Если говорить точнее, абдоминальное ожирение связано с меньшим объёмом серого вещества — мозговой ткани, содержащей нервные клетки.
 
+More precisely, abdominal obesity is linked to lower gray matter volume—gray matter is the brain tissue that contains nerve cells.
+
 * 脑灰质 (nǎohuīzhì) — серое вещество мозга (вне HSK)
 * 神经细胞 (shénjīng xìbāo) — нервная клетка, нейрон (вне HSK)
+
+* 脑灰质 (nǎohuīzhì) — gray matter of the brain (outside HSK)
+* 神经细胞 (shénjīng xìbāo) — nerve cell, neuron (outside HSK)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/belly-fat-bad-for-brain/
 
 Ведущий автор доклада профессор Марк Хамер указал в заявлении, что меньший объём мозга связан с повышенным риском ухудшения памяти и деменции.
 
+Professor Mark Hamer, lead author of the study report, noted in a statement that smaller brain volume is associated with memory decline and an increased risk of dementia.
+
 * 痴呆 (chīdāi) — деменция, слабоумие (вне HSK)
+
+* 痴呆 (chīdāi) — dementia (outside HSK)
 
 ---
 
@@ -46,14 +64,21 @@ Source: https://mandarinbean.com/belly-fat-bad-for-brain/
 
 Висцеральный жир скапливается глубоко в брюшной полости; прежние работы тоже отмечали связь между жиром на животе или высоким соотношением талии и бёдер и уменьшением объёма мозга, но те исследования были небольшими и не учитывали совокупного влияния индекса массы тела и соотношения талии и бёдер.
 
+Abdominal fat is fat stored deep inside the abdominal cavity; previous studies had also found links between abdominal fat or high waist-to-hip ratios and smaller brain volume, but those studies were small and did not consider the combined effects of body mass index and waist-to-hip ratio.
+
 * 腹腔 (fùqiāng) — брюшная полость (вне HSK)
 * 身体质量指数 (shēntǐ zhìliàng zhǐshù) — индекс массы тела (ИМТ) (вне HSK)
+
+* 腹腔 (fùqiāng) — abdominal cavity (outside HSK)
+* 身体质量指数 (shēntǐ zhìliàng zhǐshù) — body mass index (BMI) (outside HSK)
 
 ---
 
 在这项新研究中，研究人员测量了9600多名参与者的身体质量指数、腰臀比和他们的脑容量，这一发现依旧成立。
 
 В новом исследовании учёные измерили ИМТ, соотношение талии и бёдер и объём мозга более чем у 9600 участников, и эта закономерность полностью подтвердилась.
+
+In this new study, researchers measured the BMI, waist-to-hip ratio, and brain volume of over 9,600 participants, and the finding still held true.
 
 ---
 

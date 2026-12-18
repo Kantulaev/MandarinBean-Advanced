@@ -1,8 +1,8 @@
 # Popular training class
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Popular_training_class_-_5030.mp3)
+🎧 [Audio](11%20-%20Popular%20training%20class.mp3) · [online](https://traffic.libsyn.com/learnchinese/Popular_training_class_-_5030.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Popular_training_class_-_5030.mp3"></audio>
+<audio controls src="11%20-%20Popular%20training%20class.mp3"></audio>
 
 Source: https://mandarinbean.com/popular-training-class/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/popular-training-class/
 
 Сейчас в Шанхае появилось множество подготовительных курсов, часть из которых создана специально для перехода из детского сада в начальную школу.
 
+Nowadays many training classes have appeared in Shanghai, and some are opened specifically for transitioning from kindergarten to primary school.
+
 * 开设 (kāishè) — открыть (курсы, отделение) (вне HSK)
+
+* 开设 (kāishè) — to offer, to open (courses, a branch) (outside HSK)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/popular-training-class/
 
 Дети выполняют задания на планшетах и репетируют вступительное собеседование в школу, отвечая на вопросы учителя; самому младшему в группе всего два с половиной года.
 
+Children hold tablet computers to do exercises and simulate kindergarten-to-primary-school interviews by answering teachers' questions. The youngest child in the class is only two and a half years old.
+
 * 平板电脑 (píngbǎn diànnǎo) — планшет (вне HSK)
 * 模拟 (mónǐ) — моделировать, имитировать (HSK 6)
+
+* 平板电脑 (píngbǎn diànnǎo) — tablet computer (outside HSK)
+* 模拟 (mónǐ) — to simulate, to imitate (HSK 6)
 
 ---
 
@@ -29,14 +38,21 @@ Source: https://mandarinbean.com/popular-training-class/
 
 По требованиям курсов, до выпуска из детсада ребёнок должен выучить 3000 иероглифов, счёт в пределах ста, простые английские диалоги, а также освоить базовый пиньинь.
 
+According to the training class requirements, children before graduating from kindergarten need to master 3,000 Chinese characters, math within 100, and simple English dialogues, and on top of that, basically master Chinese pinyin.
+
 ---
 
 虽然现在大多数小学都已经实现就近入学，但是这种培训班还是很火爆。
 
 Хотя сейчас большинство начальных школ уже перешло на приём по месту жительства, такие курсы по-прежнему пользуются огромным спросом.
 
+Although most primary schools now implement neighborhood enrollment, such training classes are still booming.
+
 * 就近 (jiùjìn) — поблизости, по месту жительства (вне HSK)
 * 火爆 (huǒbào) — невероятно популярный, востребованный (вне HSK)
+
+* 就近 (jiùjìn) — nearby, near one's home (outside HSK)
+* 火爆 (huǒbào) — incredibly popular, in high demand (outside HSK)
 
 ---
 
@@ -44,7 +60,11 @@ Source: https://mandarinbean.com/popular-training-class/
 
 Эксперты подчёркивают, что столь раннее и чрезмерное обучение на деле вредит физическому и психологическому здоровью детей.
 
+Experts point out that this kind of overly early and excessive education is actually harmful to children's physical and mental health.
+
 * 身心 (shēnxīn) — тело и психика (вне HSK)
+
+* 身心 (shēnxīn) — body and mind (outside HSK)
 
 ---
 

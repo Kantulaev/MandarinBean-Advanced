@@ -1,8 +1,8 @@
 # Sky Advertisements
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Sky_Advertisements-6047.mp3)
+🎧 [Audio](36%20-%20Sky%20Advertisements.mp3) · [online](https://traffic.libsyn.com/learnchinese/Sky_Advertisements-6047.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Sky_Advertisements-6047.mp3"></audio>
+<audio controls src="36%20-%20Sky%20Advertisements.mp3"></audio>
 
 Source: https://mandarinbean.com/sky-advertisements/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/sky-advertisements/
 
 На днях одна российская компания объявила о намерении перенести рекламу прямо в небо: она планирует уже в 2021 году вывести рекламный щит на околоземную орбиту.
 
+Recently, a Russian company announced it will take advertising into the sky, planning to launch billboards into low Earth orbit as early as 2021.
+
 * 近地轨道 (jìndì guǐdào) — околоземная орбита (вне HSK)
+
+* 近地轨道 (jìndì guǐdào) — low Earth orbit (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/sky-advertisements/
 
 Российская компания StartRocket заявила о планах создать орбитальный билборд из строя спутников CubeSat размером с коробку для салфеток.
 
+Russian firm StartRocket announced plans to launch orbital billboards arranged from tissue-box-sized CubeSat satellites.
+
 * 入轨 (rùguǐ) — выходить на орбиту, орбитальный (вне HSK)
+
+* 入轨 (rùguǐ) — to enter orbit, orbital (outside HSK)
 
 ---
 
@@ -28,7 +36,11 @@ Source: https://mandarinbean.com/sky-advertisements/
 
 Эти микроспутники будут двигаться на высоте от 400 до 500 километров над Землёй.
 
+These microsatellites will operate at an altitude of 400 to 500 kilometers above Earth.
+
 * 微型 (wēixíng) — миниатюрный, микро- (вне HSK)
+
+* 微型 (wēixíng) — miniature, micro- (outside HSK)
 
 ---
 
@@ -36,7 +48,11 @@ StartRocket公司的项目负责人弗拉德·西特尼科夫说:"未来我们�
 
 Руководитель проекта StartRocket Влад Ситников заявил: «В будущем мы будем жить в космосе, и человечество начнёт переносить туда свою культуру. Как первопроходцы, чем профессиональнее и опытнее мы станем, тем лучше для всех».
 
+Vlad Sitnikov, project leader at StartRocket, said: "In the future we will live in space, and humanity will begin transmitting culture into space. As pioneers, the more professional and experienced we become, the better it will be for everyone."
+
 * 先驱者 (xiānqūzhě) — первопроходец, пионер (вне HSK)
+
+* 先驱者 (xiānqūzhě) — pioneer, trailblazer (outside HSK)
 
 ---
 
@@ -44,7 +60,11 @@ StartRocket公司的项目负责人弗拉德·西特尼科夫说:"未来我们�
 
 Однако эксперты указывают, что яркие рекламные щиты будут мешать астрономическим наблюдениям, а сеть таких спутников в конечном итоге превратится в космический мусор, создавая помехи для более важных миссий и безопасности полётов.
 
+However, experts point out that dazzling billboards will hinder humanity from studying the skies, and such satellite networks will eventually become space debris that could interfere with more important space activities or flight safety.
+
 * 太空垃圾 (tàikōng lājī) — космический мусор (вне HSK)
+
+* 太空垃圾 (tàikōng lājī) — space debris (outside HSK)
 
 ---
 
@@ -52,11 +72,15 @@ StartRocket公司的项目负责人弗拉德·西特尼科夫说:"未来我们�
 
 Впрочем, Ситникова, похоже, не слишком волнует критика проекта со стороны научного сообщества.
 
+Yet Sitnikov does not seem concerned about criticism of the company's project from the scientific community.
+
 ---
 
 他说:"说不定我们就此发明了一种新媒体——第一个轨道媒体呢？”
 
 Он сказал: «А вдруг мы тем самым изобретём новый вид медиа — первое орбитальное медиа?»
+
+He said: "Who knows—maybe we've just invented a new medium: the very first orbital media?"
 
 ---
 
@@ -64,7 +88,11 @@ StartRocket公司的项目负责人弗拉德·西特尼科夫说:"未来我们�
 
 Возможно, в скором будущем, подняв глаза к ночному небу, мы увидим там рекламу мировых брендов вместо звёзд.
 
+Perhaps in the near future, when we look up at the night sky, we will see advertisements for major international brands instead of stars.
+
 * 仰望 (yǎngwàng) — смотреть вверх, взирать на небо (вне HSK)
+
+* 仰望 (yǎngwàng) — to look up at, to gaze skyward (outside HSK)
 
 ---
 

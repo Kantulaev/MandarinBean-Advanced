@@ -1,8 +1,8 @@
 # Take a walk
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/take_a_walk-2075.mp3)
+🎧 [Audio](70%20-%20Take%20a%20walk.mp3) · [online](https://traffic.libsyn.com/learnchinese/take_a_walk-2075.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/take_a_walk-2075.mp3"></audio>
+<audio controls src="70%20-%20Take%20a%20walk.mp3"></audio>
 
 Source: https://mandarinbean.com/take-a-walk/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/take-a-walk/
 
 Однажды вечером парень с девушкой гуляли в парке.
 
+One evening, a boy and a girl were taking a walk in the park.
+
 * 男孩 (nánhái) — мальчик, парень (вне HSK)
 * 女孩 (nǚhái) — девочка, девушка (вне HSK)
 * 公园 (gōngyuán) — парк (HSK 3)
 * 散步 (sànbù) — прогуливаться (HSK 4)
+
+* 男孩 (nánhái) — boy, young man (outside HSK)
+* 女孩 (nǚhái) — girl, young woman (outside HSK)
+* 公园 (gōngyuán) — park (HSK 3)
+* 散步 (sànbù) — to take a walk (HSK 4)
 
 ---
 
@@ -23,11 +30,15 @@ Source: https://mandarinbean.com/take-a-walk/
 
 Парень сказал: «Сегодня вечером погода не очень, прохладно».
 
+The boy said, “The weather tonight isn’t very nice—it’s a bit cold.”
+
 ---
 
 女孩说:"是的，我也觉得今天晚上有点儿冷。”
 
 Девушка ответила: «Да, мне тоже кажется, что сегодня вечером прохладно».
+
+The girl said, “Yes, I think it’s a bit cold tonight too.”
 
 ---
 
@@ -35,7 +46,11 @@ Source: https://mandarinbean.com/take-a-walk/
 
 После этих слов парень посмотрел на свою одежду.
 
+After saying that, the boy looked down at his own clothes.
+
 * 自己 (zìjǐ) — свой (HSK 3)
+
+* 自己 (zìjǐ) — one's own (HSK 3)
 
 ---
 
@@ -43,8 +58,13 @@ Source: https://mandarinbean.com/take-a-walk/
 
 В этот момент девушка в душе обрадовалась: она подумала, что парень сейчас отдаст ей свою куртку.
 
+At that moment the girl felt very happy inside, thinking the boy was going to give her his jacket to wear.
+
 * 以为 (yǐwéi) — полагать (ошибочно) (HSK 4)
 * 把 (bǎ) — предлог прямого дополнения (HSK 3)
+
+* 以为 (yǐwéi) — to assume (mistakenly) (HSK 4)
+* 把 (bǎ) — direct object marker (HSK 3)
 
 ---
 
@@ -52,7 +72,11 @@ Source: https://mandarinbean.com/take-a-walk/
 
 Но парень сказал: «Хорошо, что я сегодня надел две кофты!»
 
+Instead, the boy said, “Good thing I wore two layers today.”
+
 * 还好 (háihǎo) — к счастью, хорошо что (вне HSK)
+
+* 还好 (háihǎo) — fortunately, good thing (outside HSK)
 
 ---
 

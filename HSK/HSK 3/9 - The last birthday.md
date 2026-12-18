@@ -1,8 +1,8 @@
 # The last birthday
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3134.mp3)
+🎧 [Audio](9%20-%20The%20last%20birthday.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3134.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3134.mp3"></audio>
+<audio controls src="9%20-%20The%20last%20birthday.mp3"></audio>
 
 Source: https://mandarinbean.com/the-last-birthday/
 
@@ -12,6 +12,8 @@ Source: https://mandarinbean.com/the-last-birthday/
 
 Сегодня мой день рождения. Утром я получил букет цветов, и сотрудник цветочного магазина, вручая мне цветы, очень грустно сказал: «Вот ваши цветы, с днём рождения! Мне очень жаль, надеюсь, все оставшиеся ваши дни будут счастливыми».
 
+Today is my birthday, and this morning I received a bouquet of flowers; when the flower shop worker handed me the flowers, he said very sadly: "Here are your flowers, happy birthday! I feel very sorry—I hope you stay happy for the rest of your days."
+
 * 收到 (shōudào) — получить (HSK 4)
 * 束 (shù) — букет, пучок (вне HSK)
 * 工作人员 (gōngzuò rényuán) — сотрудник, персонал (вне HSK)
@@ -19,13 +21,24 @@ Source: https://mandarinbean.com/the-last-birthday/
 * 遗憾 (yíhàn) — сожаление, жаль (HSK 4)
 * 剩下 (shèngxià) — оставаться, оставшийся (HSK 4)
 
+* 收到 (shōudào) — to receive (HSK 4)
+* 束 (shù) — bouquet, bunch (outside HSK)
+* 工作人员 (gōngzuò rényuán) — staff member, employee (outside HSK)
+* 感到 (gǎndào) — to feel, to sense (HSK 4)
+* 遗憾 (yíhàn) — regret, pity (HSK 4)
+* 剩下 (shèngxià) — remaining, to be left over (HSK 4)
+
 ---
 
 我觉得这个人很奇怪，为什么他感到遗憾？为什么他看起来很难过？
 
 Этот человек показался мне очень странным: почему ему жаль? Почему он выглядит таким расстроенным?
 
+I thought this person was very strange—why did he feel sorry, and why did he look so sad?
+
 * 看起来 (kàn qǐlái) — выглядеть, казаться на вид (вне HSK)
+
+* 看起来 (kàn qǐlái) — to look like, to seem (outside HSK)
 
 ---
 
@@ -33,8 +46,13 @@ Source: https://mandarinbean.com/the-last-birthday/
 
 Взяв цветы, я открыл открытку внутри и увидел, что это подарок от моих друзей.
 
+After taking the flowers, I opened the card inside and saw that my friends had sent them to me.
+
 * 打开 (dǎkāi) — открывать (HSK 4)
 * 卡片 (kǎpiàn) — открытка, карточка (HSK 5)
+
+* 打开 (dǎkāi) — to open (HSK 4)
+* 卡片 (kǎpiàn) — card, greeting card (HSK 5)
 
 ---
 
@@ -42,7 +60,11 @@ Source: https://mandarinbean.com/the-last-birthday/
 
 На открытке было написано: «Поздравляем нашего самого дорогого друга с последним днём рождения!»
 
+The card read: "Happy final birthday to our dearest friend!"
+
 * 亲爱 (qīn'ài) — дорогой, любимый (HSK 5)
+
+* 亲爱 (qīn'ài) — dear, beloved (HSK 5)
 
 ---
 
@@ -50,9 +72,15 @@ Source: https://mandarinbean.com/the-last-birthday/
 
 Тут только я вспомнил, что неделю назад сказал друзьям, будто с этого года больше не буду праздновать день рождения, чтобы никто больше не дарил мне подарков.
 
+Only then did I remember that a week ago I had told my friends that starting this year I would no longer celebrate my birthday, and no one should send me gifts anymore.
+
 * 想起来 (xiǎng qǐlái) — вспомнить (вне HSK)
 * 不再 (bùzài) — больше не (вне HSK)
 * 庆祝 (qìngzhù) — праздновать, отмечать (HSK 5)
+
+* 想起来 (xiǎng qǐlái) — to remember, to recall (outside HSK)
+* 不再 (bùzài) — no longer (outside HSK)
+* 庆祝 (qìngzhù) — to celebrate (HSK 5)
 
 ---
 

@@ -1,8 +1,8 @@
 # Tongue Twister: four and ten
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Tongue_Twister_four_and_ten_-_1012.mp3)
+🎧 [Audio](10%20-%20Tongue%20Twister%20four%20and%20ten.mp3) · [online](https://traffic.libsyn.com/learnchinese/Tongue_Twister_four_and_ten_-_1012.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Tongue_Twister_four_and_ten_-_1012.mp3"></audio>
+<audio controls src="10%20-%20Tongue%20Twister%20four%20and%20ten.mp3"></audio>
 
 Source: https://mandarinbean.com/tongue-twister-four-and-ten/
 
@@ -24,13 +24,25 @@ Source: https://mandarinbean.com/tongue-twister-four-and-ten/
 сорок и сорок,
 четырнадцать и четырнадцать.
 
+Four is four,
+ten is ten,
+fourteen is fourteen,
+forty is forty,
+four and ten, ten and four,
+forty and forty,
+fourteen and fourteen.
+
 ---
 
 请你来，试一试。
 
 Давай же, попробуй сам!
 
+Come on, give it a try!
+
 * 试 (shì) — пробовать, пытаться (HSK 4)
+
+* 试 (shì) — to try (HSK 4)
 
 ---
 

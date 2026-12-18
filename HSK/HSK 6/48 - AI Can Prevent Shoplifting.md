@@ -1,8 +1,8 @@
 # AI Can Prevent Shoplifting
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/AI_Can_Prevent_Shoplifting-6062.mp3)
+🎧 [Audio](48%20-%20AI%20Can%20Prevent%20Shoplifting.mp3) · [online](https://traffic.libsyn.com/learnchinese/AI_Can_Prevent_Shoplifting-6062.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/AI_Can_Prevent_Shoplifting-6062.mp3"></audio>
+<audio controls src="48%20-%20AI%20Can%20Prevent%20Shoplifting.mp3"></audio>
 
 Source: https://mandarinbean.com/ai-can-prevent-shoplifting/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/ai-can-prevent-shoplifting/
 
 В кино полицейские со сверхспособностями предсказывают преступления и заранее арестовывают злоумышленников.
 
+In movies, police use superpowers to foresee crimes before they happen and arrest criminals in advance.
+
 * 超能力 (chāonénglì) — сверхспособность (вне HSK)
 * 预知 (yùzhī) — предвидеть, знать заранее (вне HSK)
+
+* 超能力 (chāonénglì) — superpower (outside HSK)
+* 预知 (yùzhī) — to foresee, to know in advance (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/ai-can-prevent-shoplifting/
 
 Сегодня этот фантастический сюжет стал реальностью.
 
+Today, that sci-fi plot has become reality.
+
 * 科幻 (kēhuàn) — научная фантастика (вне HSK)
+
+* 科幻 (kēhuàn) — science fiction (outside HSK)
 
 ---
 
@@ -29,8 +38,13 @@ Source: https://mandarinbean.com/ai-can-prevent-shoplifting/
 
 Японский технологический стартап Vaak заявил о разработке программы на базе искусственного интеллекта, способной заранее распознавать кражи, анализируя прерывистые подозрительные движения и поведение на записях с камер наблюдения.
 
+A Japanese tech startup named Vaak claims to have developed AI software that can identify theft in advance by analyzing erratic, suspicious movements and behaviors in camera footage.
+
 * 初创企业 (chūchuàng qǐyè) — стартап (вне HSK)
 * 人工智能 (réngōng zhìnéng) — искусственный интеллект (вне HSK)
+
+* 初创企业 (chūchuàng qǐyè) — startup company (outside HSK)
+* 人工智能 (réngōng zhìnéng) — artificial intelligence (outside HSK)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/ai-can-prevent-shoplifting/
 
 Если алгоритм оценивает вероятность кражи как достаточно высокую, он отправляет оповещение через мобильное приложение, позволяя предотвратить преступление.
 
+If the algorithm determines the likelihood of someone stealing is high enough, it sends an alert via a smartphone app to stop the crime.
+
 * 算法 (suànfǎ) — алгоритм (вне HSK)
+
+* 算法 (suànfǎ) — algorithm (outside HSK)
 
 ---
 
@@ -46,19 +64,27 @@ Vaak公司正在东京地区的几十家商店测试这一软件，据ITMedia媒
 
 Vaak тестирует систему в нескольких десятках магазинов Токио; по данным ITMedia, к 12 декабря прошлого года новая программа помогла выявить по меньшей мере семерых воров и сократила число краж на 75%.
 
+Vaak is testing this software in dozens of stores in the Tokyo area; according to ITMedia, during testing through December 12 last year, this new anti-theft software had already helped identify at least 7 thieves and reduced thefts by 75%.
+
 ---
 
 尽管Vaak公司目前专注于预防盗窃，但他们也计划提高该软件的功能性。
 
 Хотя сейчас Vaak сосредоточена на предотвращении краж, компания планирует расширить функциональность программы.
 
+Although Vaak currently focuses on theft prevention, it also plans to expand the software's functionality.
+
 * 专注于 (zhuānzhùyú) — сосредоточиться на, специализироваться на (вне HSK)
+
+* 专注于 (zhuānzhùyú) — to focus on, to specialize in (outside HSK)
 
 ---
 
 Vaak公司的创始人田中亮说："我们还在探索该软件的所有市场潜力，希望能不断扩大公司的业务范围。”
 
 Основатель Vaak Рё Танака заявил: «Мы всё ещё изучаем весь рыночный потенциал этого ПО и надеемся постоянно расширять сферу деятельности компании».
+
+Vaak founder Ryo Tanaka said: "We are still exploring all the market potential of this software and hope to continually expand the company's business scope."
 
 ---
 

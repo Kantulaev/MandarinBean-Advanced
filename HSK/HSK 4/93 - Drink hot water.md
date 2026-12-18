@@ -1,8 +1,8 @@
 # Drink hot water
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4141.mp3)
+🎧 [Audio](93%20-%20Drink%20hot%20water.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4141.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4141.mp3"></audio>
+<audio controls src="93%20-%20Drink%20hot%20water.mp3"></audio>
 
 Source: https://mandarinbean.com/drink-hot-water/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 В отличие от многих иностранцев, китайцы, похоже, очень любят пить горячую воду.
 
+Unlike many foreigners, Chinese people seem very fond of drinking hot water.
+
 ---
 
 肚子疼时，多喝热水；感冒了，多喝热水；咳嗽了，还是多喝热水……
 
 Болит живот — пей больше горячей воды; простудился — пей горячую воду; кашляешь — снова пей горячую воду…
+
+Stomachache? Drink more hot water. Caught a cold? Drink more hot water. Coughing? Still drink more hot water...
 
 ---
 
@@ -24,13 +28,19 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 С точки зрения китайских стариков, какое бы недомогание ни случилось, стоит выпить горячей воды — и всё пройдёт.
 
+In the eyes of elderly Chinese people, no matter what discomfort your body has, drinking some hot water will fix it.
+
 ---
 
 喝热水这个习惯让大家不能理解，热水真的那么神奇吗？
 
 Эта привычка пить горячую воду многих ставит в тупик: неужели она и правда настолько чудодейственна?
 
+This habit of drinking hot water leaves people puzzled—is hot water really that magical?
+
 * 神奇 (shénqí) — чудесный, волшебный (HSK 6)
+
+* 神奇 (shénqí) — miraculous, magical (HSK 6)
 
 ---
 
@@ -38,11 +48,15 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 У горячей воды, конечно, есть определённая польза.
 
+Hot water certainly has real benefits.
+
 ---
 
 喝热水可以帮助提高体内的温度，加快新陈代谢，还有助于燃烧脂肪。
 
 Она помогает повысить внутреннюю температуру тела, ускорить обмен веществ, а также способствует сжиганию жира.
+
+Drinking hot water helps raise internal body temperature, speed up metabolism, and also helps burn fat.
 
 * 体内 (tǐnèi) — внутри организма (вне HSK)
 * 新陈代谢 (xīnchén-dàixiè) — обмен веществ, метаболизм (HSK 6)
@@ -50,11 +64,19 @@ Source: https://mandarinbean.com/drink-hot-water/
 * 燃烧 (ránshāo) — сжигать, гореть (HSK 6)
 * 脂肪 (zhīfáng) — жир (HSK 6)
 
+* 体内 (tǐnèi) — inside the body (outside HSK)
+* 新陈代谢 (xīnchén-dàixiè) — metabolism (HSK 6)
+* 有助于 (yǒuzhùyú) — to help, to contribute to (outside HSK)
+* 燃烧 (ránshāo) — to burn (HSK 6)
+* 脂肪 (zhīfáng) — fat (HSK 6)
+
 ---
 
 如果你在空调房内学习和工作，更应该多喝热水。
 
 Если вы учитесь или работаете в помещении с кондиционером, пить горячую воду тем более полезно.
+
+If you study and work in an air-conditioned room, you should drink hot water even more.
 
 ---
 
@@ -62,7 +84,11 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Ледяная вода охлаждает внутренние органы, и организм начинает накапливать больше жира, чтобы защитить их.
 
+Drinking ice water makes your internal organs feel cold, causing fat to accumulate in order to protect your organs.
+
 * 内脏 (nèizàng) — внутренние органы (вне HSK)
+
+* 内脏 (nèizàng) — internal organs (outside HSK)
 
 ---
 
@@ -70,15 +96,23 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Поэтому, если часто пить ледяную воду, можно постепенно набрать вес.
 
+So if you frequently drink ice water, your body will also gradually gain weight.
+
 ---
 
 感冒发烧时，多喝热水能够帮助身体散热，提高自己的抵抗力，帮助身体恢复。
 
 При простуде и жаре обильное питьё горячей воды помогает организму отдавать тепло, повышает сопротивляемость и ускоряет выздоровление.
 
+When you have a cold or fever, drinking plenty of hot water helps the body dissipate heat, boosts your immunity, and helps the body recover.
+
 * 散热 (sànrè) — отдавать тепло, охлаждаться (вне HSK)
 * 抵抗力 (dǐkànglì) — сопротивляемость, иммунитет (вне HSK)
 * 恢复 (huīfù) — восстанавливаться (HSK 5)
+
+* 散热 (sànrè) — to dissipate heat, to cool down (outside HSK)
+* 抵抗力 (dǐkànglì) — resistance, immunity (outside HSK)
+* 恢复 (huīfù) — to recover (HSK 5)
 
 ---
 
@@ -86,16 +120,25 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Каждое утро после пробуждения также полезно выпивать стакан тёплой воды.
 
+After waking up every morning, you should also drink a glass of warm-hot water.
+
 ---
 
 对老人来说，能减少早上一些心脑血管疾病的发生；对年轻人来说，能及时补充水分，使皮肤变得更好。
 
 Пожилым людям это помогает снизить риск утренних сердечно-сосудистых проблем, а молодым — вовремя восполнить запас влаги и улучшить состояние кожи.
 
+For seniors, it can reduce the occurrence of certain cardiovascular and cerebrovascular illnesses in the morning; for young people, it replenishes fluids in time and makes the skin look better.
+
 * 心脑血管 (xīnnǎo xuèguǎn) — сердечно-сосудистый и цереброваскулярный (вне HSK)
 * 疾病 (jíbìng) — болезнь, заболевание (HSK 6)
 * 补充 (bǔchōng) — восполнять, дополнять (HSK 5)
 * 水分 (shuǐfèn) — влага, жидкость (HSK 6)
+
+* 心脑血管 (xīnnǎo xuèguǎn) — cardiovascular and cerebrovascular (outside HSK)
+* 疾病 (jíbìng) — disease, illness (HSK 6)
+* 补充 (bǔchōng) — to replenish, to supplement (HSK 5)
+* 水分 (shuǐfèn) — moisture, fluid (HSK 6)
 
 ---
 
@@ -103,14 +146,21 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Как же правильно пить горячую воду каждый день?
 
+How should you drink hot water every day?
+
 ---
 
 首先，你要注意饮水量，正常人每天需要补充1200毫升左右的水，你可以按照这个标准喝。
 
 Во-первых, следите за объёмом питья: здоровому человеку нужно около 1200 миллилитров воды в день, и на эту норму можно ориентироваться.
 
+First, pay attention to your water intake—an average person needs to replenish around 1,200 milliliters of water daily, so you can drink according to this standard.
+
 * 饮水量 (yǐnshuǐliàng) — объём потребляемой воды (вне HSK)
 * 毫升 (háoshēng) — миллилитр (вне HSK)
+
+* 饮水量 (yǐnshuǐliàng) — water intake (outside HSK)
+* 毫升 (háoshēng) — milliliter (outside HSK)
 
 ---
 
@@ -118,8 +168,13 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Во-вторых, обращайте внимание на температуру: вода не должна быть обжигающей, лучше всего около 40–60 градусов.
 
+Second, pay attention to the water temperature—it shouldn't be too scalding; around 40–60°C is most suitable.
+
 * 其次 (qícì) — во-вторых, далее (HSK 5)
 * 烫 (tàng) — обжигающе горячий (HSK 5)
+
+* 其次 (qícì) — secondly, next (HSK 5)
+* 烫 (tàng) — scalding hot (HSK 5)
 
 ---
 
@@ -127,8 +182,13 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Конечно, жарким летом или после тренировок молодёжь любит сразу выпить большой стакан ледяной воды, но на самом деле это наносит здоровью немалый вред.
 
+Of course, on scorching summer days or after exercising, young people always love gulping down a huge glass of ice water right away, which is actually very harmful to health.
+
 * 炎热 (yánrè) — знойный, палящий (вне HSK)
 * 危害 (wēihài) — вред, опасность (HSK 5)
+
+* 炎热 (yánrè) — sweltering, scorching (outside HSK)
+* 危害 (wēihài) — harm, danger (HSK 5)
 
 ---
 
@@ -136,7 +196,11 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Когда вы сильно потеете и испытываете жажду, большое количество ледяной воды лишь усиливает жажду и ведёт к ещё большей потере влаги.
 
+When sweating heavily and feeling thirsty, drinking large amounts of ice water only makes you thirstier and causes your body to lose even more fluid.
+
 * 失水 (shīshuǐ) — потеря влаги, обезвоживание (вне HSK)
+
+* 失水 (shīshuǐ) — loss of moisture, dehydration (outside HSK)
 
 ---
 
@@ -144,13 +208,19 @@ Source: https://mandarinbean.com/drink-hot-water/
 
 Поэтому после физических нагрузок следует избегать обильного питья ледяной воды.
 
+Therefore, avoid drinking large amounts of ice water after exercising.
+
 * 避免 (bìmiǎn) — избегать (HSK 5)
+
+* 避免 (bìmiǎn) — to avoid (HSK 5)
 
 ---
 
 你有喝热水的习惯吗？
 
 А у вас есть привычка пить горячую воду?
+
+Do you have the habit of drinking hot water?
 
 ---
 

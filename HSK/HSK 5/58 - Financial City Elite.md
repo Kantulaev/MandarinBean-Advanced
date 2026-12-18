@@ -1,8 +1,8 @@
 # Financial City Elite
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Financial_City_Elite_-_6033.mp3)
+🎧 [Audio](58%20-%20Financial%20City%20Elite.mp3) · [online](https://traffic.libsyn.com/learnchinese/Financial_City_Elite_-_6033.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Financial_City_Elite_-_6033.mp3"></audio>
+<audio controls src="58%20-%20Financial%20City%20Elite.mp3"></audio>
 
 Source: https://mandarinbean.com/financial-city-elite/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/financial-city-elite/
 
 Стоит упомянуть элиту финансового центра (банковских специалистов, юристов и других), как люди сразу испытывают зависть.
 
+Whenever financial district elites (including banking professionals, lawyers, and so on) are mentioned, people feel very envious.
+
 * 精英 (jīngyīng) — элита, лучшие кадры (вне HSK)
+
+* 精英 (jīngyīng) — elite, top talent (outside HSK)
 
 ---
 
@@ -20,9 +24,15 @@ Source: https://mandarinbean.com/financial-city-elite/
 
 Они получают шестизначные зарплаты и завидные годовые бонусы с различными льготами — для обычных людей они просто победители по жизни.
 
+They earn six-figure salaries and receive enviable benefits such as year-end bonuses; to ordinary people, they seem like true winners in life.
+
 * 六位数 (liùwèishù) — шестизначное число / шестизначная сумма (вне HSK)
 * 年终奖金 (niánzhōng jiǎngjīn) — годовая премия (вне HSK)
 * 赢家 (yíngjiā) — победитель, выигрывающая сторона (вне HSK)
+
+* 六位数 (liùwèishù) — six-figure number / sum (outside HSK)
+* 年终奖金 (niánzhōng jiǎngjīn) — year-end bonus (outside HSK)
+* 赢家 (yíngjiā) — winner, winning side (outside HSK)
 
 ---
 
@@ -30,9 +40,15 @@ Source: https://mandarinbean.com/financial-city-elite/
 
 Однако у них есть и малоизвестная горькая сторона жизни — особенно потрясают случаи самоубийств в финансовом Сити в последние годы.
 
+However, they also have little-known hardships, especially some suicide incidents in financial districts in recent years, which have been shocking.
+
 * 鲜为人知 (xiǎnwéirénzhī) — малоизвестный (вне HSK)
 * 辛酸 (xīnsuān) — горечь, тяготы, страдания (HSK 6)
 * 自杀 (zìshā) — самоубийство, покончить с собой (HSK 6)
+
+* 鲜为人知 (xiǎnwéirénzhī) — little-known (outside HSK)
+* 辛酸 (xīnsuān) — bitterness, hardships (HSK 6)
+* 自杀 (zìshā) — suicide, to commit suicide (HSK 6)
 
 ---
 
@@ -40,11 +56,15 @@ Source: https://mandarinbean.com/financial-city-elite/
 
 Мир живёт в эпоху интернета, повсюду постоянно ускоряется ритм работы, а в финансовой и юридической сферах царит жёсткая конкуренция.
 
+The world is in the internet age, the pace of work everywhere is constantly accelerating, and competition in the finance and legal industries is fierce.
+
 ---
 
 加班是很平常的事，这是高工资的代价。
 
 Сверхурочная работа — дело самое обычное: такова цена высокой зарплаты.
+
+Overtime is completely normal—it is the price of a high salary.
 
 ---
 
@@ -52,9 +72,15 @@ Source: https://mandarinbean.com/financial-city-elite/
 
 Морли, ранее работавший в известной британской юридической фирме Allen & Overy, привёл пример: однажды в пятницу вечером внезапно позвонил клиент, сказал, что хочет обсудить сделку, и выразил надежду закрыть её уже в воскресенье.
 
+Morley used to work at the renowned British law firm Allen & Overy; he gave an example where on a Friday evening, he suddenly received a call from a client wanting to negotiate a deal and hoping to close it by Sunday.
+
 * 就职 (jiùzhí) — занимать должность, работать в (HSK 6)
 * 事务所 (shìwùsuǒ) — фирма, бюро, контора (юридическая и т. п.) (вне HSK)
 * 成交 (chéngjiāo) — заключить сделку (HSK 6)
+
+* 就职 (jiùzhí) — to hold a post, to work at (HSK 6)
+* 事务所 (shìwùsuǒ) — firm, office, agency (e.g., law firm) (outside HSK)
+* 成交 (chéngjiāo) — to close a deal (HSK 6)
 
 ---
 
@@ -62,15 +88,23 @@ Source: https://mandarinbean.com/financial-city-elite/
 
 Это означало, что придётся работать сверхурочно и готовить документы; но рыночная конкуренция настолько остра, что если не бороться изо всех сил за клиента, его перехватят конкуренты — поэтому приходится работать, как бы сильно ты ни устал.
 
+This meant working overtime to prepare materials, yet market competition is so fierce that if you don't hurry to win the client, the client might be snatched away by a competitor—so no matter how tired you are, you have to work.
+
 * 意味着 (yìwèizhe) — означать (HSK 6)
 * 加紧 (jiājǐn) — усиливать, форсировать, спешить (вне HSK)
 * 争夺 (zhēngduó) — бороться за, оспаривать (HSK 6)
+
+* 意味着 (yìwèizhe) — to mean, to signify (HSK 6)
+* 加紧 (jiājǐn) — to step up, to intensify (outside HSK)
+* 争夺 (zhēngduó) — to vie for, to contend for (HSK 6)
 
 ---
 
 不过，现在已经有公司开始重视员工的精神健康，事情在向好的方面发展。
 
 Впрочем, сейчас уже есть компании, которые начали уделять внимание психическому здоровью сотрудников, и ситуация меняется в лучшую сторону.
+
+However, some companies have now started paying attention to employees' mental health, and things are moving in a better direction.
 
 ---
 

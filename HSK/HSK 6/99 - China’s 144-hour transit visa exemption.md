@@ -1,8 +1,8 @@
 # China’s 144-hour transit visa exemption
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6133.mp3)
+🎧 [Audio](99%20-%20China%E2%80%99s%20144-hour%20transit%20visa%20exemption.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6133.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6133.mp3"></audio>
+<audio controls src="99%20-%20China%E2%80%99s%20144-hour%20transit%20visa%20exemption.mp3"></audio>
 
 Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 С 2023 года Китай поочерёдно ввёл в экспериментальном порядке односторонний безвизовый режим для 15 стран, включая Францию, Германию и Австралию, а также заключил соглашения о взаимном безвизе с 7 странами, среди которых Сингапур и Таиланд.
 
+Since 2023, China has successively piloted unilateral visa-free policies for 15 countries including France, Germany, and Australia, and added mutual visa exemptions with 7 countries including Singapore and Thailand.
+
 * 单方面 (dānfāngmiàn) — односторонний (вне HSK)
 * 免签 (miǎnqiān) — безвизовый въезд (вне HSK)
+
+* 单方面 (dānfāngmiàn) — unilateral (outside HSK)
+* 免签 (miǎnqiān) — visa-free entry (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 С ноября прошлого года через 38 открытых пограничных пунктов в 18 провинциях и городах для граждан 54 стран действует безвизовый транзит сроком от 72 до 144 часов.
 
+Since November last year, 38 open ports across 18 provinces and municipalities have implemented 72- to 144-hour visa-free transit policies for nationals of 54 countries.
+
 * 口岸 (kǒu'àn) — пограничный пункт пропуска, порт въезда (вне HSK)
+
+* 口岸 (kǒu'àn) — port of entry, border checkpoint (outside HSK)
 
 ---
 
@@ -29,7 +38,11 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 По данным Государственного управления по делам иммиграции, за первую половину 2024 года без визы в Китай въехали 8,542 миллиона иностранцев — рост почти в три раза (на 190%) в годовом исчислении.
 
+According to National Immigration Administration data, in the first half of 2024, foreign nationals entering China visa-free totaled 8.542 million trips, a 1.9-fold year-on-year increase.
+
 * 同比 (tóngbǐ) — в годовом сопоставлении, по сравнению с аналогичным периодом прошлого года (вне HSK)
+
+* 同比 (tóngbǐ) — year-on-year (outside HSK)
 
 ---
 
@@ -37,13 +50,19 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 144-часовой безвиз относится к промежуточным мерам: он даёт преимущества безвизового въезда, но с определёнными ограничениями, дополняя действующую визовую политику.
 
+The 144-hour visa-free policy is an intermediate policy—carrying the features of visa-free entry yet with restrictions—that supplements existing visa-free policies.
+
 ---
 
 主要服务于中转型游客，以增加他们在停留时间内旅游、认识中国的可能性。
 
 Он рассчитан прежде всего на транзитных путешественников, расширяя для них возможность попутешествовать и познакомиться с Китаем во время пересадки.
 
+It mainly serves transit travelers, increasing the possibility for them to tour and get to know China during their stay.
+
 * 中转 (zhōngzhuǎn) — транзит, пересадка (вне HSK)
+
+* 中转 (zhōngzhuǎn) — transit, layover (outside HSK)
 
 ---
 
@@ -51,8 +70,13 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 Для действия транзитного безвиза необходимы четыре условия: действующий паспорт, билет в третью страну или регион (без внутренних пересадок в Китае), заполненная миграционная карта и строгое соблюдение разрешённой зоны пребывания.
 
+Valid visa-free transit has four conditions: a valid passport, a flight ticket to a third country or region (no domestic transfers within China), a completed arrival card, and strict compliance with regulations on the permitted stay area.
+
 * 过境 (guòjìng) — транзит через границу (вне HSK)
 * 入境卡 (rùjìngkǎ) — миграционная карта въезда (вне HSK)
+
+* 过境 (guòjìng) — transit across a border (outside HSK)
+* 入境卡 (rùjìngkǎ) — arrival card (outside HSK)
 
 ---
 
@@ -60,13 +84,19 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 Поскольку Китай огромен, у большинства иностранных туристов, особенно приезжающих впервые, весьма ограниченные представления о его географии: они плохо ориентируются в расположении достопримечательностей и путают города, из-за чего им непросто разобраться в нюансах 144-часового режима.
 
+Because China is so vast, especially for foreign tourists visiting China for the first time, most have extremely limited geographical knowledge of China—not even knowing where attractions are located or telling cities apart—so they also struggle to understand how the 144-hour policy is designed.
+
 ---
 
 一些国际游客可能会因为理解不全面，由于出、入境城市超出活动区域范围被滞留机场，从而产生失望情绪和不满意。
 
 Некоторые иностранные путешественники из-за неполного понимания правил оказываются задержаны в аэропорту, если города въезда и выезда выходят за пределы разрешённой зоны, что вызывает разочарование и недовольство.
 
+Some international travelers may end up stranded at airports because of incomplete understanding when their entry and exit cities exceed the permitted area, leading to disappointment and dissatisfaction.
+
 * 滞留 (zhìliú) — застрять, быть задержанным (вне HSK)
+
+* 滞留 (zhìliú) — to be stranded, to be detained (outside HSK)
 
 ---
 
@@ -74,11 +104,15 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 Поэтому перед поездкой важно заранее внимательно изучить конкретные требования безвизового режима.
 
+Therefore, it is essential to clearly understand the specific requirements of the visa-free policy before departure.
+
 ---
 
 旅游时也可能会有很多文化碰撞和不适应，虽然这也是旅游的奇妙之处，但当下还有很多问题需要被解决。
 
 Во время поездки нередки культурные столкновения и непривычные ситуации; хотя в этом есть особое очарование путешествий, остаётся немало практических вопросов, требующих решения.
+
+When traveling, there may also be many cultural clashes and difficulties adapting—while this is part of the wonder of travel, there are still many problems that need solving right now.
 
 ---
 
@@ -86,7 +120,11 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 Например, как помочь иностранцам, путешествующим самостоятельно без помощи местных друзей, за один день освоить оплату по QR-кодам и китайские мобильные приложения.
 
+For example, without any local friend to host them, how can foreign tourists choosing independent travel quickly learn QR-code payments and how to use Chinese apps within a single day?
+
 * 自由行 (zìyóuxíng) — самостоятельное путешествие (вне HSK)
+
+* 自由行 (zìyóuxíng) — independent travel (outside HSK)
 
 ---
 
@@ -94,11 +132,15 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 Впрочем, эти вопросы уже активно обсуждаются и решаются, так что вскоре условия для туристов станут ещё удобнее.
 
+However, these issues are already being actively discussed and resolved, and it is believed more convenient travel conditions will arrive soon.
+
 ---
 
 中国开放了免签，意味着为更多人提供了环游中国的机会，能够体验文化、与当地人交流、享受食物。
 
 Открытие безвизового режима даёт большему числу людей возможность объехать Китай, прикоснуться к его культуре, пообщаться с местными жителями и насладиться кухней.
+
+China's opening up of visa-free entry means offering more people the opportunity to travel around China, experience its culture, interact with locals, and enjoy its food.
 
 ---
 
@@ -106,13 +148,19 @@ Source: https://mandarinbean.com/chinas-144-hour-transit-visa-exemption/
 
 Выше всего иностранные туристы оценивают в Китае безопасность, удобство цифровых сервисов, чистоту, дружелюбие людей и отличное соотношение цены и качества.
 
+The highest ratings foreign tourists give China are, in order, safety, internet convenience, clean environment, friendly people, and great value for money.
+
 * 性价比 (xìngjiàbǐ) — соотношение цены и качества (вне HSK)
+
+* 性价比 (xìngjiàbǐ) — price-performance ratio, value for money (outside HSK)
 
 ---
 
 这个政策有助于消除很多人的偏见。
 
 Эта политика помогает развеять многие предубеждения.
+
+This policy helps dispel many people's prejudices.
 
 ---
 

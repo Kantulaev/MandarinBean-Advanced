@@ -1,8 +1,8 @@
 # Lend Money
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/lend_money_-_2086.mp3)
+🎧 [Audio](129%20-%20Lend%20Money.mp3) · [online](https://traffic.libsyn.com/learnchinese/lend_money_-_2086.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/lend_money_-_2086.mp3"></audio>
+<audio controls src="129%20-%20Lend%20Money.mp3"></audio>
 
 Source: https://mandarinbean.com/lend-money/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/lend-money/
 
 Я не стану одалживать другу крупную сумму денег.
 
+I wouldn’t lend a friend a large sum of money.
+
 * 借 (jiè) — одалживать (HSK 3)
 * 笔 (bǐ) — счётное слово для денежных сумм (HSK 4)
+
+* 借 (jiè) — to borrow, to lend (HSK 3)
+* 笔 (bǐ) — measure word for sums of money (HSK 4)
 
 ---
 
@@ -21,10 +26,17 @@ Source: https://mandarinbean.com/lend-money/
 
 Не потому что я не хочу помочь другу, а потому что считаю нашу дружбу ещё более ценной — дружба бесценна.
 
+Not because I don’t want to help a friend, but because I feel our friendship is even more precious—friendship is priceless.
+
 * 友谊 (yǒuyì) — дружба (HSK 4)
 * 更 (gèng) — ещё более (HSK 3)
 * 珍贵 (zhēnguì) — ценный, драгоценный (HSK 5)
 * 无价 (wújià) — бесценный (вне HSK)
+
+* 友谊 (yǒuyì) — friendship (HSK 4)
+* 更 (gèng) — even more (HSK 3)
+* 珍贵 (zhēnguì) — precious, valuable (HSK 5)
+* 无价 (wújià) — priceless (outside HSK)
 
 ---
 
@@ -32,9 +44,15 @@ Source: https://mandarinbean.com/lend-money/
 
 Я не хочу, чтобы друг стал избегать меня из-за того, что не сможет вернуть долг.
 
+I don’t want my friend to avoid me because he can’t pay the money back.
+
 * 还 (huán) — возвращать (HSK 3)
 * 而 (ér) — и потому, из-за чего (HSK 4)
 * 避开 (bìkāi) — избегать (вне HSK)
+
+* 还 (huán) — to return (something) (HSK 3)
+* 而 (ér) — and thus, therefore (HSK 4)
+* 避开 (bìkāi) — to avoid (outside HSK)
 
 ---
 
@@ -42,8 +60,13 @@ Source: https://mandarinbean.com/lend-money/
 
 Если же он станет избегать меня из-за того, что я не дал взаймы, значит, возможно, он ценит нашу дружбу меньше этих денег.
 
+If he avoids me because I didn’t lend him money, then maybe he thinks our friendship isn’t worth as much as that money.
+
 * 如果 (rúguǒ) — если (HSK 3)
 * 不如 (bùrú) — уступать, не стоить (HSK 5)
+
+* 如果 (rúguǒ) — if (HSK 3)
+* 不如 (bùrú) — not as good as, not worth (HSK 5)
 
 ---
 
@@ -51,8 +74,13 @@ Source: https://mandarinbean.com/lend-money/
 
 Поэтому я не даю друзьям в долг, но готов подарить им деньги — и если они не вернутся, ничего страшного.
 
+So I won’t lend money to a friend, though I will give money to a friend as a gift—even if I can’t get it back, it doesn’t matter.
+
 * 把 (bǎ) — предлог прямого дополнения (HSK 3)
 * 拿回 (náhuí) — забрать обратно (вне HSK)
+
+* 把 (bǎ) — direct object marker (HSK 3)
+* 拿回 (náhuí) — to take back (outside HSK)
 
 ---
 

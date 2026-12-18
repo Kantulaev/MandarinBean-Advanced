@@ -1,8 +1,8 @@
 # Deaf lawyer
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5127.mp3)
+🎧 [Audio](17%20-%20Deaf%20lawyer.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5127.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5127.mp3"></audio>
+<audio controls src="17%20-%20Deaf%20lawyer.mp3"></audio>
 
 Source: https://mandarinbean.com/deaf-lawyer/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 По данным второго общенационального выборочного обследования людей с инвалидностью, в Китае насчитывается 27,8 миллиона человек с нарушениями слуха.
 
+Data from the Second National Sample Survey on Disability shows that the number of people with hearing disabilities in China reaches 27.8 million.
+
 * 残疾人 (cánjírén) — человек с инвалидностью (вне HSK)
 * 抽样 (chōuyàng) — выборочный, отбор проб (вне HSK)
+
+* 残疾人 (cánjírén) — person with a disability (outside HSK)
+* 抽样 (chōuyàng) — sampling, random sample (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 В конце 2020 года среди людей с нарушением слуха появилась первая в Китае глухая женщина-юрист — её зовут Тань Тин.
 
+At the end of 2020, China's first deaf lawyer emerged among these hearing-impaired individuals; her name is Tan Ting.
+
 * 聋人 (lóngrén) — глухой человек (вне HSK)
+
+* 聋人 (lóngrén) — deaf person (outside HSK)
 
 ---
 
@@ -29,8 +38,13 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 В восемь лет Тань Тин заболела отитом, но из-за неправильного лечения полностью потеряла слух.
 
+At age eight, Tan Ting came down with otitis media, and due to improper treatment she eventually lost her hearing and became deaf.
+
 * 中耳炎 (zhōng'ěryán) — отит среднего уха (вне HSK)
 * 恰当 (qiàdàng) — надлежащий, правильный (HSK 6)
+
+* 中耳炎 (zhōng'ěryán) — middle ear infection (otitis media) (outside HSK)
+* 恰当 (qiàdàng) — appropriate, proper (HSK 6)
 
 ---
 
@@ -38,13 +52,19 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Она начала привыкать жить в мире без звуков и лишь спустя пять лет поступила в коррекционную школу.
 
+She began learning to adapt to a world without sound, and only entered a special education school five years later.
+
 ---
 
 谭婷的成长期是中国特殊教育刚开始发展的时候，全国各地有各种各样的特殊学校，教学质量、教材的使用等都参差不齐。
 
 Её взросление пришлось на годы становления специального образования в Китае: по всей стране работали разные школы, но качество преподавания и учебники сильно различались.
 
+Tan Ting's growing-up years coincided with when China's special education had just begun developing; all kinds of special schools existed nationwide, and teaching quality and textbook usage were uneven.
+
 * 参差不齐 (cēncī-bùqí) — неровный, разного уровня (вне HSK)
+
+* 参差不齐 (cēncī-bùqí) — uneven, of varying levels (outside HSK)
 
 ---
 
@@ -52,11 +72,15 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Но Тань Тин упорно трудилась, посвящая всё время учёбе; к старшим классам на всей параллели осталось всего четверо учеников.
 
+However, Tan Ting worked very hard and put all her time into studying; by high school, only four students remained in her entire grade.
+
 ---
 
 高考后，她成功考进了重庆师范大学的特殊教育专业，成为了那一年这个高中唯一的大学生。
 
 После выпускных экзаменов она поступила на факультет специального образования Чунцинского педагогического университета, став в тот год единственной выпускницей школы, попавшей в вуз.
+
+After the gaokao, she successfully gained admission to Chongqing Normal University's special education major, becoming the only college student from that high school that year.
 
 ---
 
@@ -64,8 +88,13 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 По плану она должна была стать педагогом-дефектологом, но случайно увидела объявление о наборе глухого помощника юриста — эта новость привела её в неописуемый восторг, и она поставила цель стать адвокатом.
 
+As planned, Tan Ting might have become a special education teacher. Yet by chance she saw a recruitment notice for deaf legal assistants, which overjoyed her and led her to set the goal of becoming a lawyer.
+
 * 助理 (zhùlǐ) — помощник, ассистент (вне HSK)
 * 喜出望外 (xǐchū-wàngwài) — обрадоваться сверх всяких ожиданий (HSK 6)
+
+* 助理 (zhùlǐ) — assistant (outside HSK)
+* 喜出望外 (xǐchū-wàngwài) — overjoyed beyond all expectations (HSK 6)
 
 ---
 
@@ -73,7 +102,11 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Чтобы стать юристом, необходимо сдать государственный квалификационный экзамен по праву. Он сложен даже для обычных выпускников — его сдают лишь 10%, а для глухого человека задача ещё труднее.
 
+To become a lawyer, one must pass the national judicial exam. This exam is difficult even for hearing people—with a pass rate of only 10%—and even harder for deaf people.
+
 * 司法 (sīfǎ) — судебный, юридический (HSK 6)
+
+* 司法 (sīfǎ) — judicial, legal (HSK 6)
 
 ---
 
@@ -81,11 +114,15 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Ведь глухим людям бывает сложнее усвоить многие повседневные юридические и бытовые понятия.
 
+Because deaf people find understanding many matters of general knowledge harder than ordinary people.
+
 ---
 
 谭婷自从开始准备司法考试之后，每天早上六点学习到晚上十点。因为各种压力，和她一起准备考试的很多人都渐渐放弃了。
 
 Начав подготовку к экзамену, Тань Тин училась каждый день с шести утра до десяти вечера; многие из тех, кто готовился вместе с ней, не выдержали давления и постепенно сдались.
+
+After Tan Ting began preparing for the judicial exam, she studied from 6 a.m. to 10 p.m. every day. Because of various pressures, many people preparing alongside her gradually gave up.
 
 ---
 
@@ -93,15 +130,23 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Тань Тин дважды провалилась, но с третьей попытки всё-таки сдала экзамен.
 
+Tan Ting failed twice and finally passed the exam on her third attempt.
+
 ---
 
 因为谭婷是聋人，所以她或许是中国40万律师里唯一不能上庭的。她的工作将主要集中在法庭下。
 
 Поскольку она не слышит, среди 400 тысяч юристов Китая она, возможно, единственная, кто не может выступать в зале суда — её работа будет сосредоточена на досудебной юридической помощи.
 
+Because Tan Ting is deaf, she may be the only one among China's 400,000 lawyers who cannot appear in court. Her work will focus mainly outside the courtroom.
+
 * 或许 (huòxǔ) — возможно (HSK 6)
 * 上庭 (shàngtíng) — выступать в суде (вне HSK)
 * 法庭 (fǎtíng) — суд, зал суда (HSK 6)
+
+* 或许 (huòxǔ) — perhaps (HSK 6)
+* 上庭 (shàngtíng) — to appear in court (outside HSK)
+* 法庭 (fǎtíng) — courtroom, court of law (HSK 6)
 
 ---
 
@@ -109,7 +154,11 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Она мечтает дать большему числу глухих прочные правовые знания, чтобы уменьшить трудности в их жизни.
 
+She wants more deaf people to have sound legal knowledge and face fewer difficulties.
+
 * 健全 (jiànquán) — полноценный, прочный, развитый (HSK 6)
+
+* 健全 (jiànquán) — sound, well-developed, complete (HSK 6)
 
 ---
 
@@ -117,7 +166,11 @@ Source: https://mandarinbean.com/deaf-lawyer/
 
 Сегодня она стала мостом между миром глухих и слышащих, помогая всё большему числу глухих людей «быть услышанными».
 
+Now she has become a bridge between deaf people and hearing people, striving to help more deaf people 'be heard.'
+
 * 桥梁 (qiáoliáng) — мост, связующее звено (HSK 6)
+
+* 桥梁 (qiáoliáng) — bridge, connecting link (HSK 6)
 
 ---
 

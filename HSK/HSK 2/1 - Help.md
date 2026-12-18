@@ -1,8 +1,8 @@
 # Help
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Help_-_2003.mp3)
+🎧 [Audio](1%20-%20Help.mp3) · [online](https://traffic.libsyn.com/learnchinese/Help_-_2003.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Help_-_2003.mp3"></audio>
+<audio controls src="1%20-%20Help.mp3"></audio>
 
 Source: https://mandarinbean.com/help-bangmang/
 
@@ -12,11 +12,19 @@ Source: https://mandarinbean.com/help-bangmang/
 
 Пожилой человек подошёл к молодому человеку и спросил: «Молодой человек, не могли бы вы написать для меня адрес на открытке?»
 
+An elderly man walked up to a young man and asked, “Sir, could you please write the address on this postcard for me?”
+
 * 老人 (lǎorén) — пожилой человек, старик (вне HSK)
 * 年轻 (niánqīng) — молодой (HSK 3)
 * 帮 (bāng) — помогать (HSK 3)
 * 明信片 (míngxìnpiàn) — почтовая открытка (вне HSK)
 * 地址 (dìzhǐ) — адрес (HSK 4)
+
+* 老人 (lǎorén) — elderly person, old man (outside HSK)
+* 年轻 (niánqīng) — young (HSK 3)
+* 帮 (bāng) — to help (HSK 3)
+* 明信片 (míngxìnpiàn) — postcard (outside HSK)
+* 地址 (dìzhǐ) — address (HSK 4)
 
 ---
 
@@ -24,7 +32,11 @@ Source: https://mandarinbean.com/help-bangmang/
 
 «Конечно», — ответил молодой человек и написал адрес под диктовку старика.
 
+“Sure,” the young man wrote down the address just as the old man said.
+
 * 照 (zhào) — согласно, по (HSK 4)
+
+* 照 (zhào) — according to (HSK 4)
 
 ---
 
@@ -32,13 +44,19 @@ Source: https://mandarinbean.com/help-bangmang/
 
 Старик сказал: «Напишите ещё несколько слов, хорошо? Спасибо!»
 
+The old man said, “Could you also write a few words for me, please? Thank you!”
+
 ---
 
 “好吧。”年轻人照老人的话写好后，笑着问：“还有什么要帮忙的吗？”
 
 «Ладно», — ответил молодой человек, записал продиктованное и с улыбкой спросил: «Нужно помочь ещё с чем-нибудь?»
 
+“Alright,” the young man said after writing down what the old man dictated, and asked with a smile, “Is there anything else you need help with?”
+
 * 帮忙 (bāngmáng) — помогать, оказывать помощь (HSK 3)
+
+* 帮忙 (bāngmáng) — to help, to give a hand (HSK 3)
 
 ---
 
@@ -46,7 +64,11 @@ Source: https://mandarinbean.com/help-bangmang/
 
 «Ещё одна мелочь, — сказал старик, глядя на открытку, — припишите, пожалуйста, несколько слов: “Почерк очень некрасивый, не обращайте внимания”».
 
+“One more small thing,” the old man said, looking at the postcard. “Please add a few more words: ‘The handwriting is very poor, please don’t mind it.’”
+
 * 在意 (zàiyì) — обращать внимание, принимать близко к сердцу (вне HSK)
+
+* 在意 (zàiyì) — to pay attention to, to mind (outside HSK)
 
 ---
 

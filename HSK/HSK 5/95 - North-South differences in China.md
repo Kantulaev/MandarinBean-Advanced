@@ -1,8 +1,8 @@
 # North-South differences in China
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/North-South_differences_in_China_-_5083.mp3)
+🎧 [Audio](95%20-%20North-South%20differences%20in%20China.mp3) · [online](https://traffic.libsyn.com/learnchinese/North-South_differences_in_China_-_5083.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/North-South_differences_in_China_-_5083.mp3"></audio>
+<audio controls src="95%20-%20North-South%20differences%20in%20China.mp3"></audio>
 
 Source: https://mandarinbean.com/north-south-differences-in-china/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/north-south-differences-in-china/
 
 Мы знаем, что Китай огромен; географическое положение, климатические особенности, история, культура, обычаи, а также политическая и экономическая жизнь юга и севера страны различаются, что и породило заметные различия между Югом и Севером Китая.
 
+We know China is huge; because northern and southern China differ in geographical location, climate characteristics, history and culture, customs and habits, and political and economic activities, this has created marked differences between northern and southern China.
+
 * 显著 (xiǎnzhù) — заметный, значительный, ярко выраженный (HSK 6)
 * 差异 (chāyì) — различие, расхождение (HSK 6)
+
+* 显著 (xiǎnzhù) — noticeable, significant, pronounced (HSK 6)
+* 差异 (chāyì) — difference, discrepancy (HSK 6)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/north-south-differences-in-china/
 
 Что касается климата, на юге сезон дождей длиннее, приходится на лето и осень, и воздух там более влажный, а на севере осадков меньше и климат более засушливый.
 
+In terms of climate, the rainy season in the south is longer, concentrated in summer and autumn, and relatively humid; whereas the north has less precipitation and is relatively dry.
+
 * 降水 (jiàngshuǐ) — осадки (атмосферные) (вне HSK)
+
+* 降水 (jiàngshuǐ) — precipitation (outside HSK)
 
 ---
 
@@ -29,13 +38,19 @@ Source: https://mandarinbean.com/north-south-differences-in-china/
 
 В силу исторических причин на севере Китая традиционно активнее развивалась военная и политическая жизнь, а на юге — экономика и культурная индустрия.
 
+For historical reasons, military and political activities have been more active in northern China, while economic and cultural industries are more developed in the south.
+
 ---
 
 文化方面，北方大部分地区都是北方方言区，交流没有什么问题。
 
 В культурном отношении большая часть севера относится к зоне северных диалектов, поэтому проблем с общением там почти не возникает.
 
+Culturally, most of the north belongs to the northern Mandarin dialect area, so communication presents few problems.
+
 * 方言 (fāngyán) — диалект (вне HSK)
+
+* 方言 (fāngyán) — dialect (outside HSK)
 
 ---
 
@@ -43,11 +58,15 @@ Source: https://mandarinbean.com/north-south-differences-in-china/
 
 На юге же из-за сложного рельефа сформировалось множество диалектов, которые сильно отличаются друг от друга.
 
+The south, however, has a more complex geographical environment, so there are many dialects with huge differences.
+
 ---
 
 中国的南方北方还有很多差异，你还知道什么？
 
 Между Югом и Севером Китая есть ещё немало различий — а какие знаешь ты?
+
+There are many more differences between northern and southern China—what else do you know?
 
 ---
 

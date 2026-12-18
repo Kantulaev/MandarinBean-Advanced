@@ -1,8 +1,8 @@
 # 5 Myths about animals we need to stop getting wrong
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/5_Myths_about_animals_we_need_to_stop_getting_wrong_-_6003.mp3)
+🎧 [Audio](5%20-%205%20Myths%20about%20animals%20we%20need%20to%20stop%20getting%20wrong.mp3) · [online](https://traffic.libsyn.com/learnchinese/5_Myths_about_animals_we_need_to_stop_getting_wrong_-_6003.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/5_Myths_about_animals_we_need_to_stop_getting_wrong_-_6003.mp3"></audio>
+<audio controls src="5%20-%205%20Myths%20about%20animals%20we%20need%20to%20stop%20getting%20wrong.mp3"></audio>
 
 Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-wrong/
 
@@ -12,17 +12,23 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 
 Мир животных всегда полон удивительных фактов.
 
+The animal world is always full of many amazing facts.
+
 ---
 
 但是有一些却是被我们夸大、误导了。
 
 Однако некоторые из них оказались преувеличены и искажены.
 
+However, some of them have been exaggerated and misrepresented by us.
+
 ---
 
 下面是几个关于动物常见的误解，以及它们背后的真相。
 
 Ниже приведены несколько распространённых заблуждений о животных и правда, скрывающаяся за ними.
+
+Below are several common misconceptions about animals, along with the truths behind them.
 
 ---
 
@@ -32,14 +38,22 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 Заблуждение 1: Собаки и кошки — дальтоники.
 Хотя учёные считают, что способность собак различать цвета составляет лишь одну седьмую от человеческой, и кошки, и собаки различают синий и зелёный, а в условиях слабого освещения видят лучше людей.
 
+Misconception 1: Dogs and cats are colorblind
+Although scientists believe dogs' ability to distinguish colors is only one-seventh that of humans, both cats and dogs can distinguish blue and green, and their vision in low-light environments is better than humans'.
+
 * 色盲 (sèmáng) — дальтоник, дальтонизм (вне HSK)
 * 弱光 (ruòguāng) — слабое освещение (вне HSK)
+
+* 色盲 (sèmáng) — color-blind, color blindness (outside HSK)
+* 弱光 (ruòguāng) — dim light (outside HSK)
 
 ---
 
 每种动物看到的颜色和人类都不同。
 
 Каждый вид животных воспринимает цвета иначе, чем человек.
+
+Every animal sees colors differently from humans.
 
 ---
 
@@ -49,7 +63,12 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 Заблуждение 2: Люди произошли от горилл.
 У горилл и людей действительно много общего: их ДНК совпадает примерно на 98,8%, и 6–8 миллионов лет назад у них был общий предок, но с тех пор многое изменилось.
 
+Misconception 2: Humans evolved from gorillas
+Gorillas and humans do share many similarities—roughly 98.8% of our DNA is identical, and we shared a common ancestor 6 to 8 million years ago—yet a lot has changed since then.
+
 * 大猩猩 (dàxīngxing) — горилла (вне HSK)
+
+* 大猩猩 (dàxīngxing) — gorilla (outside HSK)
 
 ---
 
@@ -57,7 +76,11 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 
 Современные гориллы эволюционировали в отдельную ветвь семейства приматов.
 
+Modern gorillas evolved into a separate branch of the ape family.
+
 * 猿猴 (yuánhóu) — человекообразные обезьяны, приматы (вне HSK)
+
+* 猿猴 (yuánhóu) — apes, primates (outside HSK)
 
 ---
 
@@ -67,8 +90,14 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 Заблуждение 3: Летучие мыши слепы.
 Хотя многие летучие мыши ориентируются с помощью эхолокации, все они способны видеть.
 
+Misconception 3: Bats are blind
+Although many bats use echolocation to navigate, all bats are able to see.
+
 * 蝙蝠 (biānfú) — летучая мышь (вне HSK)
 * 回声定位 (huíshēng dìngwèi) — эхолокация (вне HSK)
+
+* 蝙蝠 (biānfú) — bat (outside HSK)
+* 回声定位 (huíshēng dìngwèi) — echolocation (outside HSK)
 
 ---
 
@@ -78,14 +107,22 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 Заблуждение 4: Жирафы спят всего по 30 минут в день.
 Обычно жирафы спят ночью и дополнительно дремлют после обеда.
 
+Misconception 4: Giraffes only sleep 30 minutes a day
+Giraffes usually sleep at night and take short naps in the afternoon.
+
 * 长颈鹿 (chángjǐnglù) — жираф (вне HSK)
 * 小睡 (xiǎoshuì) — вздремнуть, короткий дневной сон (вне HSK)
+
+* 长颈鹿 (chángjǐnglù) — giraffe (outside HSK)
+* 小睡 (xiǎoshuì) — nap, short daytime sleep (outside HSK)
 
 ---
 
 总体而言，每头长颈鹿每天大约睡4.6个小时。
 
 В общей сложности каждый жираф спит около 4,6 часа в сутки.
+
+Overall, each giraffe sleeps roughly 4.6 hours per day.
 
 ---
 
@@ -95,13 +132,20 @@ Source: https://mandarinbean.com/5-myths-about-animals-we-need-to-stop-getting-w
 Заблуждение 5: Память золотой рыбки длится не больше секунды.
 На самом деле память у золотых рыбок довольно хорошая.
 
+Misconception 5: A goldfish's memory lasts no more than one second
+Goldfish actually have a fairly good memory.
+
 * 金鱼 (jīnyú) — золотая рыбка (вне HSK)
+
+* 金鱼 (jīnyú) — goldfish (outside HSK)
 
 ---
 
 它们对事物的记忆力可以长达几个月，而不像许多人所说的只有几秒。
 
 Они способны запоминать события на несколько месяцев, а вовсе не на пару секунд, как утверждают многие.
+
+Their memory of things can last for several months, rather than just a few seconds as many people claim.
 
 ---
 

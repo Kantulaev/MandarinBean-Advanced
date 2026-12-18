@@ -1,8 +1,8 @@
 # The MOOC of China
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_MOOC_of_China_-_5099.mp3)
+🎧 [Audio](110%20-%20The%20MOOC%20of%20China.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_MOOC_of_China_-_5099.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_MOOC_of_China_-_5099.mp3"></audio>
+<audio controls src="110%20-%20The%20MOOC%20of%20China.mp3"></audio>
 
 Source: https://mandarinbean.com/the-mooc-of-china/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/the-mooc-of-china/
 
 «Мукэ» — это английская аббревиатура MOOC, означающая массовые открытые онлайн-курсы.
 
+'Muke' is the English MOOC, meaning Massive Open Online Course.
+
 * 慕课 (mùkè) — МООК, массовые открытые онлайн-курсы (вне HSK)
 * 在线 (zàixiàn) — онлайн, в сети (вне HSK)
+
+* 慕课 (mùkè) — MOOC (massive open online course) (outside HSK)
+* 在线 (zàixiàn) — online (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/the-mooc-of-china/
 
 Шесть лет назад движение МООК в Китае только зарождалось, а в этом году Министерство образования КНР уже выпустило вторую партию из 801 образцового онлайн-курса национального уровня.
 
+Six years ago, China's MOOCs had just begun; this year, China's Ministry of Education has already launched the second batch of 801 national-level top-quality MOOCs.
+
 * 精品 (jīngpǐn) — отборный, образцовый продукт (вне HSK)
+
+* 精品 (jīngpǐn) — select, high-quality product (outside HSK)
 
 ---
 
@@ -29,7 +38,11 @@ Source: https://mandarinbean.com/the-mooc-of-china/
 
 Пройдя путь с нуля до масштабного расцвета, Китай на сегодняшний день запустил в сети уже 12 500 онлайн-курсов, которые привлекли свыше 200 миллионов прослушиваний.
 
+From nothing to something, from small to large, and from weak to strong, China now has 12,500 MOOCs online, with over 200 million learner enrollments.
+
 * 上线 (shàngxiàn) — запускаться онлайн, выходить в сеть (вне HSK)
+
+* 上线 (shàngxiàn) — to launch online, to go live (outside HSK)
 
 ---
 
@@ -37,7 +50,11 @@ Source: https://mandarinbean.com/the-mooc-of-china/
 
 Для традиционного очного обучения это совершенно немыслимые масштабы.
 
+These are all massive numbers unimaginable in traditional classrooms.
+
 * 庞大 (pángdà) — колоссальный, огромный (HSK 6)
+
+* 庞大 (pángdà) — colossal, enormous (HSK 6)
 
 ---
 
@@ -45,7 +62,11 @@ Source: https://mandarinbean.com/the-mooc-of-china/
 
 Такая модель развития образования с помощью интернета имеет огромное значение и вносит весомый вклад в образовательное равенство, позволяя даже жителям отдалённых районов получать качественные знания.
 
+This model of using the internet to advance education is very meaningful and has also made a huge contribution to educational equity, allowing people in remote areas to receive a good education too.
+
 * 偏远 (piānyuǎn) — отдалённый, глухой (о местности) (вне HSK)
+
+* 偏远 (piānyuǎn) — remote, out-of-the-way (outside HSK)
 
 ---
 

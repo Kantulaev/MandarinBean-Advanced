@@ -1,8 +1,8 @@
 # Pretend to go to work
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5143.mp3)
+🎧 [Audio](20%20-%20Pretend%20to%20go%20to%20work.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5143.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5143.mp3"></audio>
+<audio controls src="20%20-%20Pretend%20to%20go%20to%20work.mp3"></audio>
 
 Source: https://mandarinbean.com/pretend-to-go-to-work/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 В последние годы крупные компании постоянно проводят сокращения, малый бизнес с трудом выживает, и безработных становится всё больше.
 
+In recent years, big companies have kept laying off staff while small companies struggle to survive, leaving more and more people unemployed.
+
 * 裁员 (cáiyuán) — сокращать штат, увольнять сотрудников (вне HSK)
 * 生存 (shēngcún) — выживать, существовать (HSK 6)
 * 艰难 (jiānnán) — тяжёлый, трудный (HSK 6)
+
+* 裁员 (cáiyuán) — to lay off staff (outside HSK)
+* 生存 (shēngcún) — to survive, to exist (HSK 6)
+* 艰难 (jiānnán) — hard, difficult (HSK 6)
 
 ---
 
@@ -22,7 +28,11 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Пока есть работа, многие мечтают «лечь плашмя» и уйти на раннюю пенсию, но, действительно потеряв работу, начинают притворяться, что продолжают ходить в офис.
 
+Many people wanted to 'lie flat' and retire early while they had jobs, yet once they actually lose their jobs, they start pretending to go to work.
+
 * 躺平 (tǎngpíng) — «лечь плашмя», отказаться от гонки за успехом (вне HSK)
+
+* 躺平 (tǎngpíng) — lying flat (opting out of the rat race) (outside HSK)
 
 ---
 
@@ -30,15 +40,23 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Для них куда тяжелее самой безработицы — признаться в ней родным: самая прямая причина «притворной работы» кроется именно в давлении со стороны семьи.
 
+For them, telling their families they lost their job is harder than losing the job itself. The most direct reason for pretending to work is pressure from family.
+
 ---
 
 如果你还没结婚，那需要隐瞒的对象主要是父母。对于父母来说，本来平常的事情可能会让他们胡思乱想、寝食难安。
 
 Если вы не женаты, скрывать приходится прежде всего от родителей: вполне обычная жизненная ситуация может заставить их изводить себя тревожными мыслями и лишить сна и покоя.
 
+If you aren't married yet, the people you need to hide it from are mainly your parents. Ordinary setbacks might cause parents to overthink and lose sleep and appetite.
+
 * 隐瞒 (yǐnmán) — скрывать, утаивать (HSK 6)
 * 胡思乱想 (húsī-luànxiǎng) — накручивать себя, предаваться тревожным домыслам (вне HSK)
 * 寝食难安 (qǐnshí-nán'ān) — лишиться сна и аппетита от тревоги (вне HSK)
+
+* 隐瞒 (yǐnmán) — to conceal, to hide (HSK 6)
+* 胡思乱想 (húsī-luànxiǎng) — to overthink anxiously, to let one's imagination run wild (outside HSK)
+* 寝食难安 (qǐnshí-nán'ān) — unable to sleep or eat from worry (outside HSK)
 
 ---
 
@@ -46,13 +64,19 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Если же вы в браке, к списку тех, от кого приходится скрываться, добавляются супруг, дети, а порой и родители супруга.
 
+And if you're already married, the people you have to hide it from may also include your spouse, children, and even your spouse's parents.
+
 ---
 
 除此之外，还要应付亲戚、邻居等人。总之，如果你把失业的痛苦分享出去，只会得到更多的痛苦。
 
 Кроме того, нужно ещё как-то отбиваться от вопросов родственников и соседей. Словом, если поделиться болью от потери работы, страданий станет только больше.
 
+On top of that, you have to handle relatives, neighbors, and others. In short, sharing the pain of unemployment only brings back even more pain.
+
 * 应付 (yìngfu) — отделываться, справляться (с расспросами) (HSK 6)
+
+* 应付 (yìngfu) — to brush off, to handle (questions) (HSK 6)
 
 ---
 
@@ -60,15 +84,23 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Поэтому многие выбирают скрыть факт увольнения и делать вид, что ходят на работу.
 
+So many people choose to hide the fact of being unemployed and pretend to go to work.
+
 ---
 
 假装上班不仅考验心态，还考验演技。
 
 «Притворная работа» — это испытание не только для психики, но и для актёрского мастерства.
 
+Pretending to go to work tests not only mindset, but also acting skills.
+
 * 考验 (kǎoyàn) — испытывать, проверять на прочность (HSK 6)
 * 心态 (xīntài) — душевный настрой, психическое состояние (HSK 6)
 * 演技 (yǎnjì) — актёрская игра (вне HSK)
+
+* 考验 (kǎoyàn) — to test, to put to the test (HSK 6)
+* 心态 (xīntài) — mindset, mental state (HSK 6)
+* 演技 (yǎnjì) — acting skills (outside HSK)
 
 ---
 
@@ -76,8 +108,13 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Тем, кто живёт отдельно в другом городе, достаточно выдерживать звонки и видеосвязь, а вот живущим вместе с семьёй скрывать правду куда сложнее.
 
+If you live alone away from home, you have to manage phone calls or video chats. If you live with family, keeping up the cover is even harder.
+
 * 独自 (dúzì) — в одиночку, самостоятельно (HSK 6)
 * 应对 (yìngduì) — справляться, реагировать (вне HSK)
+
+* 独自 (dúzì) — alone, on one's own (HSK 6)
+* 应对 (yìngduì) — to cope, to respond (outside HSK)
 
 ---
 
@@ -85,9 +122,15 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Приходится не только подолгу лгать, но и разыгрывать привычный распорядок дня — уходить рано утром и возвращаться поздно вечером.
 
+Not only must you lie over a long period, you also have to act out your workday routine of leaving early and coming home late.
+
 * 撒谎 (sāhuǎng) — лгать (HSK 6)
 * 扮演 (bànyǎn) — играть роль, изображать (HSK 6)
 * 早出晚归 (zǎochū-wǎnguī) — уходить рано утром и возвращаться поздно вечером (вне HSK)
+
+* 撒谎 (sāhuǎng) — to lie, to tell lies (HSK 6)
+* 扮演 (bànyǎn) — to play a role, to pretend (HSK 6)
+* 早出晚归 (zǎochū-wǎnguī) — to leave early in the morning and return late at night (outside HSK)
 
 ---
 
@@ -95,7 +138,11 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Таких людей обычно можно встретить в публичных библиотеках, платных коворкингах, кофейнях, фастфудах или парках, где они тихо проводят целый день.
 
+These people pretending to work generally appear at public libraries, paid study rooms, cafes, fast-food restaurants, parks, and similar places, quietly spending the whole day.
+
 * 自习室 (zìxíshì) — зал для самостоятельных занятий, тихий коворкинг (вне HSK)
+
+* 自习室 (zìxíshì) — self-study hall, quiet study coworking space (outside HSK)
 
 ---
 
@@ -103,13 +150,19 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Владельцы машин каждое утро выезжают из дома, паркуются где-нибудь, сидят в телефоне или спят в салоне, а к концу рабочего дня вовремя возвращаются домой.
 
+Car owners drive out every day, find a place to park, then play on their phones or sleep in the car before driving home on time after work hours.
+
 ---
 
 虽然看起来很绝望，但是他们大部分都还是会积极解决问题。
 
 Хотя со стороны это выглядит отчаянно, большинство из них всё же активно ищет выход из положения.
 
+Though it looks desperate, most of them still actively work to solve their situation.
+
 * 绝望 (juéwàng) — отчаянный, отчаяние (HSK 6)
+
+* 绝望 (juéwàng) — desperate, despair (HSK 6)
 
 ---
 
@@ -117,7 +170,11 @@ Source: https://mandarinbean.com/pretend-to-go-to-work/
 
 Кто-то заново ищет работу, кто-то готовится к экзаменам, кто-то меняет профессию или переезжает в другой город… Как бы то ни было, пора «притворной работы» однажды закончится, и начнётся новый этап.
 
+Some look for jobs again, some study for exams, some switch industries, and some move cities... either way, the days of pretending to work will eventually end and give way to a fresh start.
+
 * 求职 (qiúzhí) — искать работу (вне HSK)
+
+* 求职 (qiúzhí) — to look for a job, job hunting (outside HSK)
 
 ---
 

@@ -1,8 +1,8 @@
 # Continuation of love
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Continuation_of_love_-_6012.mp3)
+🎧 [Audio](118%20-%20Continuation%20of%20love.mp3) · [online](https://traffic.libsyn.com/learnchinese/Continuation_of_love_-_6012.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Continuation_of_love_-_6012.mp3"></audio>
+<audio controls src="118%20-%20Continuation%20of%20love.mp3"></audio>
 
 Source: https://mandarinbean.com/continuation-of-love/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/continuation-of-love/
 
 Недавно в одной из китайских больниц пациентка, у которой была констатирована смерть мозга, стала донором печени, поджелудочной железы и обеих роговиц глаз — её пожертвование подарит надежду четырём людям.
 
+Recently at a hospital in China, a brain-dead patient donated her liver, pancreas, and two corneas; this donation will bring hope to four people.
+
 * 脑死亡 (nǎosǐwáng) — смерть мозга (вне HSK)
 * 胰腺 (yíxiàn) — поджелудочная железа (вне HSK)
 * 眼角膜 (yǎnjiǎomó) — роговица глаза (вне HSK)
+
+* 脑死亡 (nǎosǐwáng) — brain death (outside HSK)
+* 胰腺 (yíxiàn) — pancreas (outside HSK)
+* 眼角膜 (yǎnjiǎomó) — cornea (outside HSK)
 
 ---
 
@@ -22,8 +28,13 @@ Source: https://mandarinbean.com/continuation-of-love/
 
 Четыре года назад сама эта женщина из-за уремии перенесла пересадку донорской почки.
 
+And four years earlier, this donor had received a kidney transplant from organ donation due to uremia.
+
 * 尿毒症 (niàodúzhèng) — уремия, терминальная почечная недостаточность (вне HSK)
 * 移植 (yízhí) — трансплантация, пересадка (органов) (вне HSK)
+
+* 尿毒症 (niàodúzhèng) — uremia, end-stage kidney failure (outside HSK)
+* 移植 (yízhí) — transplantation (of organs) (outside HSK)
 
 ---
 
@@ -31,13 +42,19 @@ Source: https://mandarinbean.com/continuation-of-love/
 
 Теперь она решила передать эту эстафету добра дальше, подарив надежду другим.
 
+Now, she chose to pass on this love and bring hope to more people.
+
 ---
 
 这也是中国首例器官捐献受益者去世后的器官捐献。
 
 Это первый в Китае случай, когда человек, ранее получивший донорский орган, после своей смерти сам стал донором органов.
 
+This is also China's first case of organ donation after death by a former organ transplant recipient.
+
 * 受益者 (shòuyìzhě) — бенефициар, получатель помощи (вне HSK)
+
+* 受益者 (shòuyìzhě) — beneficiary, recipient (outside HSK)
 
 ---
 

@@ -1,8 +1,8 @@
 # The Weather I Like
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_Weather_I_Like-3073.mp3)
+🎧 [Audio](88%20-%20The%20Weather%20I%20Like.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_Weather_I_Like-3073.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_Weather_I_Like-3073.mp3"></audio>
+<audio controls src="88%20-%20The%20Weather%20I%20Like.mp3"></audio>
 
 Source: https://mandarinbean.com/the-weather-i-like/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-weather-i-like/
 
 В одном ресторане посетитель спросил официанта: «Скажите, вы знаете, какая завтра будет погода?»
 
+In a restaurant, a guest asked the waiter: "Excuse me, do you know what tomorrow's weather will be like?"
+
 * 饭馆 (fànguǎn) — ресторан (вне HSK)
+
+* 饭馆 (fànguǎn) — restaurant (outside HSK)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/the-weather-i-like/
 
 Официант с улыбкой ответил: «Обязательно такая, какая мне нравится».
 
+The waiter smiled and said: "It will definitely be the kind of weather I like."
+
 ---
 
 客人感到很奇怪，问："你怎么知道会是你喜欢的天气呢?"
 
 Посетитель удивился и спросил: «Откуда вы знаете, что она вам понравится?»
 
+The guest felt puzzled and asked: "How do you know it will be the kind of weather you like?"
+
 * 感到 (gǎndào) — чувствовать (HSK 4)
+
+* 感到 (gǎndào) — to feel (HSK 4)
 
 ---
 
@@ -34,9 +44,15 @@ Source: https://mandarinbean.com/the-weather-i-like/
 
 Официант ответил: «Я предпочитаю встречать всё, что со мной происходит, с позитивным настроем. Поэтому, хоть я и не знаю, какой завтра будет погода, она точно придётся мне по душе».
 
+The waiter replied: "I like facing whatever comes my way with a positive attitude. So even though I don't know what tomorrow's weather will be, it will definitely be weather I like."
+
 * 积极 (jījí) — позитивный, активный (HSK 4)
 * 态度 (tàidù) — отношение, настрой (HSK 4)
 * 面对 (miànduì) — сталкиваться лицом к лицу, встречать (HSK 5)
+
+* 积极 (jījí) — positive, active (HSK 4)
+* 态度 (tàidù) — attitude, mindset (HSK 4)
+* 面对 (miànduì) — to face (HSK 5)
 
 ---
 
@@ -44,10 +60,17 @@ Source: https://mandarinbean.com/the-weather-i-like/
 
 Радостная жизнь рождается из радостных мыслей.
 
+A joyful life is created by joyful thoughts.
+
 * 愉快 (yúkuài) — радостный, приятный (HSK 4)
 * 由 (yóu) — посредством, от (HSK 4)
 * 思想 (sīxiǎng) — мысли, мышление (HSK 5)
 * 造成 (zàochéng) — создавать, вызывать (HSK 5)
+
+* 愉快 (yúkuài) — joyful, pleasant (HSK 4)
+* 由 (yóu) — by, from (HSK 4)
+* 思想 (sīxiǎng) — thoughts, thinking (HSK 5)
+* 造成 (zàochéng) — to create, to cause (HSK 5)
 
 ---
 
@@ -55,8 +78,13 @@ Source: https://mandarinbean.com/the-weather-i-like/
 
 Ваш настрой определяет настроение, влияет на здоровье и даже способен изменить судьбу.
 
+Your attitude determines your mood, affects your health, and can even change your destiny.
+
 * 甚至 (shènzhì) — даже (HSK 4)
 * 命运 (mìngyùn) — судьба (HSK 5)
+
+* 甚至 (shènzhì) — even (HSK 4)
+* 命运 (mìngyùn) — fate, destiny (HSK 5)
 
 ---
 

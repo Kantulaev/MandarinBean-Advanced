@@ -1,8 +1,8 @@
 # Meat-free diet?
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Meat-free_diet_-_5097.mp3)
+🎧 [Audio](108%20-%20Meat-free%20diet.mp3) · [online](https://traffic.libsyn.com/learnchinese/Meat-free_diet_-_5097.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Meat-free_diet_-_5097.mp3"></audio>
+<audio controls src="108%20-%20Meat-free%20diet.mp3"></audio>
 
 Source: https://mandarinbean.com/meat-free-diet/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/meat-free-diet/
 
 Как сообщается, ради заботы о планете один детский сад в Швеции проведёт эксперимент по безмясному питанию для детей от одного года до шести лет.
 
+According to reports, to make the Earth better, a kindergarten in Sweden will conduct a meatless-diet experiment on children aged one to six.
+
 * 无肉饮食 (wúròu yǐnshí) — безмясная / вегетарианская диета (вне HSK)
+
+* 无肉饮食 (wúròu yǐnshí) — meatless / vegetarian diet (outside HSK)
 
 ---
 
@@ -20,17 +24,23 @@ Source: https://mandarinbean.com/meat-free-diet/
 
 В их меню не будет мясных блюд: завтраки, обеды и перекусы станут полностью вегетарианскими, без каких-либо исключений.
 
+There will be no meat dishes on their menu; breakfast, lunch, and snacks will all be vegetarian, without any exception.
+
 ---
 
 这个幼儿园希望完全无肉。
 
 Этот детский сад стремится полностью отказаться от мяса.
 
+This kindergarten hopes to go completely meat-free.
+
 ---
 
 这个实验可能会一直持续到一月。
 
 Эксперимент, вероятно, продлится вплоть до января.
+
+The experiment may continue until January.
 
 ---
 

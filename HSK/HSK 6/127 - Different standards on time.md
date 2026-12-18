@@ -1,8 +1,8 @@
 # Different standards on time
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Different_standards_on_time_-_6059.mp3)
+🎧 [Audio](127%20-%20Different%20standards%20on%20time.mp3) · [online](https://traffic.libsyn.com/learnchinese/Different_standards_on_time_-_6059.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Different_standards_on_time_-_6059.mp3"></audio>
+<audio controls src="127%20-%20Different%20standards%20on%20time.mp3"></audio>
 
 Source: https://mandarinbean.com/different-standards-on-time/
 
@@ -12,13 +12,19 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Южная Корея во многих отношениях представляет собой строго упорядоченное общество.
 
+South Korea is an orderly society in many respects.
+
 ---
 
 儒学影响着韩国人日常生活的方方面面。
 
 Конфуцианство влияет на все стороны повседневной жизни корейцев.
 
+Confucianism influences every aspect of South Koreans' daily lives.
+
 * 儒学 (rúxué) — конфуцианство (вне HSK)
+
+* 儒学 (rúxué) — Confucianism (outside HSK)
 
 ---
 
@@ -26,11 +32,15 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 По крайней мере, в теории это именно так.
 
+At least in theory, that is.
+
 ---
 
 其中最核心的就是“面子”观念。
 
 Сердцевиной этой культуры является понятие «лица» (репутации).
+
+Central to it all is the concept of "face."
 
 ---
 
@@ -38,11 +48,15 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Поэтому нужно любой ценой избегать открытых конфликтов, и один из верных способов предотвратить любую неловкость — всегда приходить вовремя.
 
+Therefore, face-to-face conflict must be avoided at all costs, and one way to avoid any unpleasantness is to always be punctual.
+
 ---
 
 如果不遵守时间，就会被视为粗鲁的人。
 
 Непунктуальность воспринимается как грубость.
+
+Failing to be punctual will be seen as being a rude person.
 
 ---
 
@@ -50,7 +64,11 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Хотя японские игроки славятся щедростью, со временем японцы никогда не играют в азартные игры.
 
+Although Japanese gamblers are famous for spending lavishly, Japanese people never gamble with time.
+
 * 阔绰 (kuòchuò) — щедрый, на широкую ногу (вне HSK)
+
+* 阔绰 (kuòchuò) — lavish, generous, extravagant (outside HSK)
 
 ---
 
@@ -58,8 +76,13 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Опоздание неизменно сопровождается смиренными извинениями и глубоким раскаянием.
 
+Being late is often accompanied by humble apologies and deep remorse.
+
 * 谦卑 (qiānbēi) — смиренный, скромный (вне HSK)
 * 悔意 (huǐyì) — раскаяние, сожаление (вне HSK)
+
+* 谦卑 (qiānbēi) — humble, modest (outside HSK)
+* 悔意 (huǐyì) — remorse, regret (outside HSK)
 
 ---
 
@@ -67,7 +90,11 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Впрочем, в современном мире по мере смягчения общих стандартов молодое поколение японцев уже не так педантично соблюдает время, как старшее, и на ваше опоздание, скорее всего, не обратят особого внимания.
 
+However, in modern society, as global standards have loosened, younger generations in Japan are not as strict about punctuality as older generations, so if you are late they probably won't mind too much.
+
 * 恪守 (kèshǒu) — строго соблюдать, неукоснительно следовать (вне HSK)
+
+* 恪守 (kèshǒu) — to strictly abide by (outside HSK)
 
 ---
 
@@ -75,8 +102,13 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 В Германии приходить минута в минуту даже рискованно: хозяин, скорее всего, уже ждёт вас и недоумевает, как вы могли проявить такую непредусмотрительность и не заложить запас времени на случай непредвиденной задержки.
 
+In Germany, arriving right on time carries a risk, because your host is probably already waiting there and wondering how you could be so inconsiderate as to leave no buffer time at all—what if there were an unexpected delay?
+
 * 欠考虑 (qiàn kǎolǜ) — непродуманный, непредусмотрительный (вне HSK)
 * 余量 (yúliàng) — запас, резерв (времени/ресурсов) (вне HSK)
+
+* 欠考虑 (qiàn kǎolǜ) — ill-considered, rash (outside HSK)
+* 余量 (yúliàng) — margin, buffer, reserve (outside HSK)
 
 ---
 
@@ -84,11 +116,15 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Говорят, бразильцы в целом относятся к опозданиям весьма снисходительно.
 
+It is said that Brazilians are generally very tolerant of lateness.
+
 ---
 
 比如，在社交场合准时到达被视为没礼貌。
 
 Например, на светской встрече прийти точно в срок считается невежливым.
+
+For example, arriving on time at social occasions is considered impolite.
 
 ---
 
@@ -96,13 +132,19 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Ведь хозяева, весьма вероятно, ещё сами не успели подготовиться к приёму гостей!
 
+That is very likely because the hosts aren't even ready to welcome their guests yet!
+
 ---
 
 尽管如此，如果你是到巴西参加重要商务会议的外国人，你最好不要效仿巴西人的做派，因为你不是巴西人，没有资格不守时。
 
 Тем не менее, если вы иностранец, приехавший в Бразилию на важную деловую встречу, лучше не подражать местным привычкам: вы не бразилец, и вам непунктуальность не простят.
 
+Even so, if you are a foreigner going to Brazil for an important business meeting, you'd better not imitate the Brazilian style, because you are not Brazilian and have no right to be unpunctual.
+
 * 做派 (zuòpài) — манера поведения, стиль действий (вне HSK)
+
+* 做派 (zuòpài) — manner of acting, style (outside HSK)
 
 ---
 
@@ -110,17 +152,23 @@ Source: https://mandarinbean.com/different-standards-on-time/
 
 Ганцы очень расслабленны и легки в общении: они считают, что если опаздывают все, то не опаздывает никто.
 
+Ghanaians are very relaxed and easygoing; they think that if everyone is late, then nobody is late.
+
 ---
 
 毕竟，今天做不了的事情可以等到明天再做。
 
 В конце концов, то, что не успели сделать сегодня, можно отложить на завтра.
 
+After all, what can't be done today can wait until tomorrow.
+
 ---
 
 如果你认为这种态度
 
 Если вы считаете, что такое отношение… (фраза оборвана в оригинале)
+
+If you think this attitude... (sentence cut off in original)
 
 ---
 

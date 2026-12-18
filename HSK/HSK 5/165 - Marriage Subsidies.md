@@ -1,8 +1,8 @@
 # Marriage Subsidies
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5168.mp3)
+🎧 [Audio](165%20-%20Marriage%20Subsidies.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5168.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5168.mp3"></audio>
+<audio controls src="165%20-%20Marriage%20Subsidies.mp3"></audio>
 
 Source: https://mandarinbean.com/marriage-subsidies/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 Недавно молодожёны, регистрирующие брак в городе Нинбо провинции Чжэцзян, получили возможность получать от властей свадебные потребительские купоны на сумму 1000 юаней.
 
+Recently, couples registering their marriage in Ningbo, Zhejiang can receive 1,000 yuan in government marriage consumption vouchers.
+
 * 消费券 (xiāofèiquàn) — потребительский купон / ваучер (вне HSK)
+
+* 消费券 (xiāofèiquàn) — consumption coupon / voucher (outside HSK)
 
 ---
 
@@ -20,11 +24,15 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 Хотя сумма невелика, многих это согрело, и люди стали делиться этой радостью в интернете.
 
+Although it isn't a huge sum, it made many people feel warmhearted and share their joy online.
+
 ---
 
 数据显示， 2024 年中国登记结婚的夫妻数量比十年前下降了很多。
 
 Данные показывают, что в 2024 году число зарегистрированных в Китае браков заметно сократилось по сравнению с показателями десятилетней давности.
+
+Data shows that in 2024 the number of couples registering marriages in China fell sharply compared with ten years ago.
 
 ---
 
@@ -32,7 +40,11 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 Эксперты полагают, что в Китае большинство детей рождается в браке, поэтому поощрение браков способствует повышению рождаемости.
 
+Experts believe that in China, most children are born after marriage, so encouraging marriage helps raise the birth rate.
+
 * 生育率 (shēngyùlǜ) — коэффициент рождаемости (вне HSK)
+
+* 生育率 (shēngyùlǜ) — fertility rate, birth rate (outside HSK)
 
 ---
 
@@ -40,11 +52,15 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 Поэтому начиная с 2025 года ради стимулирования рождаемости во многих регионах страны ввели новые меры.
 
+Therefore, starting in 2025, to encourage childbirth, many places across the country rolled out new policies.
+
 ---
 
 除了宁波的消费券， 还有山西的现金红包， 以及广州一个村子给出的高达20 万元的结婚生育奖励。
 
 Помимо купонов в Нинбо, появились денежные подарки в Шаньси, а одна деревня в Гуанчжоу назначила премию за брак и рождение детей в размере до 200 тысяч юаней.
+
+Besides Ningbo's consumption vouchers, there are cash red envelopes in Shanxi, as well as marriage and childbirth rewards of up to 200,000 yuan offered by a village in Guangzhou.
 
 ---
 
@@ -52,13 +68,19 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 Общая черта этих мер в том, что поддержку рождаемости перенесли на более ранний этап — непосредственно на момент вступления в брак.
 
+What these measures have in common is moving childbirth-encouragement support earlier, right to the marriage stage.
+
 ---
 
 除了结婚奖励， 很多地方还提供了生孩子补贴、 更长的结婚假期等。
 
 Помимо выплат за свадьбу, многие регионы предоставляют пособия на рождение детей, более продолжительный свадебный отпуск и другие льготы.
 
+In addition to marriage rewards, many places also provide childbirth subsidies, longer marriage leave, and more.
+
 * 补贴 (bǔtiē) — пособие, субсидия, дотация (HSK 6)
+
+* 补贴 (bǔtiē) — allowance, subsidy, grant (HSK 6)
 
 ---
 
@@ -66,7 +88,11 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 А с мая 2025 года по всей стране разрешили регистрировать брак вне зависимости от провинции прописки, что сделало процедуру намного удобнее.
 
+Since May 2025, marriage registration can be handled across provinces nationwide, making it much more convenient than before.
+
 * 跨省 (kuàshěng) — межпровинциальный, в другой провинции (вне HSK)
+
+* 跨省 (kuàshěng) — interprovincial, across provinces (outside HSK)
 
 ---
 
@@ -74,7 +100,11 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 Однако в заключение эксперты подчёркивают: поскольку общее число женщин репродуктивного возраста сокращается, ни одна отдельно взятая мера не сможет полностью решить проблему снижения числа браков.
 
+However, experts ultimately emphasized that because the total number of women of childbearing age is shrinking, any single policy will struggle to completely solve the drop in marriage numbers.
+
 * 单一 (dānyī) — единичный, односторонний (HSK 6)
+
+* 单一 (dānyī) — single, one-sided (HSK 6)
 
 ---
 
@@ -82,7 +112,11 @@ Source: https://mandarinbean.com/marriage-subsidies/
 
 В будущем потребуются более комплексные меры, чтобы системно помочь молодёжи снизить бремя, связанное с браком и рождением детей.
 
+In the future, multi-faceted measures are still needed to systematically help young people ease the burdens of marriage and childbirth.
+
 * 负担 (fùdān) — бремя, нагрузка (HSK 6)
+
+* 负担 (fùdān) — burden, load (HSK 6)
 
 ---
 

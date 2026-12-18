@@ -1,8 +1,8 @@
 # Long time no see
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4169.mp3)
+🎧 [Audio](116%20-%20Long%20time%20no%20see.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4169.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4169.mp3"></audio>
+<audio controls src="116%20-%20Long%20time%20no%20see.mp3"></audio>
 
 Source: https://mandarinbean.com/long-time-no-see/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 (1) Линмэй: Далун, какое совпадение, ты тоже здесь! Как прошли твои зимние каникулы?
 
+(1) Lingmei: Dalong, what a coincidence seeing you here too! How was your winter break?
+
 * 巧 (qiǎo) — совпадение, кстати (HSK 5)
+
+* 巧 (qiǎo) — coincidentally, by the way (HSK 5)
 
 ---
 
@@ -20,11 +24,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Далун: Отлично. Я слышал, ты ездила на каникулы домой в Японию?
 
+Dalong: Pretty good. I heard you went back to Japan for winter break?
+
 ---
 
 铃美：是啊，回去看看我爸妈。
 
 Линмэй: Да, съездила навестить родителей.
+
+Lingmei: Yes, I went back to visit my mom and dad.
 
 ---
 
@@ -32,11 +40,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Далун: Как здоровье у твоих родителей?
 
+Dalong: How are your parents' health?
+
 ---
 
 铃美：他们身体都很好，谢谢。对了，你去哪儿啊？
 
 Линмэй: У них всё хорошо, спасибо. Кстати, куда ты идёшь?
+
+Lingmei: They're both doing very well, thanks. By the way, where are you off to?
 
 ---
 
@@ -44,7 +56,11 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Далун: Как раз иду в столовую пообедать. А ты уже ела?
 
+Dalong: I'm just heading to the cafeteria to eat. Have you eaten yet?
+
 * 食堂 (shítáng) — столовая (HSK 5)
+
+* 食堂 (shítáng) — cafeteria, dining hall (HSK 5)
 
 ---
 
@@ -52,7 +68,11 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Линмэй: Да, только что поела. В столовой открылась новая точка с жареными блюдами — очень вкусно. Ты уже пробовал?
 
+Lingmei: Yes, just finished eating. A new stir-fry counter opened in the cafeteria and the food is pretty good. Have you tried it?
+
 * 炒菜馆 (chǎocàiguǎn) — кафе/отдел с жареными блюдами (вне HSK)
+
+* 炒菜馆 (chǎocàiguǎn) — stir-fry restaurant/stall (outside HSK)
 
 ---
 
@@ -60,11 +80,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Далун: Ещё нет, тогда и я схожу попробую.
 
+Dalong: Not yet—then I'll go try it too.
+
 ---
 
 铃美：那你快去吧。
 
 Линмэй: Ну иди скорее.
+
+Lingmei: Go on ahead then.
 
 ---
 
@@ -72,11 +96,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Далун: Ладно, я пошёл. Поболтаем в другой раз.
 
+Dalong: Alright, I'm off. Let's chat another day.
+
 ---
 
 （2）吴小咪：铃美，好久不见啊。
 
 (2) У Сяоми: Линмэй, давно не виделись!
+
+(2) Wu Xiaomi: Lingmei, long time no see!
 
 ---
 
@@ -84,11 +112,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Линмэй: Да, Сяоми, сто лет не виделись! Куда ты ездила на зимние каникулы?
 
+Lingmei: Yeah, Xiaomi, long time no see. Where did you go over winter break?
+
 ---
 
 吴小咪：我们一直在家，哪儿也没去，天气太冷了。
 
 У Сяоми: Мы всё время просидели дома, никуда не ездили — слишком холодно.
+
+Wu Xiaomi: We stayed home the whole time and didn't go anywhere—the weather was too cold.
 
 ---
 
@@ -96,11 +128,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Линмэй: Это точно, в последние дни очень холодно.
 
+Lingmei: True, it's been pretty cold these past few days.
+
 ---
 
 吴小咪：我看天气预报说后天还要下雨呢，会更冷。
 
 У Сяоми: Я смотрела прогноз погоды: послезавтра ещё и дождь обещают, станет ещё холоднее.
+
+Wu Xiaomi: I saw the weather forecast say it's going to rain the day after tomorrow—it'll get even colder.
 
 ---
 
@@ -108,11 +144,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Линмэй: Ты уже пообедала? Если нет, иди сначала поешь.
 
+Lingmei: Have you had lunch yet? If not, go eat first.
+
 ---
 
 吴小咪：我吃了。对了，你晚上有事吗？
 
 У Сяоми: Уже поела. Кстати, ты вечером свободна?
+
+Wu Xiaomi: I already ate. By the way, are you busy tonight?
 
 ---
 
@@ -120,13 +160,19 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Линмэй: Да, а что?
 
+Lingmei: Not busy—what's up?
+
 ---
 
 吴小咪：那来我们家吃火锅吧。
 
 У Сяоми: Тогда приходи к нам вечером есть хого!
 
+Wu Xiaomi: Then come over to our place for hotpot!
+
 * 火锅 (huǒguō) — хого, китайский самовар (HSK 5)
+
+* 火锅 (huǒguō) — hotpot (HSK 5)
 
 ---
 
@@ -134,11 +180,15 @@ Source: https://mandarinbean.com/long-time-no-see/
 
 Линмэй: С удовольствием! Тогда я сейчас на занятие, увидимся вечером.
 
+Lingmei: Sounds great! I'll go to class first, and see you tonight.
+
 ---
 
 吴小咪：晚上见。
 
 У Сяоми: До вечера.
+
+Wu Xiaomi: See you tonight.
 
 ---
 

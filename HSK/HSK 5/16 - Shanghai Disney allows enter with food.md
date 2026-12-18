@@ -1,8 +1,8 @@
 # Shanghai Disney allows enter with food
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Shanghai_Disney_allows_enter_with_food_-_5088.mp3)
+🎧 [Audio](16%20-%20Shanghai%20Disney%20allows%20enter%20with%20food.mp3) · [online](https://traffic.libsyn.com/learnchinese/Shanghai_Disney_allows_enter_with_food_-_5088.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Shanghai_Disney_allows_enter_with_food_-_5088.mp3"></audio>
+<audio controls src="16%20-%20Shanghai%20Disney%20allows%20enter%20with%20food.mp3"></audio>
 
 Source: https://mandarinbean.com/shanghai-disney-allows-enter-with-food/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/shanghai-disney-allows-enter-with-food/
 
 Одна студентка из Шанхая недавно подала в суд на шанхайский Диснейленд из-за запрета проносить на территорию парка свою еду.
 
+A university student in Shanghai recently sued Shanghai Disneyland because Disney forbade visitors from bringing food inside.
+
 * 起诉 (qǐsù) — подать в суд, предъявить иск (HSK 6)
+
+* 起诉 (qǐsù) — to sue, to file a lawsuit (HSK 6)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/shanghai-disney-allows-enter-with-food/
 
 В итоге Диснейленд выплатил ей 50 юаней компенсации за выброшенные продукты и объявил, что с 11 сентября посетителям разрешат приносить еду с собой.
 
+In the end, Disney compensated the student 50 yuan for the food loss and announced that starting September 11 visitors would be allowed to bring food inside.
+
 * 赔偿 (péicháng) — возместить ущерб, компенсировать (HSK 6)
+
+* 赔偿 (péicháng) — to compensate, to indemnify (HSK 6)
 
 ---
 
@@ -28,7 +36,11 @@ Source: https://mandarinbean.com/shanghai-disney-allows-enter-with-food/
 
 Одни восприняли это решение как общую победу, а другие выразили опасения за чистоту и комфорт в парке в будущем.
 
+Regarding this outcome, some feel it is a victory for everyone, while others worry about Disneyland's future environment and visitor experience.
+
 * 担忧 (dānyōu) — тревожиться, опасаться (HSK 6)
+
+* 担忧 (dānyōu) — to worry, to fear (HSK 6)
 
 ---
 

@@ -1,8 +1,8 @@
 # Attitude Determines the Future
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Attitude_Determines_the_Future-4079.mp3)
+🎧 [Audio](56%20-%20Attitude%20Determines%20the%20Future.mp3) · [online](https://traffic.libsyn.com/learnchinese/Attitude_Determines_the_Future-4079.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Attitude_Determines_the_Future-4079.mp3"></audio>
+<audio controls src="56%20-%20Attitude%20Determines%20the%20Future.mp3"></audio>
 
 Source: https://mandarinbean.com/attitude-determines-the-future/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Трое рабочих клали кирпичную стену.
 
+Three workers were laying bricks for a wall.
+
 * 砌墙 (qìqiáng) — класть стену (вне HSK)
+
+* 砌墙 (qìqiáng) — to lay bricks for a wall (outside HSK)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Кто-то спросил их: «Чем вы занимаетесь?»
 
+Someone asked them: "What are you doing?"
+
 ---
 
 第一个人不耐烦地说："没看见吗？我在砌墙！”
 
 Первый раздражённо ответил: «Не видишь, что ли? Стену кладу!»
 
+The first man said impatiently: "Can't you see? I'm laying bricks!"
+
 * 不耐烦 (búnàifán) — нетерпеливый, раздражённый (HSK 5)
+
+* 不耐烦 (búnàifán) — impatient, irritated (HSK 5)
 
 ---
 
@@ -34,8 +44,13 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Второй поднял голову и с горькой улыбкой сказал: «Мы строим высотное здание. Правда, работа эта совсем не лёгкая».
 
+The second man looked up with a bitter smile and said: "We're building a tall building. Still, this job really isn't easy."
+
 * 苦笑 (kǔxiào) — горько усмехнуться (вне HSK)
 * 栋 (dòng) — счётное слово для зданий (HSK 5)
+
+* 苦笑 (kǔxiào) — to give a bitter smile (outside HSK)
+* 栋 (dòng) — measure word for buildings (HSK 5)
 
 ---
 
@@ -43,7 +58,11 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Третий радостно ответил: «Мы строим целый город!
 
+The third man said happily: "We're building a city.
+
 * 建设 (jiànshè) — строить, возводить (HSK 5)
+
+* 建设 (jiànshè) — to build, to construct (HSK 5)
 
 ---
 
@@ -51,8 +70,13 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Здание, которое мы сейчас возводим, в будущем станет одним из знаковых сооружений города!
 
+This skyscraper we're building right now will become one of the landmark buildings of the city in the future!
+
 * 标致性 (biāozhìxìng) — знаковый, символический (в тексте опечатка вместо 标志性) (вне HSK)
 * 建筑 (jiànzhù) — здание, сооружение (HSK 5)
+
+* 标致性 (biāozhìxìng) — iconic, landmark (typo in text for 标志性) (outside HSK)
+* 建筑 (jiànzhù) — building, structure (HSK 5)
 
 ---
 
@@ -60,8 +84,13 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Участвовать в таком проекте — это так вдохновляет!»
 
+Being able to take part in such a project is truly exciting."
+
 * 参与 (cānyù) — участвовать (HSK 5)
 * 工程 (gōngchéng) — проект, строительство (HSK 5)
+
+* 参与 (cānyù) — to participate (HSK 5)
+* 工程 (gōngchéng) — project, construction (HSK 5)
 
 ---
 
@@ -69,11 +98,19 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Спустя десять лет первый по-прежнему клал стены; второй сидел в офисе и чертил планы — он стал инженером; а третий стал президентом девелоперской компании и начальником первых двоих.
 
+Ten years later, the first man was still laying bricks; the second man sat in an office drawing blueprints—he had become an engineer; and the third man became the president of a real estate company, and the boss of the first two.
+
 * 依然 (yīrán) — по-прежнему, всё ещё (HSK 5)
 * 图纸 (túzhǐ) — чертёж, план (вне HSK)
 * 工程师 (gōngchéngshī) — инженер (вне HSK)
 * 房地产 (fángdìchǎn) — недвижимость (вне HSK)
 * 总裁 (zǒngcái) — президент компании, генеральный директор (HSK 6)
+
+* 依然 (yīrán) — still, as before (HSK 5)
+* 图纸 (túzhǐ) — blueprint, plan (outside HSK)
+* 工程师 (gōngchéngshī) — engineer (outside HSK)
+* 房地产 (fángdìchǎn) — real estate (outside HSK)
+* 总裁 (zǒngcái) — president (of a company), CEO (HSK 6)
 
 ---
 
@@ -81,7 +118,11 @@ Source: https://mandarinbean.com/attitude-determines-the-future/
 
 Отношение определяет будущее: увлечённость третьего рабочего и его серьёзный подход к делу стали ключом к его успеху.
 
+Attitude determines the future—the third worker's passion for his work and conscientious attitude were the key to his success.
+
 * 以及 (yǐjí) — а также (HSK 5)
+
+* 以及 (yǐjí) — as well as (HSK 5)
 
 ---
 

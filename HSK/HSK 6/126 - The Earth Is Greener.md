@@ -1,8 +1,8 @@
 # The Earth Is Greener
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_Earth_Is_Greener-6053.mp3)
+🎧 [Audio](126%20-%20The%20Earth%20Is%20Greener.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_Earth_Is_Greener-6053.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_Earth_Is_Greener-6053.mp3"></audio>
+<audio controls src="126%20-%20The%20Earth%20Is%20Greener.mp3"></audio>
 
 Source: https://mandarinbean.com/the-earth-is-greener/
 
@@ -12,13 +12,19 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 Согласно недавно опубликованному исследованию NASA, по сравнению с ситуацией 20-летней давности наша планета стала заметно зеленее.
 
+A study recently released by NASA states that compared with 20 years ago, the world is getting greener.
+
 ---
 
 在这20年间，中国和印度始终都是全球绿化努力的领导者。
 
 На протяжении этих двадцати лет неизменными лидерами глобального озеленения оставались Китай и Индия.
 
+Over these 20 years, China and India have consistently been leaders in global greening efforts.
+
 * 绿化 (lǜhuà) — озеленение (вне HSK)
+
+* 绿化 (lǜhuà) — greening, planting greenery (outside HSK)
 
 ---
 
@@ -26,7 +32,11 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 Спутниковые данные NASA показывают, что процесс озеленения Земли возглавили лесопосадки и сельское хозяйство в Китае и Индии.
 
+Data from NASA Earth satellites show that tree planting, afforestation, and agriculture in China and India drove the Earth's greening process.
+
 * 植树造林 (zhíshù zàolín) — высадка лесов, лесоразведение (вне HSK)
+
+* 植树造林 (zhíshù zàolín) — afforestation, tree planting (outside HSK)
 
 ---
 
@@ -34,7 +44,11 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 Ведущий автор доклада Чэнь Чи из Бостонского университета отметил: «Это неожиданное открытие, ведь обычно считается, что чрезмерное освоение земель в густонаселённых странах ведёт к деградации почв».
 
+Chi Chen (transliteration) of Boston University, lead author of the research report, said: "This is a surprising finding, because people generally believed overexploitation in densely populated countries would lead to soil degradation."
+
 * 出人意料 (chūrényìliào) — неожиданный, вопреки ожиданиям (вне HSK)
+
+* 出人意料 (chūrényìliào) — unexpected, contrary to expectations (outside HSK)
 
 ---
 
@@ -42,7 +56,11 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 Однако Китай и Индия грамотно управляли землепользованием, высадили огромные площади лесов и внедрили интенсивное земледелие, сделав планету зеленее, чем 20 лет назад.
 
+Instead, China and India managed land use, planted massive numbers of trees within their borders, and implemented agricultural intensification, making the Earth greener than it was 20 years ago.
+
 * 集约化 (jíyuēhuà) — интенсификация (сельского хозяйства/производства) (вне HSK)
+
+* 集约化 (jíyuēhuà) — intensification (of farming/production) (outside HSK)
 
 ---
 
@@ -50,7 +68,11 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 Прирост площади зелёного покрова Земли за последние 20 лет сопоставим с площадью тропических лесов Амазонии.
 
+The newly added green area on Earth over the past 20 years is equivalent to the coverage of the Amazon tropical rainforest.
+
 * 热带雨林 (rèdài yǔlín) — тропический дождевой лес (вне HSK)
+
+* 热带雨林 (rèdài yǔlín) — tropical rainforest (outside HSK)
 
 ---
 
@@ -58,7 +80,11 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 На Китай приходится лишь 6,6% мировой площади растительности, но он обеспечил 25% чистого глобального прироста листвы.
 
+China accounts for only 6.6% of the world's vegetated area, yet 25% of the net global increase in leaf area came from China.
+
 * 植被 (zhíbèi) — растительный покров, растительность (вне HSK)
+
+* 植被 (zhíbèi) — vegetation cover, flora (outside HSK)
 
 ---
 
@@ -66,7 +92,11 @@ Source: https://mandarinbean.com/the-earth-is-greener/
 
 В Китае прирост зелени обеспечили в основном леса (42%) и пахотные земли (32%), тогда как в Индии — преимущественно сельхозугодья (82%) и лишь в малой степени леса (4,4%).
 
+China's greening area came mainly from forests (42%) and croplands (32%), whereas India's greening area came mainly from croplands (82%), with only a small portion from forests (4.4%).
+
 * 耕地 (gēngdì) — пахотные земли, пашня (вне HSK)
+
+* 耕地 (gēngdì) — arable land, farmland (outside HSK)
 
 ---
 

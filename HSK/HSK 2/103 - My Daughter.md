@@ -1,8 +1,8 @@
 # My Daughter
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/2137.mp3)
+🎧 [Audio](103%20-%20My%20Daughter.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/2137.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/2137.mp3"></audio>
+<audio controls src="103%20-%20My%20Daughter.mp3"></audio>
 
 Source: https://mandarinbean.com/my-daughter/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/my-daughter/
 
 У меня есть дочка, ей в этом году пять лет.
 
+I have a daughter; she is five years old this year.
+
 ---
 
 她的名字叫小宝。
 
 Её зовут Сяобао.
+
+Her name is Xiaobao.
 
 ---
 
@@ -24,8 +28,13 @@ Source: https://mandarinbean.com/my-daughter/
 
 Она очень милая и умная.
 
+She is very cute and also very smart.
+
 * 可爱 (kě'ài) — милый (HSK 3)
 * 聪明 (cōngming) — умный (HSK 3)
+
+* 可爱 (kě'ài) — cute, lovely (HSK 3)
+* 聪明 (cōngming) — smart, clever (HSK 3)
 
 ---
 
@@ -33,7 +42,11 @@ Source: https://mandarinbean.com/my-daughter/
 
 Каждое утро она встаёт в семь часов, одевается, умывается и завтракает.
 
+Every morning she gets up at seven, gets dressed, washes her face, and eats.
+
 * 脸 (liǎn) — лицо (HSK 3)
+
+* 脸 (liǎn) — face (HSK 3)
 
 ---
 
@@ -41,13 +54,19 @@ Source: https://mandarinbean.com/my-daughter/
 
 Больше всего она любит яйца и молоко.
 
+She likes eggs and milk best.
+
 ---
 
 她不喜欢学校， 每次去学校都会哭。
 
 Школа ей не нравится — каждый раз, когда нужно идти в школу, она плачет.
 
+She doesn’t like school; every time she goes to school, she cries.
+
 * 哭 (kū) — плакать (HSK 3)
+
+* 哭 (kū) — to cry (HSK 3)
 
 ---
 
@@ -55,14 +74,21 @@ Source: https://mandarinbean.com/my-daughter/
 
 Она любит вечер, потому что вечером может слушать сказки, которые я ей рассказываю.
 
+She likes the evening because in the evening she can listen to me tell stories.
+
 * 讲 (jiǎng) — рассказывать (HSK 3)
 * 故事 (gùshi) — сказка, история (HSK 3)
+
+* 讲 (jiǎng) — to tell (a story) (HSK 3)
+* 故事 (gùshi) — story (HSK 3)
 
 ---
 
 我爱我的女儿。
 
 Я люблю свою дочку.
+
+I love my daughter.
 
 ---
 

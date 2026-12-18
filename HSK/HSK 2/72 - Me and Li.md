@@ -1,8 +1,8 @@
 # Me and Li
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/2101.mp3)
+🎧 [Audio](72%20-%20Me%20and%20Li.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/2101.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/2101.mp3"></audio>
+<audio controls src="72%20-%20Me%20and%20Li.mp3"></audio>
 
 Source: https://mandarinbean.com/me-and-li/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/me-and-li/
 
 Мы с Сяоли хорошие друзья и часто видимся.
 
+Xiaoli and I are good friends, and we meet up often.
+
 * 经常 (jīngcháng) — часто (HSK 3)
 * 见面 (jiànmiàn) — встречаться (HSK 3)
+
+* 经常 (jīngcháng) — often (HSK 3)
+* 见面 (jiànmiàn) — to meet up (HSK 3)
 
 ---
 
@@ -21,8 +26,13 @@ Source: https://mandarinbean.com/me-and-li/
 
 Иногда мы вместе ужинаем, иногда ходим по магазинам; иногда Сяоли помогает мне учить китайский, а иногда я помогаю ей с английским.
 
+Sometimes we eat together, sometimes we go shopping at stores together, sometimes Xiaoli helps me study Chinese, and sometimes I help her study English.
+
 * 有时候 (yǒu shíhou) — иногда (вне HSK)
 * 英语 (Yīngyǔ) — английский язык (вне HSK)
+
+* 有时候 (yǒu shíhou) — sometimes (outside HSK)
+* 英语 (Yīngyǔ) — English language (outside HSK)
 
 ---
 
@@ -30,7 +40,11 @@ Source: https://mandarinbean.com/me-and-li/
 
 В это воскресенье мы собираемся вместе позаниматься спортом.
 
+This Sunday, we plan to exercise together.
+
 * 周日 (Zhōurì) — воскресенье (вне HSK)
+
+* 周日 (Zhōurì) — Sunday (outside HSK)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/me-and-li/
 
 Я люблю играть в бадминтон, а она любит плавать.
 
+I like playing badminton, and she likes swimming.
+
 * 羽毛球 (yǔmáoqiú) — бадминтон (HSK 4)
+
+* 羽毛球 (yǔmáoqiú) — badminton (HSK 4)
 
 ---
 
@@ -46,7 +64,11 @@ Source: https://mandarinbean.com/me-and-li/
 
 Мы решили сначала поиграть в бадминтон, а потом пойти поплавать — так обе будем довольны.
 
+We want to play badminton first and then go swimming—we’ll both be very happy.
+
 * 先 (xiān) — сначала (HSK 3)
+
+* 先 (xiān) — first (HSK 3)
 
 ---
 

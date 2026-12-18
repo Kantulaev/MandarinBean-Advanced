@@ -1,8 +1,8 @@
 # Encourage the development of new energy vehicles
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6107.mp3)
+🎧 [Audio](80%20-%20Encourage%20the%20development%20of%20new%20energy%20vehicles.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6107.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6107.mp3"></audio>
+<audio controls src="80%20-%20Encourage%20the%20development%20of%20new%20energy%20vehicles.mp3"></audio>
 
 Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicles/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 Автомобили на новых источниках энергии — это машины с новыми технологиями и конструкцией, использующие нетрадиционное топливо или новые бортовые силовые установки в сочетании с передовыми технологиями привода.
 
+New energy vehicles refer to vehicles featuring new technologies and new structures formed by using unconventional fuels as power sources or new onboard power units combined with advanced power technologies.
+
 * 新能源 (xīnnéngyuán) — новые источники энергии (вне HSK)
 * 车载 (chēzài) — бортовой, установленный на автомобиле (вне HSK)
+
+* 新能源 (xīnnéngyuán) — new energy sources (outside HSK)
+* 车载 (chēzài) — in-vehicle, onboard (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 Например, распространённые сегодня электромобили и гибридные автомобили относятся именно к автомобилям на новых источниках энергии.
 
+For example, common electric vehicles and hybrid vehicles today are all new energy vehicles.
+
 * 混合动力 (hùnhé dònglì) — гибридный привод (вне HSK)
+
+* 混合动力 (hùnhé dònglì) — hybrid powertrain (outside HSK)
 
 ---
 
@@ -29,7 +38,11 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 В недавнем докладе о работе правительства было предложено и дальше стимулировать спрос на автомобили на новых источниках энергии, а также поощрять местные программы поставок «зелёной» умной бытовой техники в сельскую местность и обмена старых товаров на новые.
 
+The recent Government Work Report proposed continuing to support new energy vehicle consumption and encouraging local areas to bring green smart home appliances to rural areas and promote trade-in programs.
+
 * 以旧换新 (yǐjiù huànxīn) — обмен старого товара на новый с доплатой (трейд-ин) (вне HSK)
+
+* 以旧换新 (yǐjiù huànxīn) — trade-in (exchanging old goods for new) (outside HSK)
 
 ---
 
@@ -37,9 +50,15 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 С одной стороны, это демонстрирует неизменную решимость правительства достичь «двойных углеродных целей», а с другой — стремление сделать такие автомобили локомотивом экономики, стимулирующим развитие обрабатывающей промышленности.
 
+On the one hand, this demonstrates the government's unwavering confidence and determination to achieve its dual-carbon goals; on the other hand, it shows the government hopes to use new energy vehicles as an engine of economic development to drive manufacturing growth.
+
 * 双碳 (shuāngtàn) — «двойные углеродные цели» (пик выбросов и углеродная нейтральность) (вне HSK)
 * 持之以恒 (chízhīyǐhéng) — настойчиво и последовательно (вне HSK)
 * 引擎 (yǐnqíng) — двигатель, локомотив (развития) (вне HSK)
+
+* 双碳 (shuāngtàn) — 'dual carbon' goals (carbon peak and carbon neutrality) (outside HSK)
+* 持之以恒 (chízhīyǐhéng) — persistently and steadily (outside HSK)
+* 引擎 (yǐnqíng) — engine, driving force (of growth) (outside HSK)
 
 ---
 
@@ -47,9 +66,15 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 По мере продвижения Китая к пику углеродных выбросов и углеродной нейтральности электромобили, снижающие объём выхлопов, стали одним из ключевых подспорий.
 
+As China steadily advances toward carbon peaking and carbon neutrality, new energy vehicles that cut tailpipe emissions have also become a driving force.
+
 * 碳达峰 (tàndáfēng) — пик выбросов углерода (вне HSK)
 * 碳中和 (tànzhōnghé) — углеродная нейтральность (вне HSK)
 * 尾气 (wěiqì) — выхлопные газы (вне HSK)
+
+* 碳达峰 (tàndáfēng) — carbon peak (outside HSK)
+* 碳中和 (tànzhōnghé) — carbon neutrality (outside HSK)
+* 尾气 (wěiqì) — exhaust gas (outside HSK)
 
 ---
 
@@ -57,7 +82,11 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 Кроме того, с точки зрения энергобаланса использование чистой энергии способствует энергетической самодостаточности и снижает зависимость от импорта нефти и природного газа.
 
+Furthermore, from an energy-structure perspective, using clean energy is more conducive to energy self-sufficiency and reduces dependence on oil and natural gas imports.
+
 * 自给自足 (zìjǐ zìzú) — самообеспечение, самодостаточность (вне HSK)
+
+* 自给自足 (zìjǐ zìzú) — self-sufficiency, self-reliance (outside HSK)
 
 ---
 
@@ -65,7 +94,11 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 В 2021 году продажи автомобилей на новых источниках энергии пережили настоящий бум, достигнув 3,52 миллиона машин (рост в 2,6 раза / на 160%), поэтому в этом году поддержка спроса на них продолжится.
 
+In 2021, sales of new energy vehicles exploded, with annual sales reaching 3.52 million units—a 1.6-fold increase—and support for new energy vehicle consumption will continue this year.
+
 * 井喷 (jǐngpēn) — взрывной рост, бум (вне HSK)
+
+* 井喷 (jǐngpēn) — explosive growth, boom (outside HSK)
 
 ---
 
@@ -73,8 +106,13 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 С одной стороны, отрасль развивается динамично, появляется всё больше моделей среднего и премиального сегмента, а вклад всего сектора в рост ВВП Китая становится всё заметнее.
 
+On one hand, China's new energy vehicle sector is developing well, with mid-to-high-end NEV products steadily increasing and the entire industry visibly pulling China's GDP upward.
+
 * 态势 (tàishì) — динамика, тенденция, обстановка (вне HSK)
 * 拉动 (lādòng) — стимулировать, подталкивать (рост экономики) (вне HSK)
+
+* 态势 (tàishì) — trend, momentum, situation (outside HSK)
+* 拉动 (lādòng) — to drive, to stimulate (economic growth) (outside HSK)
 
 ---
 
@@ -82,11 +120,15 @@ Source: https://mandarinbean.com/encourage-the-development-of-new-energy-vehicle
 
 С другой стороны, активное развитие этого сегмента помогает модернизировать структуру всей автомобильной промышленности Китая.
 
+On the other hand, vigorously developing new energy vehicles helps promote the structural upgrading of China's auto industry.
+
 ---
 
 目前，中国已经成为全球最大的汽车市场。
 
 В настоящее время Китай уже стал крупнейшим автомобильным рынком в мире.
+
+Currently, China has become the world's largest automobile market.
 
 ---
 

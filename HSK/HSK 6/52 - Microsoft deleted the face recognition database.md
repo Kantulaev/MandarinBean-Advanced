@@ -1,8 +1,8 @@
 # Microsoft deleted the face recognition database
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Microsoft_deleted_the_face_recognition_database_-_6066.mp3)
+🎧 [Audio](52%20-%20Microsoft%20deleted%20the%20face%20recognition%20database.mp3) · [online](https://traffic.libsyn.com/learnchinese/Microsoft_deleted_the_face_recognition_database_-_6066.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Microsoft_deleted_the_face_recognition_database_-_6066.mp3"></audio>
+<audio controls src="52%20-%20Microsoft%20deleted%20the%20face%20recognition%20database.mp3"></audio>
 
 Source: https://mandarinbean.com/microsoft-deleted-the-face-recognition-database/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/microsoft-deleted-the-face-recognition-database
 
 Microsoft долгое время заявляла, что владеет крупнейшей базой данных лиц, которую любой желающий мог использовать для обучения алгоритмов распознавания лиц.
 
+Microsoft had always claimed to own the largest facial database, which anyone could use to train facial-recognition algorithms.
+
 * 数据库 (shùjùkù) — база данных (вне HSK)
 * 面部识别 (miànbù shíbié) — распознавание лиц (вне HSK)
 * 算法 (suànfǎ) — алгоритм (вне HSK)
+
+* 数据库 (shùjùkù) — database (outside HSK)
+* 面部识别 (miànbù shíbié) — facial recognition (outside HSK)
+* 算法 (suànfǎ) — algorithm (outside HSK)
 
 ---
 
@@ -22,8 +28,13 @@ Microsoft долгое время заявляла, что владеет кру
 
 После того как публикации в СМИ привлекли внимание к вопросам конфиденциальности и этики, некогда общедоступный набор данных тихо исчез.
 
+Because media reports sparked concerns over privacy and ethics, this once publicly available dataset has quietly vanished.
+
 * 数据集 (shùjùjí) — набор данных, датасет (вне HSK)
 * 悄然 (qiǎorán) — тихо, незаметно (вне HSK)
+
+* 数据集 (shùjùjí) — dataset (outside HSK)
+* 悄然 (qiǎorán) — quietly, imperceptibly (outside HSK)
 
 ---
 
@@ -31,8 +42,13 @@ Microsoft долгое время заявляла, что владеет кру
 
 В удалённой базе содержалось более 10 миллионов изображений лиц с таких сайтов, как Flickr, где хранятся фото, загруженные по лицензии Creative Commons — это означает, что многие из них бесплатны, но могут затрагивать авторские права.
 
+The now-deleted dataset contained over 10 million faces taken from websites like Flickr, which host photos uploaded under Creative Commons licenses—meaning many are free to use, though there may be copyright issues.
+
 * 知识共享许可 (zhīshi gòngxiǎng xǔkě) — лицензия Creative Commons (вне HSK)
 * 版权 (bǎnquán) — авторское право (вне HSK)
+
+* 知识共享许可 (zhīshi gòngxiǎng xǔkě) — Creative Commons license (outside HSK)
+* 版权 (bǎnquán) — copyright (outside HSK)
 
 ---
 
@@ -40,13 +56,19 @@ Microsoft долгое время заявляла, что владеет кру
 
 Многие лица в базе принадлежали вовсе не знаменитостям — среди них были журналисты и специалисты по защите персональных данных, — и эти люди даже не знали, что их снимки попали туда.
 
+Many of those faces did not belong to celebrities—including journalists and privacy researchers—and they had no idea their images were included.
+
 ---
 
 当然，微软并不是唯一一家通过从开放的互联网上抓取照片来组装大型数据集的公司。
 
 Разумеется, Microsoft — далеко не единственная компания, собирающая огромные базы данных путём автоматического скачивания фотографий из открытого интернета.
 
+Of course, Microsoft is not the only company assembling massive datasets by scraping photos from the open internet.
+
 * 抓取 (zhuāqǔ) — парсить, автоматически собирать данные (вне HSK)
+
+* 抓取 (zhuāqǔ) — to scrape, to harvest data automatically (outside HSK)
 
 ---
 
@@ -54,7 +76,11 @@ Microsoft долгое время заявляла, что владеет кру
 
 Расследование показало, что многие стартапы тайно собирали миллионы лиц с помощью фотоприложений, а другие компании массово сканировали портретные снимки.
 
+Investigations show many startups have been covertly collecting millions of faces using photo-gathering apps, while others have been scanning huge numbers of mugshots.
+
 * 大头照 (dàtóuzhào) — портретный снимок крупным планом, фото на документы (вне HSK)
+
+* 大头照 (dàtóuzhào) — headshot, ID-style close-up photo (outside HSK)
 
 ---
 

@@ -1,8 +1,8 @@
 # Egyptian Solar Boat
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/Egyptian_Solar_Boat_-_5121.mp3)
+🎧 [Audio](133%20-%20Egyptian%20Solar%20Boat.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/Egyptian_Solar_Boat_-_5121.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/Egyptian_Solar_Boat_-_5121.mp3"></audio>
+<audio controls src="133%20-%20Egyptian%20Solar%20Boat.mp3"></audio>
 
 Source: https://mandarinbean.com/egyptian-solar-boat/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 Недавно Египет перевёз Солнечную ладью из комплекса пирамид в пригороде Каира в готовящийся к открытию Большой Египетский музей, что привлекло всеобщее внимание.
 
+Not long ago, Egypt moved the Solar Boat from the Pyramid complex on the outskirts of Cairo to the soon-to-open Grand Egyptian Museum, drawing widespread attention.
+
 * 金字塔 (jīnzìtǎ) — пирамида (вне HSK)
+
+* 金字塔 (jīnzìtǎ) — pyramid (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 О пирамидах наслышаны все, а вот о Солнечной ладье знают немногие.
 
+People are very familiar with the pyramids, yet know little about the Solar Boat.
+
 * 耳熟能详 (ěrshú néngxiáng) — быть всем хорошо известным, на слуху (вне HSK)
+
+* 耳熟能详 (ěrshú néngxiáng) — familiar to everyone, household name (outside HSK)
 
 ---
 
@@ -28,13 +36,19 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 На самом деле Солнечная ладья изначально находилась прямо рядом с величайшей пирамидой.
 
+In fact, the Solar Boat was originally located right beside the largest pyramid.
+
 ---
 
 人们参观金字塔时，也会对这艘太阳船感到震撼。
 
 Посещая пирамиды, туристы неизменно поражались и этой Солнечной ладье.
 
+When visiting the pyramids, people were also awestruck by this Solar Boat.
+
 * 震撼 (zhènhàn) — потрясать, производить ошеломляющее впечатление (HSK 6)
+
+* 震撼 (zhènhàn) — to shock, to stun, awe-inspiring (HSK 6)
 
 ---
 
@@ -42,7 +56,11 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 Всё судно было помещено в герметичное пространство, полностью закрытое стеклом.
 
+The entire vessel was housed inside a sealed space enclosed with glass.
+
 * 密闭 (mìbì) — герметичный, плотно закрытый (вне HSK)
+
+* 密闭 (mìbì) — airtight, sealed (outside HSK)
 
 ---
 
@@ -50,7 +68,11 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 А это грандиозное стеклянное сооружение — Музей Солнечной ладьи, построенный в 1982 году на средства правительства Египта по проекту итальянских архитекторов.
 
+And this massive glass building was the Solar Boat Museum funded by the Egyptian government in 1982 and designed with the help of Italians.
+
 * 庞大 (pángdà) — огромный, грандиозный (HSK 6)
+
+* 庞大 (pángdà) — massive, grandiose (HSK 6)
 
 ---
 
@@ -58,8 +80,13 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 Музей защищал экспонат от гниения, загрязнения и радиации, а температура и влажность внутри полностью контролировались компьютером.
 
+It protects against decay, pollution, and radiation, with interior temperature and humidity fully controlled by computers.
+
 * 防腐 (fángfǔ) — антикоррозийный, защита от гниения (вне HSK)
 * 辐射 (fúshè) — излучение, радиация (HSK 6)
+
+* 防腐 (fángfǔ) — anticorrosive, protection against decay (outside HSK)
+* 辐射 (fúshè) — radiation (HSK 6)
 
 ---
 
@@ -67,13 +94,19 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 Этой Солнечной ладье уже более 4500 лет.
 
+This Solar Boat is already over 4,500 years old.
+
 ---
 
 它由1220多块木板制成，非常坚固，防腐能力也超强。
 
 Она собрана более чем из 1220 деревянных досок, отличается поразительной прочностью и исключительной устойчивостью к гниению.
 
+Made from more than 1,220 wooden planks, it is extraordinarily sturdy and remarkably resistant to decay.
+
 * 坚固 (jiāngù) — прочный, крепкий (HSK 6)
+
+* 坚固 (jiāngù) — sturdy, solid (HSK 6)
 
 ---
 
@@ -81,19 +114,27 @@ Source: https://mandarinbean.com/egyptian-solar-boat/
 
 При постройке судна не было использовано ни единого железного гвоздя, а её изящные очертания вызывают изумление.
 
+Not a single iron nail was used in the entire ship, and its graceful shape amazes people.
+
 ---
 
 这可能是世界上最大、最古老、最完整的船，如果放入水中，今天依然可以航行。
 
 Вероятно, это крупнейший, древнейший и лучше всего сохранившийся корабль в мире: если спустить его на воду, он смог бы плыть и сегодня.
 
+It may be the largest, oldest, and most intact ship in the world—if placed in water today, it could still sail.
+
 * 航行 (hángxíng) — плавать (о судне), совершать плавание (HSK 6)
+
+* 航行 (hángxíng) — to sail, to navigate (of a ship) (HSK 6)
 
 ---
 
 这不仅是埃及的骄傲，也是全人类的骄傲。
 
 Это гордость не только Египта, но и всего человечества.
+
+It is not only Egypt's pride, but also the pride of all humanity.
 
 ---
 

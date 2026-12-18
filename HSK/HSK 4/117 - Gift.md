@@ -1,8 +1,8 @@
 # Gift
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4170.mp3)
+🎧 [Audio](117%20-%20Gift.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4170.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4170.mp3"></audio>
+<audio controls src="117%20-%20Gift.mp3"></audio>
 
 Source: https://mandarinbean.com/gift-story-2/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Сунань: Линмэй, ты тоже пришла за покупками?
 
+Sunan: Lingmei, you came shopping too?
+
 ---
 
 铃美：是啊。我来买个水杯，你呢？
 
 Линмэй: Да, зашла купить кружку, а ты?
+
+Lingmei: Yeah, I came to buy a water tumbler—what about you?
 
 ---
 
@@ -24,7 +28,11 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Сунань: Мы же в субботу идём в гости к учителю Вану? Вот я и хочу купить ему подарок. А ты кружку тоже для учителя Вана выбираешь?
 
+Sunan: Aren't we visiting Teacher Wang's home this Saturday? So I'm planning to buy a gift for Teacher Wang. Is that water tumbler a gift for Teacher Wang?
+
 * 做客 (zuòkè) — ходить в гости (HSK 5)
+
+* 做客 (zuòkè) — to visit as a guest (HSK 5)
 
 ---
 
@@ -32,11 +40,15 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Линмэй: Нет, моя старая кружка сломалась. А что ты собираешься подарить учителю Вану?
 
+Lingmei: No, my previous water tumbler broke. What are you planning to get Teacher Wang?
+
 ---
 
 苏南：我看了一下，觉得这个钟很好看。你觉得怎么样？
 
 Сунань: Я тут присмотрел эти часы — по-моему, очень красивые. Как тебе?
+
+Sunan: I looked around and thought this clock is really nice. What do you think?
 
 ---
 
@@ -44,11 +56,15 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Линмэй: Ой, Сунань, часы дарить нельзя!
 
+Lingmei: Oh no! Sunan, you can't give a clock!
+
 ---
 
 苏南：怎么了？
 
 Сунань: Почему?
+
+Sunan: Why not?
 
 ---
 
@@ -56,8 +72,13 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Линмэй: В китайском языке «дарить часы» (сун чжун) звучит точно так же, как «провожать в последний путь», а так говорят, когда умирает пожилой человек.
 
+Lingmei: In Chinese, "giving a clock" (sòngzhōng) sounds just like "attending someone's deathbed" (sòngzhōng), which is only said when an elderly person passes away.
+
 * 送终 (sòngzhōng) — провожать в последний путь, присутствовать при кончине (вне HSK)
 * 去世 (qùshì) — скончаться, уйти из жизни (HSK 5)
+
+* 送终 (sòngzhōng) — to attend someone at their deathbed, to see off on the final journey (outside HSK)
+* 去世 (qùshì) — to pass away, to die (HSK 5)
 
 ---
 
@@ -65,13 +86,19 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Сунань: Вот оно что, хорошо, что ты сказала! Тогда часы точно брать нельзя. Может, купить шапку?
 
+Sunan: So that's why—good thing you told me! Definitely can't buy a clock then. How about buying a hat?
+
 ---
 
 铃美：如果你要送帽子不能送人绿色的帽子。因为“绿帽子”在汉语中表示这个人被自己的爱人背叛了。
 
 Линмэй: Если решишь дарить головной убор, ни в коем случае не зелёный: в китайском «зелёная шапка» означает, что человеку изменил любимый.
 
+Lingmei: If you're going to give a hat, don't give someone a green hat. Because "green hat" in Chinese means that person has been betrayed by their lover.
+
 * 背叛 (bèipàn) — предать, изменить (HSK 6)
+
+* 背叛 (bèipàn) — to betray (HSK 6)
 
 ---
 
@@ -79,7 +106,11 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Сунань: Ничего себе, даже такое поверье есть! Тогда шапку тоже не буду брать, да и фасон учителю Вану не подойдёт. Подарю-ка ему цветы — вот эти белые очень симпатичные, тут точно не ошибёшься.
 
+Sunan: There's even a saying like that, huh! Then I'd better not buy a hat either—plus this style wouldn't suit Teacher Wang. I'll get Teacher Wang flowers—these white flowers are lovely, can't go wrong with this.
+
 * 款式 (kuǎnshì) — фасон, модель (HSK 6)
+
+* 款式 (kuǎnshì) — style, cut (HSK 6)
 
 ---
 
@@ -87,7 +118,11 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Линмэй: Сунань, это же хризантемы — их тоже нельзя дарить в качестве подарка!
 
+Lingmei: Sunan, those are chrysanthemums—you can't give chrysanthemums as a gift either.
+
 * 菊花 (júhuā) — хризантема (вне HSK)
+
+* 菊花 (júhuā) — chrysanthemum (outside HSK)
 
 ---
 
@@ -95,11 +130,15 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Сунань: А с ними что не так?
 
+Sunan: Why is that too?
+
 ---
 
 铃美：在中国，菊花，不管是黄色的还是白色的，都是给死了的人的花。
 
 Линмэй: В Китае хризантемы — будь то жёлтые или белые — приносят только усопшим.
+
+Lingmei: In China, chrysanthemums, whether yellow or white, are flowers meant for the deceased.
 
 ---
 
@@ -107,11 +146,15 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Сунань: Понятно… Что же мне тогда подарить учителю Вану?
 
+Sunan: I see—then what would be good to give Teacher Wang?
+
 ---
 
 铃美：王老师喜欢喝茶，你可以送茶叶给王老师啊。一般来说，过节的时候送相应的礼物。比如中秋节送月饼，端午节送粽子，春节可以送瓜果零食和各种肉类。当然，也可以根据对方的喜好来选择礼物。但是刚才说的钟、绿色的帽子和菊花一定不能送。
 
 Линмэй: Учитель Ван любит чай — подари ему хороший чай. Вообще на праздники принято дарить соответствующие подарки: на Праздник середины осени — лунные пряники, на Праздник драконьих лодок — цзунцзы, а на Новый год — фрукты, сладости и мясные деликатесы. Конечно, можно ориентироваться и на вкусы самого человека. Но часы, зелёную шапку и хризантемы дарить точно нельзя.
+
+Lingmei: Teacher Wang loves drinking tea, so you can give tea leaves to Teacher Wang! Generally speaking, during holidays people give corresponding gifts—for example, mooncakes for Mid-Autumn Festival, zongzi for Dragon Boat Festival, and fruit, snacks, and various meats for Spring Festival. Of course, you can also choose gifts based on the recipient's preferences. Just make sure never to give the clocks, green hats, or chrysanthemums we just mentioned.
 
 * 相应 (xiāngyìng) — соответствующий (HSK 6)
 * 粽子 (zòngzi) — цзунцзы (рис в бамбуковых листьях) (вне HSK)
@@ -119,11 +162,19 @@ Source: https://mandarinbean.com/gift-story-2/
 * 零食 (língshí) — закуски, снеки, сладости (HSK 5)
 * 喜好 (xǐhào) — предпочтения, вкусы (вне HSK)
 
+* 相应 (xiāngyìng) — corresponding (HSK 6)
+* 粽子 (zòngzi) — zongzi (glutinous rice wrapped in bamboo leaves) (outside HSK)
+* 瓜果 (guāguǒ) — melons and fruits (outside HSK)
+* 零食 (língshí) — snacks, treats (HSK 5)
+* 喜好 (xǐhào) — preferences, tastes (outside HSK)
+
 ---
 
 苏南：那我明天去买茶叶。对了，铃美，周六去王老师家一定要两点半准时到吗？
 
 Сунань: Тогда завтра куплю чай. Кстати, Линмэй, в субботу к учителю Вану обязательно приходить ровно в половине третьего?
+
+Sunan: Then I'll go buy tea leaves tomorrow. By the way, Lingmei, do we have to arrive at Teacher Wang's place right at 2:30 on Saturday?
 
 ---
 
@@ -131,17 +182,23 @@ Source: https://mandarinbean.com/gift-story-2/
 
 Линмэй: Чуть задержаться не страшно, но сильно опаздывать не стоит — это невежливо.
 
+Lingmei: Arriving a bit late is fine, just don't be too late—being too late wouldn't be very polite.
+
 ---
 
 苏南：好的，谢谢你铃美。
 
 Сунань: Хорошо, спасибо тебе, Линмэй.
 
+Sunan: Got it, thank you Lingmei.
+
 ---
 
 铃美：不客气。
 
 Линмэй: Не за что.
+
+Lingmei: You're welcome.
 
 ---
 

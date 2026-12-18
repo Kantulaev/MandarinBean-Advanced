@@ -1,8 +1,8 @@
 # How Can I Pick The Best Watermelon?
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/How_Can_I_Pick_The_Best_Watermelon_-_3034.mp3)
+🎧 [Audio](52%20-%20How%20Can%20I%20Pick%20The%20Best%20Watermelon.mp3) · [online](https://traffic.libsyn.com/learnchinese/How_Can_I_Pick_The_Best_Watermelon_-_3034.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/How_Can_I_Pick_The_Best_Watermelon_-_3034.mp3"></audio>
+<audio controls src="52%20-%20How%20Can%20I%20Pick%20The%20Best%20Watermelon.mp3"></audio>
 
 Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Наступило лето — какие фрукты вы любите? Яблоки или бананы?
 
+Summer is here—what fruit do you like to eat? Apples or bananas?
+
 ---
 
 我最喜欢的是西瓜。
 
 Больше всего я люблю арбуз.
+
+My favorite is watermelon.
 
 ---
 
@@ -24,9 +28,15 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Многие, как и я, обожают арбузы, потому что они сочные, сладкие и лучше всего подходят для лета.
 
+Many people love eating watermelon just like me, because watermelon is juicy and sweet, making it best suited for summer.
+
 * 汁 (zhī) — сок (HSK 4)
 * 味道 (wèidao) — вкус (HSK 4)
 * 适合 (shìhé) — подходить (HSK 4)
+
+* 汁 (zhī) — juice (HSK 4)
+* 味道 (wèidao) — taste, flavor (HSK 4)
+* 适合 (shìhé) — suitable, to suit (HSK 4)
 
 ---
 
@@ -34,13 +44,19 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Но как выбрать самый лучший арбуз?
 
+But what kind of watermelon is the very best?
+
 ---
 
 首先，你应该在一样大小的西瓜中选择最重的那一个。
 
 Во-первых, среди арбузов одинакового размера следует выбрать самый тяжёлый.
 
+First, among watermelons of the same size, you should choose the heaviest one.
+
 * 首先 (shǒuxiān) — во-первых, прежде всего (HSK 4)
+
+* 首先 (shǒuxiān) — first of all (HSK 4)
 
 ---
 
@@ -48,8 +64,13 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Затем посмотрите, есть ли на нижней части арбуза пятно.
 
+Next, check whether the bottom of the watermelon has a "spot."
+
 * 底部 (dǐbù) — нижняя часть, дно (вне HSK)
 * 斑 (bān) — пятно (вне HSK)
+
+* 底部 (dǐbù) — bottom (outside HSK)
+* 斑 (bān) — spot, patch (outside HSK)
 
 ---
 
@@ -57,8 +78,13 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Если есть жёлтое пятно, это говорит о том, что арбуз созрел.
 
+If there is a yellow spot, it shows the watermelon is ripe.
+
 * 说明 (shuōmíng) — означать, свидетельствовать (HSK 4)
 * 熟 (shú) — спелый, зрелый (HSK 5)
+
+* 说明 (shuōmíng) — to show, to indicate (HSK 4)
+* 熟 (shú) — ripe (HSK 5)
 
 ---
 
@@ -66,9 +92,15 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Наконец, легонько постучите по нижней части арбуза — только не привлекайте к себе внимания окружающих.
 
+Finally, lightly tap the bottom of the watermelon, though try not to draw other people's attention.
+
 * 轻轻 (qīngqīng) — легонько, тихонько (вне HSK)
 * 拍 (pāi) — хлопать, постукивать (HSK 5)
 * 引起 (yǐnqǐ) — вызывать, привлекать (HSK 4)
+
+* 轻轻 (qīngqīng) — gently, lightly (outside HSK)
+* 拍 (pāi) — to pat, to tap (HSK 5)
+* 引起 (yǐnqǐ) — to cause, to attract (HSK 4)
 
 ---
 
@@ -76,14 +108,21 @@ Source: https://mandarinbean.com/how-can-i-pick-the-best-watermelon/
 
 Если раздастся гулкий, пустой звук — значит, арбуз отличный.
 
+If it makes a hollow sound, it's a good watermelon.
+
 * 发出 (fāchū) — издавать (звук) (вне HSK)
 * 空洞 (kōngdòng) — пустой, гулкий (HSK 6)
+
+* 发出 (fāchū) — to emit (a sound) (outside HSK)
+* 空洞 (kōngdòng) — hollow, empty (HSK 6)
 
 ---
 
 如果不是，就把西瓜放下，慢慢地离开它吧。
 
 А если нет — положите арбуз на место и спокойно отойдите от него.
+
+If not, put the watermelon down and slowly walk away from it.
 
 ---
 

@@ -1,8 +1,8 @@
 # Favorite country
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3124.mp3)
+🎧 [Audio](137%20-%20Favorite%20country.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3124.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3124.mp3"></audio>
+<audio controls src="137%20-%20Favorite%20country.mp3"></audio>
 
 Source: https://mandarinbean.com/favorite-country/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/favorite-country/
 
 Мы с семьёй сейчас всё больше любим путешествовать за границу.
 
+My family and I enjoy traveling abroad more and more these days.
+
 * 出国 (chūguó) — выезжать за границу (вне HSK)
+
+* 出国 (chūguó) — to go abroad (outside HSK)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/favorite-country/
 
 Мой старший брат любит ездить в Японию, потому что увлекается японской культурой.
 
+My older brother likes going to Japan because he loves Japanese culture.
+
 ---
 
 我的妈妈喜欢欧洲，因为欧洲有很多漂亮的城市。
 
 Маме нравится Европа, ведь там столько красивых городов.
 
+My mom likes Europe because Europe has many beautiful cities.
+
 * 欧洲 (Ōuzhōu) — Европа (вне HSK)
+
+* 欧洲 (Ōuzhōu) — Europe (outside HSK)
 
 ---
 
@@ -34,7 +44,11 @@ Source: https://mandarinbean.com/favorite-country/
 
 Папа любит США за прекрасную природу тамошних национальных парков.
 
+My dad likes the United States because the natural scenery of its national parks is gorgeous.
+
 * 自然 (zìrán) — природа, естественный (HSK 4)
+
+* 自然 (zìrán) — nature, natural (HSK 4)
 
 ---
 
@@ -42,8 +56,13 @@ Source: https://mandarinbean.com/favorite-country/
 
 А мне больше всего нравится Таиланд: многие тайцы немного говорят по-английски, везде удобно добираться, а ещё там красивое море и вкусная еда.
 
+My favorite is Thailand—many Thai people can speak a little English, it's convenient to go anywhere, and there are beautiful beaches and delicious food.
+
 * 泰国 (Tàiguó) — Таиланд (вне HSK)
 * 食物 (shíwù) — еда, пища (HSK 5)
+
+* 泰国 (Tàiguó) — Thailand (outside HSK)
+* 食物 (shíwù) — food (HSK 5)
 
 ---
 
@@ -51,11 +70,15 @@ Source: https://mandarinbean.com/favorite-country/
 
 В Таиланде круглый год лето, а это моё любимое время года.
 
+In Thailand it is summer all year round, which is also my favorite season.
+
 ---
 
 如果能一直在泰国生活就好了！
 
 Вот бы жить в Таиланде всегда!
+
+If only I could live in Thailand forever!
 
 ---
 

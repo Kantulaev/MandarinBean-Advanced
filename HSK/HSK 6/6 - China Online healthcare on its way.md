@@ -1,8 +1,8 @@
 # China: Online healthcare on its way
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/China_Online_healthcare_on_its_way_-_6006.mp3)
+🎧 [Audio](6%20-%20China%20Online%20healthcare%20on%20its%20way.mp3) · [online](https://traffic.libsyn.com/learnchinese/China_Online_healthcare_on_its_way_-_6006.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/China_Online_healthcare_on_its_way_-_6006.mp3"></audio>
+<audio controls src="6%20-%20China%20Online%20healthcare%20on%20its%20way.mp3"></audio>
 
 Source: https://mandarinbean.com/china-online-healthcare-on-its-way/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/china-online-healthcare-on-its-way/
 
 На недавнем правительственном совещании в Китае было решено включить онлайн-услуги медицинских учреждений в программу продвижения инициативы «Интернет + здравоохранение».
 
+Recently, a Chinese government meeting decided that China will incorporate internet-based medical services offered by healthcare institutions as part of promoting "Internet Plus Healthcare."
+
 * 互联网+ (hùliánwǎng jiā) — «Интернет плюс» (интеграция интернета с традиционными отраслями) (вне HSK)
+
+* 互联网+ (hùliánwǎng jiā) — 'Internet Plus' (integrating the internet with traditional industries) (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/china-online-healthcare-on-its-way/
 
 Медицинским учреждениям разрешат оказывать услуги онлайн-диагностики по некоторым распространённым и хроническим заболеваниям при повторных обращениях пациентов к своим врачам.
 
+Medical institutions will be allowed to provide online diagnostic services for certain common and chronic diseases during patients' follow-up visits with their doctors.
+
 * 慢性疾病 (mànxìng jíbìng) — хроническое заболевание (вне HSK)
+
+* 慢性疾病 (mànxìng jíbìng) — chronic disease (outside HSK)
 
 ---
 
@@ -28,13 +36,19 @@ Source: https://mandarinbean.com/china-online-healthcare-on-its-way/
 
 Больницам двух высших категорий в трёхступенчатой системе здравоохранения страны будет рекомендовано предоставлять онлайн-услуги, включая консультации, запись на приём и просмотр результатов анализов.
 
+Hospitals in the top two tiers of the country's three-tier system will be encouraged to offer online services, including consultations, appointment scheduling, and test-result inquiries.
+
 ---
 
 加快医疗信息互联互通，加强医疗服务质量监督和信息安全。
 
 Также планируется ускорить взаимный обмен медицинской информацией и усилить контроль качества медуслуг и информационную безопасность.
 
+It aims to accelerate medical information interconnectivity and strengthen supervision of medical service quality and information security.
+
 * 互联互通 (hùlián hùtōng) — взаимосвязанность и совместимость систем (вне HSK)
+
+* 互联互通 (hùlián hùtōng) — interconnectivity and interoperability (outside HSK)
 
 ---
 
@@ -42,8 +56,13 @@ Source: https://mandarinbean.com/china-online-healthcare-on-its-way/
 
 В последние годы число амбулаторных пациентов в ведущих больницах крупных городов неуклонно растёт, расходы на лечение стали тяжёлым бременем для семей, а высококлассные медицинские ресурсы по-прежнему не покрывают растущий спрос горожан.
 
+In recent years, outpatient numbers at top hospitals in major cities have gradually grown, medical expenses have become a heavy burden for families, and high-end medical resources still fail to meet citizens' growing demand.
+
 * 门诊 (ménzhěn) — амбулаторный приём, поликлиническое отделение (вне HSK)
 * 高端 (gāoduān) — высококлассный, премиальный (вне HSK)
+
+* 门诊 (ménzhěn) — outpatient visit, outpatient clinic (outside HSK)
+* 高端 (gāoduān) — high-end, premium (outside HSK)
 
 ---
 
@@ -51,7 +70,11 @@ Source: https://mandarinbean.com/china-online-healthcare-on-its-way/
 
 Такая модель «Интернет + здравоохранение» способствует совместному использованию качественных медицинских ресурсов и всестороннему социально-экономическому развитию.
 
+This "Internet Plus Healthcare" model can promote sharing of high-quality medical resources and also help advance comprehensive economic and social development.
+
 * 医疗保健 (yīliáo bǎojiàn) — здравоохранение и медицинское обслуживание (вне HSK)
+
+* 医疗保健 (yīliáo bǎojiàn) — healthcare and medical services (outside HSK)
 
 ---
 

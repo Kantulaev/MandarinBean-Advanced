@@ -1,8 +1,8 @@
 # The Black Holiday
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_Black_Holiday-4053.mp3)
+🎧 [Audio](31%20-%20The%20Black%20Holiday.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_Black_Holiday-4053.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_Black_Holiday-4053.mp3"></audio>
+<audio controls src="31%20-%20The%20Black%20Holiday.mp3"></audio>
 
 Source: https://mandarinbean.com/the-black-holiday/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/the-black-holiday/
 
 Многие, пожалуй, не знают, что День труда в Японии отмечают 23 ноября и называется он «Днём благодарности труду».
 
+Many people probably don't know that Japan's Labor Day is November 23, and the holiday is called "Labor Thanksgiving Day."
+
 * 劳动节 (Láodòngjié) — День труда (вне HSK)
 * 勤劳 (qínláo) — трудолюбивый, прилежный (HSK 5)
+
+* 劳动节 (Láodòngjié) — Labor Day (outside HSK)
+* 勤劳 (qínláo) — hardworking, diligent (HSK 5)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/the-black-holiday/
 
 Каждый год в этот день жители Японии получают выходной.
 
+Every year when Labor Thanksgiving Day arrives, the Japanese public gets a day off.
+
 * 公众 (gōngzhòng) — общественность, граждане (HSK 6)
+
+* 公众 (gōngzhòng) — the public (HSK 6)
 
 ---
 
@@ -29,11 +38,19 @@ Source: https://mandarinbean.com/the-black-holiday/
 
 Большинство в этот день старается полностью выбросить из головы рабочие заботы и как следует отдохнуть, но кто-то запустил акцию «Чёрный выходной», предлагая отдыхающим на себе испытать, каково работать на скверного босса.
 
+Most people completely set aside work worries and relax nicely on this day, yet someone launched a "Black Holiday" event on this day, inviting people on their day off to experience what it feels like to work for a terrible boss.
+
 * 抛开 (pāokāi) — отбросить, забыть (вне HSK)
 * 推出 (tuīchū) — запустить, представить (HSK 5)
 * 假日 (jiàrì) — праздничный день, выходной (вне HSK)
 * 体验 (tǐyàn) — испытать на собственном опыте (HSK 5)
 * 打工 (dǎgōng) — работать по найму (HSK 5)
+
+* 抛开 (pāokāi) — to cast aside, to forget (outside HSK)
+* 推出 (tuīchū) — to launch, to introduce (HSK 5)
+* 假日 (jiàrì) — holiday, day off (outside HSK)
+* 体验 (tǐyàn) — to experience firsthand (HSK 5)
+* 打工 (dǎgōng) — to work a job, to work for hire (HSK 5)
 
 ---
 
@@ -41,11 +58,19 @@ Source: https://mandarinbean.com/the-black-holiday/
 
 В Японии издавна принят долгий рабочий день, но даже на фоне всеобщего рабочего стресса выделяются компании, которым совершенно наплевать на благополучие своих сотрудников.
 
+Japan has long had a tradition of long working hours, yet even under such a generally high-pressure work environment, certain companies still "stand out" because they don't care at all whether employees are happy.
+
 * 传统 (chuántǒng) — традиция (HSK 5)
 * 普遍 (pǔbiàn) — повсеместный, всеобщий (HSK 5)
 * 脱颖而出 (tuōyǐng ér chū) — выделяться среди других (вне HSK)
 * 在乎 (zàihu) — придавать значение, заботиться (HSK 5)
 * 员工 (yuángōng) — сотрудник (HSK 5)
+
+* 传统 (chuántǒng) — tradition (HSK 5)
+* 普遍 (pǔbiàn) — widespread, universal (HSK 5)
+* 脱颖而出 (tuōyǐng ér chū) — to stand out from the rest (outside HSK)
+* 在乎 (zàihu) — to care about, to mind (HSK 5)
+* 员工 (yuángōng) — employee (HSK 5)
 
 ---
 
@@ -53,8 +78,13 @@ Source: https://mandarinbean.com/the-black-holiday/
 
 Такие фирмы называют «чёрными компаниями», и каждый, кто хочет прочувствовать работу в подобном месте, но не готов устраиваться туда всерьёз, может подать заявку на специальное мероприятие «Чёрный выходной».
 
+Such companies are called "black companies"; anyone who wants to experience what working at a black company feels like without actually working there can make it happen by applying for the special "Black Holiday" event.
+
 * 称为 (chēngwéi) — называться (HSK 5)
 * 实现 (shíxiàn) — осуществить, реализовать (HSK 5)
+
+* 称为 (chēngwéi) — to be called (HSK 5)
+* 实现 (shíxiàn) — to realize, to achieve (HSK 5)
 
 ---
 

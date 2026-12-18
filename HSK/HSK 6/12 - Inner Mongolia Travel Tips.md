@@ -1,8 +1,8 @@
 # Inner Mongolia Travel Tips
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Inner_Mongolia_Travel_Tips_-_6017.mp3)
+🎧 [Audio](12%20-%20Inner%20Mongolia%20Travel%20Tips.mp3) · [online](https://traffic.libsyn.com/learnchinese/Inner_Mongolia_Travel_Tips_-_6017.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Inner_Mongolia_Travel_Tips_-_6017.mp3"></audio>
+<audio controls src="12%20-%20Inner%20Mongolia%20Travel%20Tips.mp3"></audio>
 
 Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 
 Лето — прекрасное время для поездки в степи, поэтому в эти дни в китайской Внутренней Монголии наступил пик туристического сезона.
 
+Summer is a great season for traveling to the grasslands, so China's Inner Mongolia has also entered peak tourist season these days.
+
 * 高峰期 (gāofēngqī) — пиковый период, разгар сезона (вне HSK)
+
+* 高峰期 (gāofēngqī) — peak period, high season (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 
 Вот несколько полезных советов для путешествия по степям — надеемся, они вам пригодятся.
 
+Here are some tips for traveling to the grasslands that we hope will be helpful to everyone.
+
 * 小贴士 (xiǎo tiēshì) — полезные советы, памятка (вне HSK)
+
+* 小贴士 (xiǎo tiēshì) — helpful tips (outside HSK)
 
 ---
 
@@ -30,7 +38,12 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 1. Одевайтесь теплее.
 В степи велика разница между утренней и вечерней температурой, суточный перепад составляет около 10 градусов. Одевайтесь по погоде, следите за прогнозом температуры и берегите тепло.
 
+1. Pay attention to staying warm
+The temperature difference between morning and evening on the grasslands is quite large, with a day-night difference of around 10 degrees; pay attention to adding or removing layers according to weather changes, follow local temperature forecasts when traveling, and keep warm.
+
 * 温差 (wēnchā) — перепад температур (вне HSK)
+
+* 温差 (wēnchā) — temperature difference (outside HSK)
 
 ---
 
@@ -40,9 +53,16 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 2. Документы.
 Весной и осенью в степных лесах действует пожароопасный период; отправляясь в лесную зону на личном автомобиле, заранее оформите противопожарное разрешение.
 
+2. Permits and documents
+Spring and autumn are fire-prevention periods in the grassland forests; if driving yourself into forest areas, you need to obtain a fire-prevention permit before departure.
+
 * 防火期 (fánghuǒqī) — пожароопасный период (вне HSK)
 * 自驾车 (zìjiàchē) — поездка на личном автомобиле (вне HSK)
 * 防火证 (fánghuǒzhèng) — разрешение на въезд в пожароопасную лесную зону (вне HSK)
+
+* 防火期 (fánghuǒqī) — fire-hazard season (outside HSK)
+* 自驾车 (zìjiàchē) — self-driving car trip (outside HSK)
+* 防火证 (fánghuǒzhèng) — fire-prevention entry permit (for forest zones) (outside HSK)
 
 ---
 
@@ -52,7 +72,12 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 3. Уважайте местные обычаи.
 Внутренняя Монголия — место компактного проживания монголов, поэтому следует с пониманием относиться к культурным различиям, беречь природу степи и избегать ненужных конфликтов.
 
+3. Respect local customs
+Inner Mongolia is a region where the Mongol ethnic group lives in compact communities; you should understand local cultural differences, protect the grassland environment, and avoid unnecessary conflicts.
+
 * 聚居区 (jùjūqū) — район компактного проживания (вне HSK)
+
+* 聚居区 (jùjūqū) — compact residential area / enclave (outside HSK)
 
 ---
 
@@ -62,6 +87,9 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 4. Одежда и обувь.
 Для походов в горы и верховой езды удобнее всего кроссовки. Постарайтесь не надевать обувь на высоком каблуке.
 
+4. Clothing and footwear
+For activities like hiking and horseback riding, sneakers are the most convenient. Try not to wear high heels.
+
 ---
 
 5.保护皮肤
@@ -70,9 +98,16 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 5. Защита кожи.
 Во Внутренней Монголии очень сильное ультрафиолетовое излучение, легко получить солнечный ожог, поэтому подготовьте солнцезащитные средства: крем от загара, тёмные очки, зонт от солнца.
 
+5. Protect your skin
+Ultraviolet rays in Inner Mongolia are very strong, making it easy to get sunburned, so prepare sun-protection items such as sunscreen, sunglasses, and a sun umbrella.
+
 * 紫外线 (zǐwàixiàn) — ультрафиолетовое излучение (вне HSK)
 * 晒伤 (shàishāng) — получить солнечный ожог (вне HSK)
 * 防晒霜 (fángshàishuāng) — солнцезащитный крем (вне HSK)
+
+* 紫外线 (zǐwàixiàn) — ultraviolet (UV) rays (outside HSK)
+* 晒伤 (shàishāng) — to get sunburned (outside HSK)
+* 防晒霜 (fángshàishuāng) — sunscreen (outside HSK)
 
 ---
 
@@ -80,7 +115,11 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 
 Климат в степной местности сухой, поэтому не забывайте восполнять запас влаги.
 
+The climate in grassland areas is dry, so also remember to stay hydrated.
+
 * 补水 (bǔshuǐ) — восполнять влагу, увлажнять (вне HSK)
+
+* 补水 (bǔshuǐ) — to hydrate, to replenish moisture (outside HSK)
 
 ---
 
@@ -90,6 +129,9 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 6. Безопасность.
 Не уходите далеко в степь: на её бескрайних просторах легко потерять ориентацию, поэтому лучше взять с собой компас. Избегайте прогулок в одиночку.
 
+6. Safety
+Don't wander too far on the grasslands. The vastness of the grasslands makes it easy to lose your bearings, so it's best to bring a compass. Avoid traveling alone.
+
 ---
 
 7.饮食
@@ -98,7 +140,12 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 7. Питание.
 Кухня Внутренней Монголии близка к северо-восточной, блюда довольно насыщенные и солёные, поэтому пейте больше воды и ешьте больше фруктов.
 
+7. Diet
+Inner Mongolian cuisine belongs to the Northeastern culinary style and tends to be strongly flavored, so drink more water and eat more fruit.
+
 * 菜系 (càixì) — кулинарная школа, региональная кухня (вне HSK)
+
+* 菜系 (càixì) — culinary tradition, regional cuisine (outside HSK)
 
 ---
 
@@ -108,8 +155,14 @@ Source: https://mandarinbean.com/inner-mongolia-travel-tips/
 8. Охрана окружающей среды.
 Не мусорите и носите с собой пакет для мусора. Находитесь только в отведённых зонах, не наносите ущерб пастбищам и не заходите на частные пастбища скотоводов.
 
+8. Protect the environment
+Don't litter; bring your own trash bags. Stay within designated areas, do not damage the grassland environment, and do not enter herders' private pastures.
+
 * 草场 (cǎochǎng) — пастбище, луга (вне HSK)
 * 牧民 (mùmín) — скотовод, пастух (вне HSK)
+
+* 草场 (cǎochǎng) — pasture, grassland (outside HSK)
+* 牧民 (mùmín) — herder, pastoralist (outside HSK)
 
 ---
 

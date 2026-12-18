@@ -1,8 +1,8 @@
 # My bedroom
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3174.mp3)
+🎧 [Audio](17%20-%20My%20bedroom.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3174.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3174.mp3"></audio>
+<audio controls src="17%20-%20My%20bedroom.mp3"></audio>
 
 Source: https://mandarinbean.com/my-bedroom/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/my-bedroom/
 
 Моя спальня очень маленькая, но я её очень люблю.
 
+My bedroom is very small, but I like it very much.
+
 * 卧室 (wòshì) — спальня (HSK 5)
+
+* 卧室 (wòshì) — bedroom (HSK 5)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/my-bedroom/
 
 Посреди спальни стоит большая кровать, рядом с кроватью — письменный стол, а перед столом — стул.
 
+In the middle of the bedroom there is a big bed, beside the bed there is a desk, and in front of the desk sits a chair.
+
 * 书桌 (shūzhuō) — письменный стол (вне HSK)
+
+* 书桌 (shūzhuō) — writing desk (outside HSK)
 
 ---
 
@@ -28,8 +36,13 @@ Source: https://mandarinbean.com/my-bedroom/
 
 С другой стороны кровати стоят платяной шкаф и книжная полка.
 
+On the other side of the bed stand a wardrobe and a bookshelf.
+
 * 衣柜 (yīguì) — платяной шкаф (вне HSK)
 * 书架 (shūjià) — книжный шкаф, полка (HSK 5)
+
+* 衣柜 (yīguì) — wardrobe, closet (outside HSK)
+* 书架 (shūjià) — bookshelf, bookcase (HSK 5)
 
 ---
 
@@ -37,8 +50,13 @@ Source: https://mandarinbean.com/my-bedroom/
 
 На полке стоят сплошь мои любимые книги; каждый вечер сидеть у окна и читать — самое счастливое для меня время.
 
+The bookshelf is full of my favorite books; sitting by the window reading every night is my happiest time.
+
 * 窗前 (chuāngqián) — перед окном (вне HSK)
 * 幸福 (xìngfú) — счастливый, счастье (HSK 4)
+
+* 窗前 (chuāngqián) — in front of the window (outside HSK)
+* 幸福 (xìngfú) — happy, happiness (HSK 4)
 
 ---
 
@@ -46,14 +64,21 @@ Source: https://mandarinbean.com/my-bedroom/
 
 Стены в спальне зелёные, и шторы тоже зелёные — это мой любимый цвет.
 
+The walls of the bedroom are green, and the curtains are green too—that is my favorite color.
+
 * 墙 (qiáng) — стена (HSK 5)
 * 窗帘 (chuānglián) — шторы, занавески (HSK 5)
+
+* 墙 (qiáng) — wall (HSK 5)
+* 窗帘 (chuānglián) — curtains (HSK 5)
 
 ---
 
 书桌上有我的画和花， 真是太美了。
 
 На письменном столе стоят мои рисунки и цветы — просто загляденье.
+
+On the desk are my paintings and flowers—it really is so lovely.
 
 ---
 

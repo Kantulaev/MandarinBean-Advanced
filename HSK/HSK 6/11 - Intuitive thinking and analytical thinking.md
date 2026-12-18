@@ -1,8 +1,8 @@
 # Intuitive thinking and analytical thinking
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Intuitive_thinking_and_analytical_thinking_-_6014.mp3)
+🎧 [Audio](11%20-%20Intuitive%20thinking%20and%20analytical%20thinking.mp3) · [online](https://traffic.libsyn.com/learnchinese/Intuitive_thinking_and_analytical_thinking_-_6014.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Intuitive_thinking_and_analytical_thinking_-_6014.mp3"></audio>
+<audio controls src="11%20-%20Intuitive%20thinking%20and%20analytical%20thinking.mp3"></audio>
 
 Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
@@ -12,13 +12,19 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Зачастую принятие решений исключительно по интуиции производит не лучшее впечатление.
 
+Many times, making decisions based solely on intuition leaves a bad impression.
+
 ---
 
 尤其在西方国家，过去几十年分析思考一直受到推崇。
 
 Особенно в западных странах, где в последние десятилетия неизменно превозносилось аналитическое мышление.
 
+Especially in Western countries, analytical thinking has been highly praised over the past few decades.
+
 * 推崇 (tuīchóng) — высоко ценить, превозносить (вне HSK)
+
+* 推崇 (tuīchóng) — to hold in high esteem, to venerate (outside HSK)
 
 ---
 
@@ -26,13 +32,19 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Постепенно многие стали считать, что человеческое мышление эволюционировало от примитивного и религиозного к аналитическому и научному.
 
+Gradually, many people came to believe that human thinking had evolved from primitive and religious thought into analytical and scientific thinking.
+
 ---
 
 因此，他们觉得人类的情绪和直觉是不靠谱的。
 
 Поэтому эмоции и интуиция кажутся им чем-то ненадёжным.
 
+Therefore, they feel that human emotions and intuition are unreliable.
+
 * 不靠谱 (bù kàopǔ) — ненадёжный, сомнительный (вне HSK)
+
+* 不靠谱 (bù kàopǔ) — unreliable, dubious (outside HSK)
 
 ---
 
@@ -40,7 +52,11 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 На самом деле эмоции вовсе не являются глупой реакцией, которой нужно пренебрегать или которую обязан исправлять разум.
 
+In fact, emotions are not foolish reactions to be ignored or even corrected by rational ability.
+
 * 忽略不计 (hūlüè bùjì) — не принимать в расчёт, пренебречь (вне HSK)
+
+* 忽略不计 (hūlüè bùjì) — to be negligible, to disregard (outside HSK)
 
 ---
 
@@ -48,11 +64,15 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Эмоция — это тоже своего рода оценка текущего опыта или размышлений.
 
+Emotion is also an evaluation of a present experience or thought.
+
 ---
 
 从这个意义来说，也是一种信息处理方式。
 
 В этом смысле она также представляет собой способ обработки информации.
+
+In this sense, it is also a way of processing information.
 
 ---
 
@@ -60,13 +80,19 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Интуиция или инстинкт также являются результатом обработки мозгом огромного объёма информации.
 
+Intuition or gut instinct is likewise the result of the brain processing vast amounts of information.
+
 ---
 
 研究表明大脑是一个大型预测机，不断将传入的感官信息、当下经历，对照已储存在大脑中的知识和先前经历的记忆，做出比较，然后预测接下来会发生什么事。
 
 Исследования показывают, что мозг — это мощная предсказательная машина, которая непрерывно сопоставляет поступающие сенсорные сигналы и текущий опыт с уже накопленными знаниями и воспоминаниями о прошлом, чтобы предсказать, что произойдёт дальше.
 
+Research shows that the brain is a large prediction machine, constantly comparing incoming sensory information and current experiences against stored knowledge and memories of past experiences, and then predicting what will happen next.
+
 * 感官 (gǎnguān) — органы чувств, сенсорный (вне HSK)
+
+* 感官 (gǎnguān) — senses, sensory (outside HSK)
 
 ---
 
@@ -74,11 +100,15 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Именно это учёные называют «системой предиктивной обработки».
 
+This is what scientists call the "predictive processing system."
+
 ---
 
 这就确保了大脑时刻准备着，尽量以最佳方式处理当前情况。
 
 Благодаря этому мозг всегда наготове, чтобы наилучшим образом реагировать на текущую ситуацию.
+
+This ensures the brain is always ready to handle the current situation in the best possible way.
 
 ---
 
@@ -86,8 +116,13 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Если прогноз оказывается неточным (например, случается что-то неожиданное), мозг обновляет свои когнитивные модели.
 
+If a prediction misses the mark (for example, something unexpected happens), your brain updates its cognitive model.
+
 * 失准 (shīzhǔn) — оказаться неточным, дать сбой (вне HSK)
 * 认知模式 (rènzhī móshì) — когнитивная модель (вне HSK)
+
+* 失准 (shīzhǔn) — to lose accuracy, to misfire (outside HSK)
+* 认知模式 (rènzhī móshì) — cognitive model (outside HSK)
 
 ---
 
@@ -95,8 +130,13 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Когда мозг фиксирует явное совпадение или несовпадение между когнитивной моделью и текущим опытом, возникает инстинктивное ощущение, даже если вы сами его ещё не осознаёте.
 
+When your brain detects a clear match or mismatch between its cognitive model and current experience, gut instinct arises—though you aren't consciously aware of it.
+
 * 匹配 (pǐpèi) — соответствовать, совпадать (вне HSK)
 * 误配 (wùpèi) — несоответствие, ошибка сопоставления (вне HSK)
+
+* 匹配 (pǐpèi) — to match, to align (outside HSK)
+* 误配 (wùpèi) — mismatch, matching error (outside HSK)
 
 ---
 
@@ -104,7 +144,11 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Если у вас богатый опыт в определённой области, у мозга оказывается больше данных для сравнения с текущей обстановкой.
 
+If you have extensive experience in a particular field, your brain will have more information to compare against the current situation.
+
 * 比对 (bǐduì) — сверять, сопоставлять (вне HSK)
+
+* 比对 (bǐduì) — to compare, to cross-check (outside HSK)
 
 ---
 
@@ -112,11 +156,15 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Это делает вашу интуицию более надёжной.
 
+This makes your intuition more reliable.
+
 ---
 
 也就是说，就像创造力一样，你的本能会随着经验而改善。
 
 Иначе говоря, как и творческие способности, интуиция совершенствуется с опытом.
+
+That is to say, just like creativity, your instincts improve with experience.
 
 ---
 
@@ -124,7 +172,11 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 Из-за различий между аналитическим и интуитивным мышлением многие противопоставляют их друг другу по принципу «или — или».
 
+Many people treat analytical thinking and intuitive thinking as opposites—either one or the other—because of the differences between them.
+
 * 非此即彼 (fēi cǐ jí bǐ) — либо одно, либо другое (вне HSK)
+
+* 非此即彼 (fēi cǐ jí bǐ) — either one or the other (outside HSK)
 
 ---
 
@@ -132,11 +184,15 @@ Source: https://mandarinbean.com/intuitive-thinking-and-analytical-thinking/
 
 На деле аналитическое и интуитивное мышление обычно независимы, но могут протекать одновременно.
 
+Actually, analytical thinking and intuitive thinking are usually unrelated, yet they can occur simultaneously.
+
 ---
 
 我们应该承认，做决策时，我们应该兼顾直觉和分析两种思维，认真权衡此时二者中哪一种更为可靠。
 
 Следует признать: принимая решения, нужно учитывать оба типа мышления — интуитивный и аналитический — и взвешенно оценивать, какой из них надёжнее в конкретный момент.
+
+We should recognize that when making decisions, we should take both intuitive and analytical thinking into account and carefully weigh which of the two is more reliable at that moment.
 
 ---
 

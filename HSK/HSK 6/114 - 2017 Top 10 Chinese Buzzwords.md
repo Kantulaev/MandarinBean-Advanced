@@ -1,8 +1,8 @@
 # 2017 Top 10 Chinese Buzzwords
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/2017_Top_10_Chinese_Buzzwords_-_6002.mp3)
+🎧 [Audio](114%20-%202017%20Top%2010%20Chinese%20Buzzwords.mp3) · [online](https://traffic.libsyn.com/learnchinese/2017_Top_10_Chinese_Buzzwords_-_6002.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/2017_Top_10_Chinese_Buzzwords_-_6002.mp3"></audio>
+<audio controls src="114%20-%202017%20Top%2010%20Chinese%20Buzzwords.mp3"></audio>
 
 Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 
 Слышали ли вы десять самых популярных китайских интернет-мемов и модных словечек 2017 года?
 
+Have you heard of China's top ten most popular internet buzzwords of 2017?
+
 * 流行语 (liúxíngyǔ) — модное словечко, мем, популярное выражение (вне HSK)
+
+* 流行语 (liúxíngyǔ) — buzzword, meme, catchphrase (outside HSK)
 
 ---
 
@@ -22,7 +26,12 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 1. «Королева драмы» (сицзин).
 Изначально так называли блестящих актёров, а сейчас в сети это слово используют для людей, которые любят чрезмерно играть на публику ради привлечения внимания.
 
+1. Drama queen (xìjīng)
+Originally referred to someone who is great at acting and performing. Now used online to describe people who love over-dramatizing themselves to win more attention.
+
 * 戏精 (xìjīng) — «драма-квин», человек, любящий театрально привлекать внимание (вне HSK)
+
+* 戏精 (xìjīng) — drama queen, attention-seeker (outside HSK)
 
 ---
 
@@ -32,8 +41,14 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 2. «Прямо в сердце, братан!» (Чжасинь лэ, лаоте!)
 «Лаоте» — слово из северо-восточного диалекта, означающее «верный друг, закадычный приятель». А «чжасинь лэ» (букв. «кольнуло в сердце») означает, что что-то сильно задело за живое и вызвало бурю эмоций.
 
+2. That hits right in the heart, old pal! (zhāxīn le, lǎotiě!)
+"Lǎotiě" is a Northeastern dialect term meaning close friend or buddy. "Zhāxīn le" means one's heart has been deeply stung, causing huge emotional turmoil.
+
 * 扎心 (zhāxīn) — больно задеть за живое, «как ножом по сердцу» (вне HSK)
 * 老铁 (lǎotiě) — закадычный друг, братан (северо-восточный сленг) (вне HSK)
+
+* 扎心 (zhāxīn) — heart-piercing, to hit close to home painfully (outside HSK)
+* 老铁 (lǎotiě) — close buddy, bro (Northeastern slang) (outside HSK)
 
 ---
 
@@ -43,6 +58,9 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 3. «Бедность ограничивает моё воображение».
 Интернет-пользователи часто шутят этой фразой, имея в виду, что поступки и траты богачей просто не укладываются в голове у обычных людей.
 
+3. Poverty has limited my imagination
+Netizens often use this phrase to joke that ordinary people cannot imagine the behavior of the rich.
+
 ---
 
 4.皮皮虾，我们走！“×××，我们走”最开始是在游戏里，打游戏的人使用，后来网友经常使用，有很多相关的表情包。
@@ -50,8 +68,13 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 4. «Креветка-богомол, погнали!»
 Фраза «×××, погнали!» изначально появилась в среде геймеров, а затем разошлась по всему интернету и породила множество мемов и стикеров.
 
+4. Mantis shrimp, let's go! "XXX, let's go" was first used in video games by gamers, and later frequently used by netizens, spawning many related memes.
+
 * 皮皮虾 (pípíxiā) — креветка-богомол, рак-богомол (вне HSK)
 * 表情包 (biǎoqíngbāo) — стикерпак, набор мемов-картинок (вне HSK)
+
+* 皮皮虾 (pípíxiā) — mantis shrimp (outside HSK)
+* 表情包 (biǎoqíngbāo) — sticker pack, reaction meme images (outside HSK)
 
 ---
 
@@ -61,6 +84,9 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 5. «А совесть тебя не мучает?»
 В первой половине 2017 года пользователи сети заметили: поэт Ду Фу всю жизнь посвящал стихи Ли Бо, а Ли Бо прославил стихотворением «Ван Луну». Тогда в шутку стали спрашивать: «Ли Бо, а совесть тебя не мучает?»
 
+5. Doesn't your conscience ache?
+In the first half of 2017, a netizen pointed out that Du Fu wrote many poems for Li Bai throughout his life, whereas Li Bai wrote only one poem, "To Wang Lun," for him. So many netizens asked: "Li Bai, doesn't your conscience ache?"
+
 ---
 
 6.　惊不惊喜，意不意外？
@@ -69,7 +95,12 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 6. «Ну что, сюрприз? Неожиданно?»
 Часто используется при внезапном повороте событий или драматично-комичной ситуации, от которой не знаешь — смеяться или плакать.
 
+6. What a surprise, didn't see that coming, huh?
+Often used to express that something took an unexpected turn, or something dramatic that leaves people not knowing whether to laugh or cry.
+
 * 哭笑不得 (kūxiào bùdé) — и смех и грех, не знать смеяться или плакать (вне HSK)
+
+* 哭笑不得 (kūxiào bùdé) — not knowing whether to laugh or cry (outside HSK)
 
 ---
 
@@ -79,6 +110,9 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 7. «А фристайл у тебя есть?»
 В 2017 году популярный китайский певец Крис Ву (У Ифань) на хип-хоп-шоу множество раз задавал участникам вопрос «У тебя есть фристайл?», после чего эта фраза мгновенно ушла в народ.
 
+7. Do you have freestyle?
+In 2017, well-known Chinese star Kris Wu joined a hip-hop show and asked "Do you have freestyle?" many times, after which the phrase became wildly popular.
+
 ---
 
 8.　尬聊指不会聊天却强行聊天，这样的聊天非常尴尬，交流困难，网友们称为“尬聊”。
@@ -86,7 +120,11 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 8. «Неловкая болтовня» (галяо).
 Так пользователи называют ситуацию, когда человек не умеет поддерживать беседу, но всё равно натужно пытается разговаривать, из-за чего общение становится мучительно неловким.
 
+8. Awkward chat (gàliáo) refers to forcing a conversation when you don't know how to chat; such chats are very awkward and hard to carry on, so netizens call them "gàliáo."
+
 * 尬聊 (gàliáo) — неловкий, вымученный разговор (интернет-сленг) (вне HSK)
+
+* 尬聊 (gàliáo) — awkward forced chat (internet slang) (outside HSK)
 
 ---
 
@@ -96,6 +134,9 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 9. «Прошу, начинай своё выступление».
 Изначально фраза звучала в телешоу, а потом перекочевала в интернет, приобретя ироничный и насмешливый оттенок.
 
+9. Please start your performance
+First appeared on TV programs and later became common online, carrying a mocking or sarcastic tone.
+
 ---
 
 10还有这种操作？
@@ -103,6 +144,9 @@ Source: https://mandarinbean.com/2017-top-10-chinese-buzzwords/
 
 10. «А так вообще можно было?!»
 Сначала так комментировали неожиданные приёмы в компьютерных играх, а теперь используют в онлайн-переписке и дискуссиях, чтобы выразить изумление или недоумение.
+
+10. You can even pull a move like that?
+Originally referred to astonishing gameplay moves. Now used in online chats and discussions to express surprise or disbelief.
 
 ---
 

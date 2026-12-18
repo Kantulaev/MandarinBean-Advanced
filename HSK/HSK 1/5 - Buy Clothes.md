@@ -1,8 +1,8 @@
 # Buy Clothes
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Buy_clothes_-_1006.mp3)
+🎧 [Audio](5%20-%20Buy%20Clothes.mp3) · [online](https://traffic.libsyn.com/learnchinese/Buy_clothes_-_1006.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Buy_clothes_-_1006.mp3"></audio>
+<audio controls src="5%20-%20Buy%20Clothes.mp3"></audio>
 
 Source: https://mandarinbean.com/buy-clothes/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/buy-clothes/
 
 Вчера утром мы с младшей сестрой ходили в магазин за покупками и очень поздно вернулись домой.
 
+Yesterday morning, my younger sister and I went shopping at the store and came home very late.
+
 * 妹妹 (mèimei) — младшая сестра (HSK 2)
 * 晚 (wǎn) — поздно, поздний (HSK 2)
+
+* 妹妹 (mèimei) — younger sister (HSK 2)
+* 晚 (wǎn) — late (HSK 2)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/buy-clothes/
 
 Она купила немного фруктов, а я купила немало одежды.
 
+She bought a little fruit, and I bought quite a lot of clothes.
+
 * 不少 (bùshǎo) — немало, много (вне HSK)
+
+* 不少 (bùshǎo) — quite a few, many (outside HSK)
 
 ---
 
@@ -29,8 +38,13 @@ Source: https://mandarinbean.com/buy-clothes/
 
 Ещё я встретила господина Вана — он ходил учиться водить машину.
 
+I also saw Mr. Wang; he went to learn how to drive.
+
 * 还 (hái) — ещё, также (HSK 2)
 * 开车 (kāichē) — водить машину (вне HSK)
+
+* 还 (hái) — also, in addition (HSK 2)
+* 开车 (kāichē) — to drive a car (outside HSK)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/buy-clothes/
 
 Господин Ван сказал, что новая одежда, которую я купила, очень красивая, и я очень обрадовалась.
 
+Mr. Wang said the new clothes I bought are very pretty, and I was very happy.
+
 * 新 (xīn) — новый (HSK 2)
+
+* 新 (xīn) — new (HSK 2)
 
 ---
 

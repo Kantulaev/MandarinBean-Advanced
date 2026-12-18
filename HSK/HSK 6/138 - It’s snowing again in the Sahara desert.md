@@ -1,8 +1,8 @@
 # It’s snowing again in the Sahara desert
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6106.mp3)
+🎧 [Audio](138%20-%20It%E2%80%99s%20snowing%20again%20in%20the%20Sahara%20desert.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6106.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6106.mp3"></audio>
+<audio controls src="138%20-%20It%E2%80%99s%20snowing%20again%20in%20the%20Sahara%20desert.mp3"></audio>
 
 Source: https://mandarinbean.com/its-snowing-again-in-the-sahara-desert/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/its-snowing-again-in-the-sahara-desert/
 
 После извержения вулкана в островном государстве Тонга в 2022 году многие метеорологи предупредили, что в течение одного-двух лет на Земле может наблюдаться понижение температуры.
 
+After the Tonga island nation volcano erupted in 2022, many meteorological experts pointed out that our Earth might experience a temperature drop within one or two years.
+
 * 下滑 (xiàhuá) — снижаться, идти вниз (вне HSK)
+
+* 下滑 (xiàhuá) — to slide down, to decline (outside HSK)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/its-snowing-again-in-the-sahara-desert/
 
 Аномальные холода обрушились на многие регионы планеты, и даже в пустыне Сахара — одном из самых засушливых мест на Земле — вновь выпал снег.
 
+Abnormally cold weather around the world played out in quite a few regions, and even the Sahara Desert, one of the driest places on Earth, saw snowfall again.
+
 ---
 
 这次撒哈拉沙漠的降雪地区最高可达58度，突如其来的降雪让大家震惊。
 
 В этом районе Сахары жара порой достигает 58 градусов, поэтому внезапный снегопад потряс всех.
 
+Temperatures in this snow-hit area of the Sahara Desert can reach up to 58 degrees, so the sudden snowfall shocked everyone.
+
 * 突如其来 (tūrú qílái) — внезапный, неожиданный (вне HSK)
+
+* 突如其来 (tūrú qílái) — sudden, unexpected (outside HSK)
 
 ---
 
@@ -34,7 +44,11 @@ Source: https://mandarinbean.com/its-snowing-again-in-the-sahara-desert/
 
 Однако показатели средней глобальной температуры за 2021 год свидетельствуют, что планета вовсе не остывает: напротив, температуры оказались выше доиндустриальных, а концентрации углекислого газа и метана достигли рекордных отметок.
 
+However, global average temperatures in 2021 showed that Earth did not cool dramatically; instead, temperatures were higher than in the industrial era, and carbon dioxide and methane concentrations reached record highs.
+
 * 甲烷 (jiǎwán) — метан (вне HSK)
+
+* 甲烷 (jiǎwán) — methane (outside HSK)
 
 ---
 
@@ -42,11 +56,15 @@ Source: https://mandarinbean.com/its-snowing-again-in-the-sahara-desert/
 
 Идёт ли речь о потеплении или похолодании, мы отчётливо ощущаем масштабные климатические сдвиги и учащение экстремальных погодных явлений.
 
+Whether the Earth is warming or cooling, we can clearly perceive massive climate shifts and the emergence of all kinds of extreme weather.
+
 ---
 
 接下来，我们都要好好考虑，到底该如何保护环境，让人类更好地生存下去。
 
 Теперь каждому из нас предстоит серьёзно задуматься о том, как защитить окружающую среду, чтобы обеспечить человечеству благополучное будущее.
+
+Moving forward, we must all think carefully about how to protect the environment so humanity can continue to survive and thrive.
 
 ---
 

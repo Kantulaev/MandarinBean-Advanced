@@ -1,8 +1,8 @@
 # The Worship of Idols
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_Worship_of_Idols_-_5075.mp3)
+🎧 [Audio](88%20-%20The%20Worship%20of%20Idols.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_Worship_of_Idols_-_5075.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_Worship_of_Idols_-_5075.mp3"></audio>
+<audio controls src="88%20-%20The%20Worship%20of%20Idols.mp3"></audio>
 
 Source: https://mandarinbean.com/the-worship-of-idols/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-worship-of-idols/
 
 Недавно один китайский учёный получил премию в размере более 10 миллионов юаней за свою выдающуюся научную работу.
 
+Recently, a Chinese scholar received a prize of over 10 million yuan for his outstanding academic paper.
+
 * 杰出 (jiéchū) — выдающийся, блестящий (HSK 6)
+
+* 杰出 (jiéchū) — outstanding, brilliant (HSK 6)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/the-worship-of-idols/
 
 Люди бурно обсуждали эту новость и сомневались в её достоверности.
 
+Everyone discussed this heatedly, doubting the reliability of this news.
+
 ---
 
 对于年轻一代来说，他们很少关注知识圈，他们关心的是娱乐圈。
 
 Молодое поколение редко следит за научными и интеллектуальными кругами — их больше интересует индустрия развлечений.
 
+For the younger generation, they rarely pay attention to intellectual circles; what they care about is the entertainment industry.
+
 * 娱乐圈 (yúlèquān) — шоу-бизнес, мир развлечений (вне HSK)
+
+* 娱乐圈 (yúlèquān) — entertainment industry, showbiz (outside HSK)
 
 ---
 
@@ -34,7 +44,11 @@ Source: https://mandarinbean.com/the-worship-of-idols/
 
 Они боготворят знаменитостей, добившихся успеха в кино и музыке.
 
+They idolize celebrities who have achieved success in film and music.
+
 * 崇拜 (chóngbài) — преклоняться, обожать, боготворить (HSK 6)
+
+* 崇拜 (chóngbài) — to worship, to idolize (HSK 6)
 
 ---
 
@@ -42,13 +56,19 @@ Source: https://mandarinbean.com/the-worship-of-idols/
 
 В западных странах ситуация несколько иная: там очень популярны спортсмены, многие подростки восхищаются ими и видят в своих кумирах сильный дух.
 
+The situation in Western countries is different: athletes are very popular, many teenagers really like them, and they see a spirit of perseverance in their idols.
+
 ---
 
 作家也占据了一部分市场。
 
 Писатели также занимают определённую долю общественного внимания.
 
+Writers also occupy a share of the market.
+
 * 占据 (zhànjù) — занимать (место, долю) (HSK 6)
+
+* 占据 (zhànjù) — to occupy (a place, share) (HSK 6)
 
 ---
 
@@ -56,7 +76,11 @@ Source: https://mandarinbean.com/the-worship-of-idols/
 
 Действительно, разнообразие кумиров помогает людям лучше познавать мир.
 
+Indeed, diversity among idols can better help people understand the world.
+
 * 多样性 (duōyàngxìng) — разнообразие (вне HSK)
+
+* 多样性 (duōyàngxìng) — diversity (outside HSK)
 
 ---
 
@@ -64,10 +88,17 @@ Source: https://mandarinbean.com/the-worship-of-idols/
 
 Учёным следует придавать большую общественную и рыночную значимость, чтобы молодое поколение хорошо их знало, ведь мудрость, которую они несут, достойна подражания.
 
+Scientists should be given greater market value so they become well known to the younger generation, because the wisdom they demonstrate is worth emulating.
+
 * 赋予 (fùyǔ) — наделять, придавать (HSK 6)
 * 熟知 (shúzhī) — хорошо знать, быть широко известным (вне HSK)
 * 呈现 (chéngxiàn) — представлять, являть (HSK 6)
 * 效仿 (xiàofǎng) — подражать, брать пример (вне HSK)
+
+* 赋予 (fùyǔ) — to endow, to impart (HSK 6)
+* 熟知 (shúzhī) — to know well, widely known (outside HSK)
+* 呈现 (chéngxiàn) — to present, to display (HSK 6)
+* 效仿 (xiàofǎng) — to imitate, to follow the example of (outside HSK)
 
 ---
 

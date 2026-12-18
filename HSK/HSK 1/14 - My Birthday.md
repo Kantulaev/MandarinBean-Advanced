@@ -1,8 +1,8 @@
 # My Birthday
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/My_Birthday_-_1016.mp3)
+🎧 [Audio](14%20-%20My%20Birthday.mp3) · [online](https://traffic.libsyn.com/learnchinese/My_Birthday_-_1016.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/My_Birthday_-_1016.mp3"></audio>
+<audio controls src="14%20-%20My%20Birthday.mp3"></audio>
 
 Source: https://mandarinbean.com/my-birthday/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/my-birthday/
 
 Я родился 29 февраля 1992 года — этот день и есть мой день рождения.
 
+I was born on February 29, 1992; that day is my birthday.
+
 * 日 (rì) — день, число (HSK 2)
 * 出生 (chūshēng) — родиться (HSK 4)
 * 生日 (shēngrì) — день рождения (HSK 2)
+
+* 日 (rì) — day, date (HSK 2)
+* 出生 (chūshēng) — to be born (HSK 4)
+* 生日 (shēngrì) — birthday (HSK 2)
 
 ---
 
@@ -22,8 +28,13 @@ Source: https://mandarinbean.com/my-birthday/
 
 Мне не нравится этот день, потому что он совсем не такой, как другие.
 
+I don’t like this day because it is very different.
+
 * 因为 (yīnwèi) — потому что (HSK 2)
 * 一样 (yíyàng) — одинаковый, такой же (HSK 3)
+
+* 因为 (yīnwèi) — because (HSK 2)
+* 一样 (yíyàng) — the same, alike (HSK 3)
 
 ---
 
@@ -31,7 +42,11 @@ Source: https://mandarinbean.com/my-birthday/
 
 В 1992 году было триста шестьдесят шесть дней, а не триста шестьдесят пять, и этот лишний день — двадцать девятое февраля.
 
+The year 1992 had three hundred and sixty-six days, not three hundred and sixty-five; the extra day was February twenty-ninth.
+
 * 百 (bǎi) — сто (HSK 2)
+
+* 百 (bǎi) — hundred (HSK 2)
 
 ---
 
@@ -39,8 +54,13 @@ Source: https://mandarinbean.com/my-birthday/
 
 Такой год ещё называют «високосным».
 
+That year is also called a “leap year.”
+
 * 也 (yě) — также (HSK 2)
 * 闰年 (rùnnián) — високосный год (вне HSK)
+
+* 也 (yě) — also (HSK 2)
+* 闰年 (rùnnián) — leap year (outside HSK)
 
 ---
 
@@ -48,7 +68,11 @@ Source: https://mandarinbean.com/my-birthday/
 
 Ты знаешь об этом?
 
+Did you know?
+
 * 知道 (zhīdào) — знать (HSK 2)
+
+* 知道 (zhīdào) — to know (HSK 2)
 
 ---
 
@@ -56,10 +80,17 @@ Source: https://mandarinbean.com/my-birthday/
 
 Вы можете отмечать день рождения каждый год, а я — только раз в четыре года.
 
+You can celebrate your birthday every year, whereas I can only celebrate my birthday once every four years.
+
 * 每 (měi) — каждый (HSK 2)
 * 可以 (kěyǐ) — можно, мочь (HSK 2)
 * 过 (guò) — отмечать (праздник) (HSK 2)
 * 才 (cái) — только тогда, лишь (HSK 3)
+
+* 每 (měi) — every, each (HSK 2)
+* 可以 (kěyǐ) — can, may (HSK 2)
+* 过 (guò) — to celebrate (a holiday) (HSK 2)
+* 才 (cái) — only then, not until (HSK 3)
 
 ---
 

@@ -1,8 +1,8 @@
 # Winter Solstice Festival
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Winter_Solstice_Festival_-_2010.mp3)
+🎧 [Audio](119%20-%20Winter%20Solstice%20Festival.mp3) · [online](https://traffic.libsyn.com/learnchinese/Winter_Solstice_Festival_-_2010.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Winter_Solstice_Festival_-_2010.mp3"></audio>
+<audio controls src="119%20-%20Winter%20Solstice%20Festival.mp3"></audio>
 
 Source: https://mandarinbean.com/winter-solstice-festival/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/winter-solstice-festival/
 
 22 декабря — 22-й малый сезон этого года, Дунчжи (Зимнее солнцестояние).
 
+December 22nd is this year’s 22nd solar term—Winter Solstice [Dongzhi].
+
 * 节气 (jiéqì) — малый сезон календаря (вне HSK)
 * 冬至 (Dōngzhì) — зимнее солнцестояние (вне HSK)
+
+* 节气 (jiéqì) — solar term (outside HSK)
+* 冬至 (Dōngzhì) — Winter Solstice (outside HSK)
 
 ---
 
@@ -21,9 +26,15 @@ Source: https://mandarinbean.com/winter-solstice-festival/
 
 В этот день в Северном полушарии самая длинная ночь и самый короткий день.
 
+On this day, the Northern Hemisphere has the longest night and the shortest day.
+
 * 北半球 (běibànqiú) — Северное полушарие (вне HSK)
 * 白天 (báitiān) — день, светлое время суток (вне HSK)
 * 短 (duǎn) — короткий (HSK 3)
+
+* 北半球 (běibànqiú) — Northern Hemisphere (outside HSK)
+* 白天 (báitiān) — daytime (outside HSK)
+* 短 (duǎn) — short (HSK 3)
 
 ---
 
@@ -31,7 +42,11 @@ Source: https://mandarinbean.com/winter-solstice-festival/
 
 Поскольку это зима, погода стоит очень холодная.
 
+Because it is winter, the weather is very cold.
+
 * 冬天 (dōngtiān) — зима (HSK 3)
+
+* 冬天 (dōngtiān) — winter (HSK 3)
 
 ---
 
@@ -39,11 +54,19 @@ Source: https://mandarinbean.com/winter-solstice-festival/
 
 На зимнее солнцестояние китайцы едят пельмени, баранину, вонтоны, тофу и рисовые шарики танъюань.
 
+At the Winter Solstice, Chinese people eat dumplings, lamb, wontons, tofu, and tangyuan.
+
 * 饺子 (jiǎozi) — пельмени (HSK 4)
 * 羊肉 (yángròu) — баранина (HSK 3)
 * 馄饨 (húntun) — вонтоны, суп с пельменями (вне HSK)
 * 豆腐 (dòufu) — тофу (HSK 5)
 * 汤圆 (tāngyuán) — сладкие рисовые шарики танъюань (вне HSK)
+
+* 饺子 (jiǎozi) — dumplings (HSK 4)
+* 羊肉 (yángròu) — lamb, mutton (HSK 3)
+* 馄饨 (húntun) — wontons, wonton soup (outside HSK)
+* 豆腐 (dòufu) — tofu (HSK 5)
+* 汤圆 (tāngyuán) — sweet rice balls (tangyuan) (outside HSK)
 
 ---
 
@@ -51,8 +74,13 @@ Source: https://mandarinbean.com/winter-solstice-festival/
 
 В Китае это очень важный день — существует поговорка: «Зимнее солнцестояние не уступает Новому году».
 
+In China, this is a very important day—there is a saying, “The Winter Solstice is as grand as the New Year.”
+
 * 重要 (zhòngyào) — важный (HSK 3)
 * 说法 (shuōfa) — поговорка, выражение (HSK 5)
+
+* 重要 (zhòngyào) — important (HSK 3)
+* 说法 (shuōfa) — saying, expression (HSK 5)
 
 ---
 

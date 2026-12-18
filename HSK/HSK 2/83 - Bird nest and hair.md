@@ -1,8 +1,8 @@
 # Bird nest and hair
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/2114.mp3)
+🎧 [Audio](83%20-%20Bird%20nest%20and%20hair.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/2114.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/2114.mp3"></audio>
+<audio controls src="83%20-%20Bird%20nest%20and%20hair.mp3"></audio>
 
 Source: https://mandarinbean.com/bird-nest-and-hair/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/bird-nest-and-hair/
 
 Старший брат увидел на дереве птичье гнездо и сказал младшему: «Знаешь, что это? Это называется птичье гнездо — дом для птиц. В гнезде живут птицы, и там есть яйца».
 
+The older brother saw a bird’s nest in a tree and told his younger brother, “Do you know what that is? That thing is called a bird’s nest—it’s a bird’s home. Inside the bird’s nest there are birds and eggs too.”
+
 * 树 (shù) — дерево (HSK 3)
 * 鸟 (niǎo) — птица (HSK 3)
 * 窝 (wō) — гнездо (вне HSK)
 * 蛋 (dàn) — яйцо (вне HSK)
+
+* 树 (shù) — tree (HSK 3)
+* 鸟 (niǎo) — bird (HSK 3)
+* 窝 (wō) — nest (outside HSK)
+* 蛋 (dàn) — egg (outside HSK)
 
 ---
 
@@ -23,9 +30,15 @@ Source: https://mandarinbean.com/bird-nest-and-hair/
 
 Младший брат радостно сказал: «Правда? Дай посмотреть твои волосы! У тебя на голове тоже птичье гнездо — там тоже есть птицы и яйца?»
 
+The younger brother said happily, “Really? Let me look at your hair! There’s a bird’s nest on your head too—are there birds and eggs inside it as well?”
+
 * 地 (de) — служебная частица для наречий (HSK 3)
 * 头发 (tóufa) — волосы (HSK 3)
 * 头 (tóu) — голова (вне HSK)
+
+* 地 (de) — adverbial particle (HSK 3)
+* 头发 (tóufa) — hair (HSK 3)
+* 头 (tóu) — head (outside HSK)
 
 ---
 

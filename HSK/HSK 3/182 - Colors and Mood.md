@@ -1,8 +1,8 @@
 # Colors and Mood
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3185.mp3)
+🎧 [Audio](182%20-%20Colors%20and%20Mood.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3185.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3185.mp3"></audio>
+<audio controls src="182%20-%20Colors%20and%20Mood.mp3"></audio>
 
 Source: https://mandarinbean.com/colors-and-mood/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Наше настроение меняется каждый день.
 
+Every day our mood is different.
+
 ---
 
 有时候很开心， 有时候不开心。
 
 Иногда нам весело, иногда грустно.
+
+Sometimes we are very happy, and sometimes unhappy.
 
 ---
 
@@ -24,11 +28,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Многие говорят, что цвет связан с настроением.
 
+Many people say that colors are connected to mood.
+
 ---
 
 红色让人开心。
 
 Красный цвет поднимает настроение.
+
+Red makes people happy.
 
 ---
 
@@ -36,7 +44,11 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 На Новый год в доме появляется много красного — например, красные фонари и красная одежда.
 
+During New Year's, there are many red things at home, such as red lanterns and red clothes.
+
 * 比如 (bǐrú) — например (HSK 4)
+
+* 比如 (bǐrú) — for example (HSK 4)
 
 ---
 
@@ -44,11 +56,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Глядя на красный, человек чувствует радость.
 
+Seeing red makes people feel joyful.
+
 ---
 
 黄色是太阳的颜色。
 
 Жёлтый — цвет солнца.
+
+Yellow is the color of the sun.
 
 ---
 
@@ -56,7 +72,11 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Когда выходит солнце, человеку становится тепло и радостно.
 
+When the sun comes out, people also feel warm and cheerful.
+
 * 暖和 (nuǎnhuo) — тёплый, уютный (HSK 4)
+
+* 暖和 (nuǎnhuo) — warm, cozy (HSK 4)
 
 ---
 
@@ -64,11 +84,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Поэтому многим нравится жёлтый.
 
+So many people like yellow.
+
 ---
 
 蓝色是天和海的颜色。
 
 Синий — цвет неба и моря.
+
+Blue is the color of the sky and the sea.
 
 ---
 
@@ -76,11 +100,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Небо синее, море синее — и от этого веет покоем.
 
+The sky is blue and the sea is blue too—it looks very peaceful.
+
 ---
 
 如果一个人很累， 看一看蓝色的天和海， 心情会好一点。
 
 Если человек устал, стоит взглянуть на синее небо и море, и на душе станет легче.
+
+If a person is tired, looking at the blue sky and sea will make their mood a bit better.
 
 ---
 
@@ -88,11 +116,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Зелёный — цвет деревьев и травы.
 
+Green is the color of trees and grass.
+
 ---
 
 春天来了， 很多地方都是绿色的。
 
 С приходом весны всё вокруг окрашивается в зелёный.
+
+When spring arrives, many places turn green.
 
 ---
 
@@ -100,11 +132,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Многие ходят в парк полюбоваться зеленью деревьев и травы и чувствуют прилив свежести.
 
+Many people go to the park, look at the green trees and grass, and feel physically refreshed.
+
 ---
 
 黑色是晚上的颜色。
 
 Чёрный — цвет ночи.
+
+Black is the color of night.
 
 ---
 
@@ -112,11 +148,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Кому-то чёрный кажется немного сдержанным и чуть грустным.
 
+Some people feel black is a bit quiet, and also a bit sad.
+
 ---
 
 但是黑色的衣服也很好看。
 
 Зато чёрная одежда смотрится очень стильно.
+
+Yet black clothes look very stylish too.
 
 ---
 
@@ -124,11 +164,15 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 У каждого свои любимые цвета.
 
+Everyone likes different colors.
+
 ---
 
 有的人喜欢蓝色， 有的人喜欢红色。
 
 Кому-то нравится синий, а кому-то — красный.
+
+Some people like blue, and some people like red.
 
 ---
 
@@ -136,13 +180,19 @@ Source: https://mandarinbean.com/colors-and-mood/
 
 Цвета делают нашу повседневную жизнь интереснее.
 
+Colors can make our daily lives more interesting.
+
 ---
 
 心情不好的时候， 看一看你喜欢的颜色， 也许心情就会好起来。
 
 Когда на душе скверно, посмотрите на свой любимый цвет — возможно, настроение тут же улучшится.
 
+When you're in a bad mood, look at a color you like, and perhaps your mood will brighten up.
+
 * 也许 (yěxǔ) — возможно, может быть (HSK 4)
+
+* 也许 (yěxǔ) — perhaps, maybe (HSK 4)
 
 ---
 

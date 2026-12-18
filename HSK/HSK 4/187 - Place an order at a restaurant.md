@@ -1,8 +1,8 @@
 # Place an order at a restaurant
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4150.mp3)
+🎧 [Audio](187%20-%20Place%20an%20order%20at%20a%20restaurant.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4150.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4150.mp3"></audio>
+<audio controls src="187%20-%20Place%20an%20order%20at%20a%20restaurant.mp3"></audio>
 
 Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
@@ -14,11 +14,16 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 Диалог (1)
 Гость A: Нам вот это, вот это и ещё вот это.
 
+Dialogue (1)
+Customer A: We want this and this, and this too.
+
 ---
 
 服务员：好的。
 
 Официант: Хорошо.
+
+Waiter: Alright.
 
 ---
 
@@ -26,7 +31,11 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Гость B: Одни мясные блюда — давай закажем ещё что-нибудь овощное.
 
+Customer B: That's all meat—let's order a vegetarian dish too.
+
 * 素 (sù) — постный, овощной, вегетарианский (HSK 5)
+
+* 素 (sù) — vegetarian, meatless (HSK 5)
 
 ---
 
@@ -34,13 +43,19 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Гость A: Хорошо, какое ты хочешь?
 
+Customer A: Sure, which one would you like to eat?
+
 ---
 
 顾客B：要不点个地三鲜？
 
 Гость B: Может, закажем «дисаньсянь»?
 
+Customer B: How about ordering Di San Xian (stir-fried potato, eggplant, and green pepper)?
+
 * 地三鲜 (dìsānxiān) — «Три земные свежести» (жареные баклажаны, картофель и перец) (вне HSK)
+
+* 地三鲜 (dìsānxiān) — Three Earthly Delicacies (fried eggplant, potato, and pepper) (outside HSK)
 
 ---
 
@@ -48,17 +63,23 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Гость A: Давай, тогда добавьте ещё «дисаньсянь».
 
+Customer A: Sounds good, let's add a Di San Xian.
+
 ---
 
 服务员：好的。需要喝的吗？
 
 Официант: Хорошо. Что-нибудь из напитков?
 
+Waiter: Okay. Do you need anything to drink?
+
 ---
 
 顾客B：暂时不需要，我们喝茶就行了。
 
 Гость B: Пока не нужно, нам хватит чая.
+
+Customer B: Not for now—tea is fine for us.
 
 ---
 
@@ -68,8 +89,14 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 Диалог (2)
 Гость: Мне порцию мапо тофу, порцию жареной утки и две порции риса.
 
+Dialogue (2)
+Customer: I'd like one Mapo tofu and an order of roast duck, plus two orders of rice.
+
 * 麻婆豆腐 (mápó dòufu) — мапо тофу (вне HSK)
 * 烤鸭 (kǎoyā) — утка по-пекински, жареная утка (HSK 5)
+
+* 麻婆豆腐 (mápó dòufu) — mapo tofu (outside HSK)
+* 烤鸭 (kǎoyā) — roast duck, Peking duck (HSK 5)
 
 ---
 
@@ -77,8 +104,13 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Официант: Извините, утка закончилась. Может, посмотрите свинину хуншао? Это тоже наше фирменное блюдо.
 
+Waiter: I'm sorry, the roast duck is sold out. Why don't you take a look at this braised pork belly? It's our signature dish too.
+
 * 红烧肉 (hóngshāoròu) — свинина, тушённая в соевом соусе и карамели (вне HSK)
 * 招牌菜 (zhāopáicài) — фирменное блюдо заведения (вне HSK)
+
+* 红烧肉 (hóngshāoròu) — red-braised pork belly (outside HSK)
+* 招牌菜 (zhāopáicài) — signature dish (outside HSK)
 
 ---
 
@@ -86,11 +118,15 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Гость: Свинина хуншао острая?
 
+Customer: Is the braised pork belly spicy?
+
 ---
 
 服务员：不辣。
 
 Официант: Не острая.
+
+Waiter: No, it's not spicy.
 
 ---
 
@@ -98,13 +134,19 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Гость: Подходит, тогда замените на свинину хуншао. И ещё бутылку пива и стакан свежевыжатого апельсинового сока.
 
+Customer: Okay, let's switch to the braised pork belly then. Also bring a bottle of beer and a glass of freshly squeezed orange juice.
+
 * 鲜榨 (xiānzhà) — свежевыжатый (вне HSK)
+
+* 鲜榨 (xiānzhà) — freshly squeezed (outside HSK)
 
 ---
 
 服务员：好的。
 
 Официант: Хорошо.
+
+Waiter: Coming right up.
 
 ---
 
@@ -114,8 +156,14 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 Диалог (3)
 Гость: Принесите суп с фрикадельками и острую свинину в масле по-сычуаньски, без риса.
 
+Dialogue (3)
+Customer: Bring a meatball soup and one Sichuan boiled pork slices, no rice.
+
 * 肉丸 (ròuwán) — мясная фрикаделька (вне HSK)
 * 水煮肉片 (shuǐzhǔ ròupiàn) — ломтики свинины в остром масле (вне HSK)
+
+* 肉丸 (ròuwán) — meatball (outside HSK)
+* 水煮肉片 (shuǐzhǔ ròupiàn) — sliced pork in spicy boiled broth (outside HSK)
 
 ---
 
@@ -123,13 +171,19 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Официант: Хорошо.
 
+Waiter: Alright.
+
 ---
 
 顾客：再来个西红柿炒鸡蛋吧。对了，水煮肉片多放点儿辣椒。
 
 Гость: И ещё яичницу с помидорами. Да, в острую свинину положите побольше перца чили.
 
+Customer: Let's also get stir-fried tomatoes with eggs. Oh, and put extra chili in the boiled pork slices.
+
 * 辣椒 (làjiāo) — острый перец, чили (HSK 5)
+
+* 辣椒 (làjiāo) — chili pepper (HSK 5)
 
 ---
 
@@ -137,11 +191,15 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Официант: Хорошо, будете заказывать что-нибудь ещё?
 
+Waiter: Okay, would you like to order anything else?
+
 ---
 
 顾客：先这样，不够了再点。
 
 Гость: Пока всё, если не хватит — дозакажем.
+
+Customer: Just this for now—we'll order more if it's not enough.
 
 ---
 
@@ -151,11 +209,16 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 Диалог (4)
 Гость: Это наш заказ.
 
+Dialogue (4)
+Customer: Is this ours?
+
 ---
 
 服务员：菜上齐了，请慢用。
 
 Официант: Все блюда поданы, приятного аппетита.
+
+Waiter: All your dishes are served—please enjoy.
 
 ---
 
@@ -163,14 +226,21 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 
 Гость: Вы, кажется, перепутали? Мы заказывали запечённую рыбу, а не рыбу в остром бульоне.
 
+Customer: Did you bring the wrong dish? We ordered grilled fish, not boiled fish in chili oil.
+
 * 烤鱼 (kǎoyú) — запечённая рыба на гриле (вне HSK)
 * 水煮鱼 (shuǐzhǔyú) — рыба в остром бульоне по-сычуаньски (вне HSK)
+
+* 烤鱼 (kǎoyú) — grilled fish (outside HSK)
+* 水煮鱼 (shuǐzhǔyú) — Sichuan-style boiled fish (outside HSK)
 
 ---
 
 服务员：抱歉抱歉，我们马上给您换。
 
 Официант: Простите, пожалуйста, мы сейчас же всё заменим.
+
+Waiter: So sorry, so sorry—we'll swap it for you right away.
 
 ---
 
@@ -180,19 +250,28 @@ Source: https://mandarinbean.com/place-an-order-at-a-restaurant/
 Диалог (5)
 Гость: Острую свинину, которую мы заказали, до сих пор не принесли.
 
+Dialogue (5)
+Customer: The Sichuan boiled pork slices we ordered still haven't come out yet.
+
 ---
 
 服务员：好的，我帮您催一下。
 
 Официант: Хорошо, я сейчас потороплю кухню.
 
+Waiter: Okay, I'll check on it and rush the kitchen for you.
+
 * 催 (cuī) — поторопить (HSK 5)
+
+* 催 (cuī) — to urge, to hurry someone (HSK 5)
 
 ---
 
 顾客：好。
 
 Гость: Хорошо.
+
+Customer: Okay.
 
 ---
 

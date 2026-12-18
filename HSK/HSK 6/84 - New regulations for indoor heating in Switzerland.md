@@ -1,8 +1,8 @@
 # New regulations for indoor heating in Switzerland
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6113.mp3)
+🎧 [Audio](84%20-%20New%20regulations%20for%20indoor%20heating%20in%20Switzerland.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6113.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6113.mp3"></audio>
+<audio controls src="84%20-%20New%20regulations%20for%20indoor%20heating%20in%20Switzerland.mp3"></audio>
 
 Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerland/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerla
 
 Как сообщается, из-за продолжающегося сокращения поставок энергоносителей из России европейский энергетический кризис обостряется, и этой зимой многие страны Европы могут столкнуться с острой нехваткой энергии.
 
+According to reports, due to Russia's recent continued decline in energy supplies to Europe, Europe's energy crisis is worsening, and multiple European countries may face severe energy shortages this winter.
+
 * 愈演愈烈 (yùyǎn yùliè) — всё сильнее обостряться, усугубляться (вне HSK)
+
+* 愈演愈烈 (yùyǎn yùliè) — to grow ever more intense, to escalate (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerla
 
 В ответ на этот кризис правительство Швейцарии подготовило новые правила потребления природного газа в зимний период.
 
+To cope with this crisis, the Swiss government introduced new regulations targeting winter natural gas usage.
+
 * 出台 (chūtái) — выпустить, обнародовать (закон/меры) (вне HSK)
+
+* 出台 (chūtái) — to issue, to enact (laws/measures) (outside HSK)
 
 ---
 
@@ -28,9 +36,15 @@ Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerla
 
 Согласно правилам, в зданиях с газовым отоплением температура в помещениях не должна превышать 19 градусов Цельсия, температура горячей воды — 60 градусов, а использование инфракрасных (лучистых) обогревателей запрещено.
 
+Under the regulations, inside buildings equipped with gas heating systems, room heating temperatures must not exceed 19°C, hot water must not exceed 60°C, and radiant heaters are prohibited.
+
 * 燃气 (ránqì) — горючий/природный газ (вне HSK)
 * 供暖 (gōngnuǎn) — отопление, теплоснабжение (вне HSK)
 * 加热器 (jiārèqì) — обогреватель, нагреватель (вне HSK)
+
+* 燃气 (ránqì) — natural gas / fuel gas (outside HSK)
+* 供暖 (gōngnuǎn) — heating supply (outside HSK)
+* 加热器 (jiārèqì) — heater (outside HSK)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerla
 
 В бассейнах и саунах также потребуется поддерживать пониженную температуру.
 
+Meanwhile, swimming pools and saunas must also be kept at low temperatures.
+
 * 桑拿 (sāngná) — сауна (вне HSK)
+
+* 桑拿 (sāngná) — sauna (outside HSK)
 
 ---
 
@@ -46,13 +64,19 @@ Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerla
 
 Нарушителям грозит ежедневный штраф от 30 до 3000 швейцарских франков сроком до 180 дней.
 
+Those who violate the regulations face daily fines of 30 to 3,000 Swiss francs, for up to a maximum of 180 days.
+
 ---
 
 对于情节严重的，甚至将处以最高3年的监禁。
 
 В особо серьёзных случаях предусмотрено даже лишение свободы на срок до трёх лет.
 
+In serious cases, violators may even face up to 3 years in prison.
+
 * 监禁 (jiānjìn) — тюремное заключение, лишение свободы (вне HSK)
+
+* 监禁 (jiānjìn) — imprisonment (outside HSK)
 
 ---
 
@@ -60,14 +84,21 @@ Source: https://mandarinbean.com/new-regulations-for-indoor-heating-in-switzerla
 
 Власти Швейцарии уточнили, что повальных поквартирных проверок не будет, но возможны выборочные внезапные рейды.
 
+The Swiss government also stated it will not conduct door-to-door inspections, though there may be surprise spot checks.
+
 * 挨家挨户 (āijiā āihù) — от дома к дому, по всем квартирам (вне HSK)
 * 突击检查 (tūjī jiǎnchá) — внезапная проверка, рейд (вне HSK)
+
+* 挨家挨户 (āijiā āihù) — door-to-door, from house to house (outside HSK)
+* 突击检查 (tūjī jiǎnchá) — surprise inspection, raid (outside HSK)
 
 ---
 
 瑞士各州可以对这项草案提交建议。
 
 Кантоны Швейцарии могут направить свои предложения по этому законопроекту.
+
+Swiss cantons may submit recommendations on this draft proposal.
 
 ---
 

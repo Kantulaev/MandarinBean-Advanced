@@ -1,8 +1,8 @@
 # Encouragement
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Encouragement-3068.mp3)
+🎧 [Audio](84%20-%20Encouragement.mp3) · [online](https://traffic.libsyn.com/learnchinese/Encouragement-3068.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Encouragement-3068.mp3"></audio>
+<audio controls src="84%20-%20Encouragement.mp3"></audio>
 
 Source: https://mandarinbean.com/encouragement/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/encouragement/
 
 Учитель исключил маленькую девочку из хора, и она в одиночестве горько плакала в парке.
 
+A little girl was left out of the choir by her teacher, so she sat alone in a park weeping sadly.
+
 * 排除 (páichú) — исключать (HSK 6)
 * 合唱团 (héchàngtuán) — хор (вне HSK)
 * 伤心 (shāngxīn) — опечаленный, убитый горем (HSK 4)
 * 流泪 (liúlèi) — лить слёзы (вне HSK)
+
+* 排除 (páichú) — to exclude, to eliminate (HSK 6)
+* 合唱团 (héchàngtuán) — choir (outside HSK)
+* 伤心 (shāngxīn) — heartbroken, sad (HSK 4)
+* 流泪 (liúlèi) — to shed tears (outside HSK)
 
 ---
 
@@ -23,7 +30,11 @@ Source: https://mandarinbean.com/encouragement/
 
 Спустя немного времени она тихонько запела.
 
+After a while, she began to sing softly.
+
 * 轻轻 (qīngqīng) — тихонько, нежно (вне HSK)
+
+* 轻轻 (qīngqīng) — softly, gently (outside HSK)
 
 ---
 
@@ -31,9 +42,15 @@ Source: https://mandarinbean.com/encouragement/
 
 «Как чудесно ты поёшь! — раздался вдруг голос. — Спасибо тебе, дитя, благодаря тебе я провёл прекрасный день».
 
+"What beautiful singing!" Just then, a voice rang out: "Thank you, child, you gave me a delightful afternoon."
+
 * 响 (xiǎng) — звучать, раздаваться (HSK 4)
 * 度过 (dùguò) — провести (время) (HSK 5)
 * 愉快 (yúkuài) — приятный, радостный (HSK 4)
+
+* 响 (xiǎng) — to sound, to ring out (HSK 4)
+* 度过 (dùguò) — to spend (time) (HSK 5)
+* 愉快 (yúkuài) — pleasant, joyful (HSK 4)
 
 ---
 
@@ -41,14 +58,21 @@ Source: https://mandarinbean.com/encouragement/
 
 Это сказал пожилой человек; произнеся эти слова, он ушёл.
 
+The speaker was an elderly man, and after saying that, he left.
+
 ---
 
 第二天，那老人还坐在原来的位子上，满脸慈祥地听小女孩唱歌……
 
 На следующий день старик снова сидел на прежнем месте и с ласковой улыбкой слушал, как поёт девочка…
 
+The next day, the old man was still sitting in the same spot, smiling kindly as he listened to the little girl sing...
+
 * 位子 (wèizi) — место (вне HSK)
 * 慈祥 (cíxiáng) — добрый, ласковый (о пожилых) (HSK 6)
+
+* 位子 (wèizi) — seat, place (outside HSK)
+* 慈祥 (cíxiáng) — kindly, gentle (of elderly people) (HSK 6)
 
 ---
 
@@ -56,7 +80,11 @@ Source: https://mandarinbean.com/encouragement/
 
 Много лет спустя девочка стала знаменитой певицей, но она навсегда сохранила в памяти того доброго старика.
 
+Many years later, the little girl became a famous singer, yet she always remembered that kind old man.
+
 * 歌星 (gēxīng) — звезда эстрады, известный певец (вне HSK)
+
+* 歌星 (gēxīng) — pop star, famous singer (outside HSK)
 
 ---
 
@@ -64,8 +92,13 @@ Source: https://mandarinbean.com/encouragement/
 
 Позже она решила разыскать его, чтобы поблагодарить, и лишь тогда узнала, что старика уже нет в живых.
 
+Later, she went looking for the old man to express her gratitude, only to learn that he had already passed away.
+
 * 表示 (biǎoshì) — выражать (HSK 4)
 * 感谢 (gǎnxiè) — благодарность (HSK 4)
+
+* 表示 (biǎoshì) — to express (HSK 4)
+* 感谢 (gǎnxiè) — gratitude (HSK 4)
 
 ---
 

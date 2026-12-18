@@ -1,8 +1,8 @@
 # The right direction
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/The_right_direction_-_4121.mp3)
+🎧 [Audio](82%20-%20The%20right%20direction.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/The_right_direction_-_4121.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/The_right_direction_-_4121.mp3"></audio>
+<audio controls src="82%20-%20The%20right%20direction.mp3"></audio>
 
 Source: https://mandarinbean.com/the-right-direction/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Когда-то один человек собрался ехать из царства Вэй в царство Чу.
 
+Once upon a time, a man wanted to go from the state of Wei to the state of Chu.
+
 * 从前 (cóngqián) — когда-то, в старину (HSK 5)
+
+* 从前 (cóngqián) — once upon a time, formerly (HSK 5)
 
 ---
 
@@ -20,9 +24,15 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Он взял с собой много денег, нанял добротную повозку, быстрых коней и отличного возничего и отправился в путь.
 
+He brought plenty of money, hired a fine carriage and fast horses, employed an outstanding coachman, and set off.
+
 * 雇 (gù) — нанимать (вне HSK)
 * 车夫 (chēfū) — возничий, кучер (вне HSK)
 * 上路 (shànglù) — отправляться в путь (вне HSK)
+
+* 雇 (gù) — to hire (outside HSK)
+* 车夫 (chēfū) — coachman, driver (outside HSK)
+* 上路 (shànglù) — to set off on a journey (outside HSK)
 
 ---
 
@@ -30,7 +40,11 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Царство Чу находилось к югу от Вэй, но этот человек велел возничему гнать повозку прямо на север.
 
+The state of Chu lay south of Wei, yet this man ordered his coachman to drive the carriage straight north.
+
 * 驾 (jià) — править (повозкой), управлять (вне HSK)
+
+* 驾 (jià) — to drive (a carriage) (outside HSK)
 
 ---
 
@@ -38,11 +52,15 @@ Source: https://mandarinbean.com/the-right-direction/
 
 В дороге прохожий спросил, куда он направляется, и тот громко ответил: «В царство Чу!»
 
+Along the road someone asked where he was heading, and he answered loudly: "To Chu!"
+
 ---
 
 路人告诉他说：“到楚国去应该往南方走，你这是往北走，方向不对。”
 
 Прохожий подсказал ему: «В Чу нужно ехать на юг, а вы едете на север — направление неверное».
+
+The passerby told him: "To get to Chu you should go south—you're heading north, in the wrong direction."
 
 ---
 
@@ -50,7 +68,11 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Тот беспечно ответил: «Не беда, у меня очень быстрые кони».
 
+The man said unconcernedly: "No matter, my horses are super fast."
+
 * 不在乎 (búzàihu) — не придавать значения, не переживать (HSK 5)
+
+* 不在乎 (búzàihu) — not to care, not to worry (HSK 5)
 
 ---
 
@@ -58,7 +80,11 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Прохожий заволновался за него, ухватил коня под уздцы и попытался его остановить: «Если путь неверен, какими бы быстрыми ни были кони, до Чу вам не добраться!»
 
+Anxious for him, the passerby held his horses and stopped him, saying: "With the wrong direction, no matter how fast your horses are, you'll never reach Chu."
+
 * 阻止 (zǔzhǐ) — останавливать, препятствовать (HSK 5)
+
+* 阻止 (zǔzhǐ) — to stop, to prevent (HSK 5)
 
 ---
 
@@ -66,8 +92,13 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Тот по-прежнему отмахнулся: «Пустяки, я взял с собой уйму денег».
 
+The man remained dismissive: "It's no big deal—I brought plenty of money."
+
 * 依然 (yīrán) — по-прежнему (HSK 5)
 * 不以为然 (bùyǐwéirán) — не придавать значения, не соглашаться (вне HSK)
+
+* 依然 (yīrán) — still (HSK 5)
+* 不以为然 (bùyǐwéirán) — to think nothing of, to disagree (outside HSK)
 
 ---
 
@@ -75,7 +106,11 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Прохожий снова стал его отговаривать: «Хоть денег у вас и много, но раз вы едете не в ту сторону, вы просто потратите их впустую».
 
+The passerby tried again to dissuade him: "Even though you have plenty of money, since you're not going in that direction, your money will only be spent in vain."
+
 * 劝阻 (quànzǔ) — отговаривать, удерживать (вне HSK)
+
+* 劝阻 (quànzǔ) — to dissuade, to talk out of (outside HSK)
 
 ---
 
@@ -83,8 +118,13 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Человек ответил с лёгким раздражением: «Что тут сложного? Мой возничий — мастер своего дела!»
 
+The man said somewhat impatiently: "What's so hard about it—my coachman has superb driving skill."
+
 * 不耐烦 (búnàifán) — раздражённый, нетерпеливый (HSK 5)
 * 本领 (běnlǐng) — мастерство, умение (HSK 6)
+
+* 不耐烦 (búnàifán) — irritated, impatient (HSK 5)
+* 本领 (běnlǐng) — skill, ability (HSK 6)
 
 ---
 
@@ -92,7 +132,11 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Прохожему ничего не оставалось, как беспомощно проводить его взглядом.
 
+Helpless, the passerby could only watch him ride away.
+
 * 无奈 (wúnài) — беспомощно, ничего не поделаешь (HSK 5)
+
+* 无奈 (wúnài) — helplessly, having no choice (HSK 5)
 
 ---
 
@@ -100,8 +144,13 @@ Source: https://mandarinbean.com/the-right-direction/
 
 Тот житель Вэй, полагаясь на быстрых коней, богатство и умелого кучера, упрямо поехал в противоположную сторону.
 
+That man from Wei, relying on his fast horses, ample money, and skilled driver, stubbornly pressed on in the opposite direction.
+
 * 朝 (cháo) — по направлению к (HSK 5)
 * 一意孤行 (yīyì-gūxíng) — упрямо стоять на своём вопреки советам (вне HSK)
+
+* 朝 (cháo) — toward (HSK 5)
+* 一意孤行 (yīyì-gūxíng) — to stubbornly insist on one's own way despite advice (outside HSK)
 
 ---
 
@@ -109,15 +158,23 @@ Source: https://mandarinbean.com/the-right-direction/
 
 А значит, чем лучше были его условия, тем дальше он удалялся от цели, потому что выбрал неверное направление.
 
+Thus, the better his advantages, the farther he would get from his destination—because his direction was wrong.
+
 ---
 
 这个故事告诉我们，无论做什么事，都首先要找到正确的方向，才能充分发挥自己的有利条件；如果方向错了，那么有利条件只会起到相反的作用。
 
 Эта история учит нас: за какое бы дело мы ни брались, сначала нужно выбрать правильное направление — только тогда преимущества раскроются в полной мере; если же курс неверен, они сыграют лишь во вред.
 
+This story tells us that in whatever we do, we must first find the right direction before we can put our advantages to full use; if the direction is wrong, advantages only produce the opposite effect.
+
 * 充分 (chōngfèn) — в полной мере, полностью (HSK 5)
 * 发挥 (fāhuī) — проявлять, реализовывать (HSK 5)
 * 有利 (yǒulì) — благоприятный, выгодный (HSK 5)
+
+* 充分 (chōngfèn) — fully, to the fullest (HSK 5)
+* 发挥 (fāhuī) — to bring into play, to demonstrate (HSK 5)
+* 有利 (yǒulì) — favorable, advantageous (HSK 5)
 
 ---
 

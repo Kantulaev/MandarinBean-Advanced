@@ -1,8 +1,8 @@
 # Ride in a Car
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Ride_in_a_Car-1056.mp3)
+🎧 [Audio](42%20-%20Ride%20in%20a%20Car.mp3) · [online](https://traffic.libsyn.com/learnchinese/Ride_in_a_Car-1056.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Ride_in_a_Car-1056.mp3"></audio>
+<audio controls src="42%20-%20Ride%20in%20a%20Car.mp3"></audio>
 
 Source: https://mandarinbean.com/ride-in-a-car/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/ride-in-a-car/
 
 Однажды папа взял сына погулять.
 
+One day, Dad took his son out to play.
+
 * 带 (dài) — брать с собой (HSK 3)
 * 玩 (wán) — играть, гулять (HSK 2)
+
+* 带 (dài) — to bring along (HSK 3)
+* 玩 (wán) — to play (HSK 2)
 
 ---
 
@@ -21,10 +26,17 @@ Source: https://mandarinbean.com/ride-in-a-car/
 
 На обратном пути сын сказал папе: «Папа, я устал, давай поедем на транспорте».
 
+On the way back, the son said to his dad, “Dad, I’m tired—let’s take a ride.”
+
 * 路 (lù) — дорога, путь (HSK 2)
 * 对 (duì) — к (кому-либо) (HSK 2)
 * 累 (lèi) — усталый (HSK 2)
 * 吧 (ba) — побудительная частица (HSK 2)
+
+* 路 (lù) — road, way (HSK 2)
+* 对 (duì) — to (someone) (HSK 2)
+* 累 (lèi) — tired (HSK 2)
+* 吧 (ba) — modal particle (suggestion) (HSK 2)
 
 ---
 
@@ -32,8 +44,13 @@ Source: https://mandarinbean.com/ride-in-a-car/
 
 «Это зависит от твоего поведения», — сказал папа.
 
+“That depends on how you behave,” Dad said.
+
 * 要 (yào) — нужно, зависит от (HSK 2)
 * 表现 (biǎoxiàn) — поведение, проявлять себя (HSK 5)
+
+* 要 (yào) — must, depends on (HSK 2)
+* 表现 (biǎoxiàn) — behavior, performance (HSK 5)
 
 ---
 
@@ -41,9 +58,15 @@ Source: https://mandarinbean.com/ride-in-a-car/
 
 Сын ответил: «Хорошо! Если я буду вести себя хорошо, поедем домой на автобусе; а если плохо — поедем на такси».
 
+The son said, “Okay! If I behave well, we’ll take the bus back; if I don’t behave well, we’ll take a taxi back.”
+
 * 如果 (rúguǒ) — если (HSK 3)
 * 就 (jiù) — тогда (HSK 2)
 * 公共汽车 (gōnggòng qìchē) — автобус (HSK 2)
+
+* 如果 (rúguǒ) — if (HSK 3)
+* 就 (jiù) — then (HSK 2)
+* 公共汽车 (gōnggòng qìchē) — bus (HSK 2)
 
 ---
 

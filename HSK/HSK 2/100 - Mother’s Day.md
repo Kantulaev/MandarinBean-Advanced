@@ -1,8 +1,8 @@
 # Mother’s Day
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/2134.mp3)
+🎧 [Audio](100%20-%20Mother%E2%80%99s%20Day.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/2134.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/2134.mp3"></audio>
+<audio controls src="100%20-%20Mother%E2%80%99s%20Day.mp3"></audio>
 
 Source: https://mandarinbean.com/mothers-day-2/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/mothers-day-2/
 
 Сегодня День матери.
 
+Today is Mother’s Day.
+
 * 母亲节 (Mǔqīnjié) — День матери (вне HSK)
+
+* 母亲节 (Mǔqīnjié) — Mother's Day (outside HSK)
 
 ---
 
@@ -20,11 +24,15 @@ Source: https://mandarinbean.com/mothers-day-2/
 
 Утром дочка и сын сказали маме: «Мама, с Днём матери! Мы тебя любим!»
 
+In the morning, the daughter and son said to Mom: “Mom, Happy Mother’s Day. We love you!”
+
 ---
 
 妈妈笑了。
 
 Мама улыбнулась.
+
+Mom smiled.
 
 ---
 
@@ -32,7 +40,11 @@ Source: https://mandarinbean.com/mothers-day-2/
 
 Дочка купила маме одежду, а сын подарил цветы — всё это мама очень любит, и она была невероятно рада.
 
+The daughter bought Mom a piece of clothing, and the son bought Mom flowers—all things Mom likes, so Mom was extremely happy.
+
 * 花 (huā) — цветок, цветы (HSK 3)
+
+* 花 (huā) — flower, flowers (HSK 3)
 
 ---
 

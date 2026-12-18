@@ -1,8 +1,8 @@
 # The Chinese favorite spots in the UK
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/The_Chinese_favorite_spots_in_the_UK_-_4125.mp3)
+🎧 [Audio](165%20-%20The%20Chinese%20favorite%20spots%20in%20the%20UK.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/The_Chinese_favorite_spots_in_the_UK_-_4125.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/The_Chinese_favorite_spots_in_the_UK_-_4125.mp3"></audio>
+<audio controls src="165%20-%20The%20Chinese%20favorite%20spots%20in%20the%20UK.mp3"></audio>
 
 Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Многие китайцы любят путешествовать по Великобритании, ведь там сочетаются богатая история и мода.
 
+Many Chinese people love traveling to the UK because Britain has not only history, but also fashion.
+
 * 时尚 (shíshàng) — мода, стиль (HSK 5)
+
+* 时尚 (shíshàng) — fashion, style (HSK 5)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 По мере роста числа китайских туристов Великобритания стремится постоянно улучшать их впечатления и хочет понять, что же именно нравится китайцам.
 
+As the number of Chinese tourists keeps growing, the UK is also eager to continually improve visitors' experiences and wants to know what Chinese people really like.
+
 * 游客 (yóukè) — турист (вне HSK)
 * 体验 (tǐyàn) — впечатления, опыт (HSK 5)
+
+* 游客 (yóukè) — tourist (outside HSK)
+* 体验 (tǐyàn) — experience (HSK 5)
 
 ---
 
@@ -29,8 +38,13 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Живописный Озёрный край, резиденция королевы или крупные торговые центры на Оксфорд-стрит?
 
+Is their favorite the beautiful Lake District, the Queen's residence, or the big department stores on Oxford Street?
+
 * 女王 (nǚwáng) — королева (вне HSK)
 * 住处 (zhùchù) — резиденция, место жительства (вне HSK)
+
+* 女王 (nǚwáng) — queen (outside HSK)
+* 住处 (zhùchù) — residence (outside HSK)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Опрос показал неожиданный для 80% результат: любимым местом китайских туристов оказался Букингемский дворец — резиденция королевы.
 
+A survey showed something 80% of people never expected: the place Chinese tourists most like to visit is Buckingham Palace—that is, the Queen's residence.
+
 * 白金汉宫 (Báijīnhàngōng) — Букингемский дворец (вне HSK)
+
+* 白金汉宫 (Báijīnhàngōng) — Buckingham Palace (outside HSK)
 
 ---
 
@@ -46,7 +64,11 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 А на втором месте неожиданно оказался аутлет Бистер-Виллидж — почему же?
 
+Surprisingly, the second favorite place to go is Bicester Village—why?
+
 * 比村 (Bǐcūn) — Бистер-Виллидж (разг. название аутлета под Лондоном) (вне HSK)
+
+* 比村 (Bǐcūn) — Bicester Village (colloquial name of outlet near London) (outside HSK)
 
 ---
 
@@ -54,9 +76,15 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Дело в том, что помимо выгодных покупок качественных товаров там действует услуга возврата налога для покупателей из стран вне ЕС.
 
+It turns out that besides offering affordable, high-quality goods, there is also tax-refund service for non-EU customers.
+
 * 品质 (pǐnzhì) — качество (HSK 6)
 * 欧盟 (Ōuméng) — Европейский союз (вне HSK)
 * 退税 (tuìshuì) — возврат налога (tax free) (вне HSK)
+
+* 品质 (pǐnzhì) — quality (HSK 6)
+* 欧盟 (Ōuméng) — European Union (outside HSK)
+* 退税 (tuìshuì) — tax refund (tax free) (outside HSK)
 
 ---
 
@@ -64,7 +92,11 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Китайские туристы могут расплачиваться там через привычные китайские платёжные приложения, среди продавцов много китайцев, и даже объявления в поездах звучат на путунхуа.
 
+Chinese tourists can use Chinese mobile payment apps there, there are many Chinese shop assistants, and even announcements on trains include Mandarin.
+
 * 支付 (zhīfù) — оплата, платёж (HSK 6)
+
+* 支付 (zhīfù) — payment (HSK 6)
 
 ---
 
@@ -72,8 +104,13 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Помимо шопинга, китайские туристы очень любят посещать Королевский колледж Кембриджского университета: когда-то там учился знаменитый китайский поэт, написавший в этих стенах немало прекрасных стихов.
 
+Besides shopping sprees, King's College at the University of Cambridge is also a place Chinese tourists love to visit, because a famous Chinese poet once studied there and wrote many beautiful poems there too.
+
 * 诗人 (shīrén) — поэт (HSK 5)
 * 优美 (yōuměi) — прекрасный, изящный (HSK 5)
+
+* 诗人 (shīrén) — poet (HSK 5)
+* 优美 (yōuměi) — graceful, beautiful (HSK 5)
 
 ---
 
@@ -81,8 +118,13 @@ Source: https://mandarinbean.com/the-chinese-favorite-spots-in-the-uk/
 
 Для китайских туристов главными точками притяжения остаются королевская семья, шопинг и всё, что связано с Китаем.
 
+For Chinese tourists, royalty, shopping, and cultural nostalgia for China are all reasons that attract them.
+
 * 王室 (wángshì) — королевская семья (вне HSK)
 * 情结 (qíngjié) — привязанность, сентиментальная связь (вне HSK)
+
+* 王室 (wángshì) — royal family (outside HSK)
+* 情结 (qíngjié) — complex, sentimental attachment (outside HSK)
 
 ---
 

@@ -1,8 +1,8 @@
 # Order takeout
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3142.mp3)
+🎧 [Audio](148%20-%20Order%20takeout.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3142.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3142.mp3"></audio>
+<audio controls src="148%20-%20Order%20takeout.mp3"></audio>
 
 Source: https://mandarinbean.com/order-takeout/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Далун, спасибо, что помог мне с переездом.
 
+Sunan: Dalong, thank you for helping me move.
+
 * 搬家 (bānjiā) — переезжать (вне HSK)
+
+* 搬家 (bānjiā) — to move house (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: Не за что. Ой, я умираю с голоду, давай поедим.
 
+Dalong: You're welcome. Oh man, I'm starving—let's eat.
+
 * 哎呀 (āiyā) — ой (HSK 4)
+
+* 哎呀 (āiyā) — oh, oops (HSK 4)
 
 ---
 
@@ -28,7 +36,11 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Я тоже устала и проголодалась, давай закажем доставку!
 
+Sunan: I'm exhausted and starving too—let's order takeout!
+
 * 外卖 (wàimài) — доставка еды (вне HSK)
+
+* 外卖 (wàimài) — food delivery, takeout (outside HSK)
 
 ---
 
@@ -36,13 +48,19 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: Что ты хочешь — рис или лапшу?
 
+Dalong: What do you want to eat? Rice or noodles?
+
 ---
 
 苏南：米饭或者面条都行。你点吧！
 
 Сунань: Подойдёт и рис, и лапша. Заказывай ты!
 
+Sunan: Either rice or noodles is fine. You order!
+
 * 行 (xíng) — подойдёт, годится (HSK 4)
+
+* 行 (xíng) — works, fine (HSK 4)
 
 ---
 
@@ -50,9 +68,15 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: В прошлый раз я ел отличную лапшу в одной сети. Я только что видел, что через дорогу есть их филиал — совсем близко, должны привезти быстро. Хочешь попробовать?
 
+Dalong: Last time I ate at a noodle shop that was really good. Just now I saw there's a branch across the street too—very close, so it should deliver quickly. Want to try it?
+
 * 对面 (duìmiàn) — напротив (HSK 4)
 * 分店 (fēndiàn) — филиал магазина/ресторана (вне HSK)
 * 试 (shì) — пробовать (HSK 4)
+
+* 对面 (duìmiàn) — opposite, across from (HSK 4)
+* 分店 (fēndiàn) — branch store (outside HSK)
+* 试 (shì) — to try (HSK 4)
 
 ---
 
@@ -60,8 +84,13 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Тогда заказывай, а я переведу тебе деньги по WeChat.
 
+Sunan: Then you place the order and I'll transfer the money to you on WeChat.
+
 * 微信 (Wēixìn) — WeChat (вне HSK)
 * 转账 (zhuǎnzhàng) — перевести деньги (вне HSK)
+
+* 微信 (Wēixìn) — WeChat (outside HSK)
+* 转账 (zhuǎnzhàng) — to transfer money (outside HSK)
 
 ---
 
@@ -69,8 +98,13 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: Не надо, я угощаю. Сейчас открою приложение Ele.me и посмотрю.
 
+Dalong: No need, my treat. Let me open Ele.me and take a look.
+
 * 打开 (dǎkāi) — открывать (HSK 4)
 * 饿了么 (Èleme) — сервис доставки еды Ele.me (вне HSK)
+
+* 打开 (dǎkāi) — to open (HSK 4)
+* 饿了么 (Èleme) — Ele.me (food delivery app) (outside HSK)
 
 ---
 
@@ -78,7 +112,11 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Ты пользуешься Ele.me? Ха-ха, а мне больше нравится Meituan.
 
+Sunan: You like using Ele.me? Haha, I prefer Meituan.
+
 * 美团 (Měituán) — сервис доставки Meituan (вне HSK)
+
+* 美团 (Měituán) — Meituan (delivery app) (outside HSK)
 
 ---
 
@@ -86,7 +124,11 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: Я пользуюсь обоими. Просто в последнее время в Ele.me дают купоны, вот я им и пользуюсь чаще. Эй, почему пишет, что доставка невозможна?
 
+Dalong: I use both. Lately Ele.me has had discount vouchers, so I use it often. Huh, why does it say it can't deliver?
+
 * 红包 (hóngbāo) — купон со скидкой, красный конверт (вне HSK)
+
+* 红包 (hóngbāo) — discount coupon, red packet (outside HSK)
 
 ---
 
@@ -94,7 +136,11 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Дай гляну. Ой, так ты же адрес не поменял! Этот филиал не возит до твоего дома — поменяй адрес на мой.
 
+Sunan: Let me see. Oh, because you didn't change the address—this branch doesn't deliver to your place; change the address to mine.
+
 * 地址 (dìzhǐ) — адрес (HSK 4)
+
+* 地址 (dìzhǐ) — address (HSK 4)
 
 ---
 
@@ -102,9 +148,15 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: Неудивительно! Вот теперь порядок: пишет, что доставят минут за 20, ещё и доставка бесплатная.
 
+Dalong: No wonder. Now it's working—it says delivery in about 20 minutes, with no delivery fee either.
+
 * 难怪 (nánguài) — неудивительно (HSK 5)
 * 左右 (zuǒyòu) — примерно (HSK 4)
 * 配送费 (pèisòngfèi) — плата за доставку (вне HSK)
+
+* 难怪 (nánguài) — no wonder (HSK 5)
+* 左右 (zuǒyòu) — about, approximately (HSK 4)
+* 配送费 (pèisòngfèi) — delivery fee (outside HSK)
 
 ---
 
@@ -112,8 +164,13 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Кстати, ты написал в комментарии, чтобы не клали чеснок? Я не люблю чеснок.
 
+Sunan: By the way, did you leave a note saying no garlic? I don't like eating garlic.
+
 * 备注 (bèizhù) — примечание, комментарий к заказу (вне HSK)
 * 蒜 (suàn) — чеснок (вне HSK)
+
+* 备注 (bèizhù) — note, order comment (outside HSK)
+* 蒜 (suàn) — garlic (outside HSK)
 
 ---
 
@@ -121,9 +178,15 @@ Source: https://mandarinbean.com/order-takeout/
 
 Далун: Я помню, что ты не любишь, поэтому указал «без зелёного лука и без чеснока». Какую остроту тебе взять? Тут есть неострое, слабоострое, средней остроты и очень острое.
 
+Dalong: I remembered you don't like it, so I wrote no scallions and no garlic. What spice level do you want? There's non-spicy, mild, medium, and extra spicy.
+
 * 葱 (cōng) — зелёный лук (вне HSK)
 * 辣 (là) — острый (HSK 4)
 * 微辣 (wēilà) — слабоострый (вне HSK)
+
+* 葱 (cōng) — scallion, green onion (outside HSK)
+* 辣 (là) — spicy (HSK 4)
+* 微辣 (wēilà) — mildly spicy (outside HSK)
 
 ---
 
@@ -131,20 +194,29 @@ Source: https://mandarinbean.com/order-takeout/
 
 Сунань: Мне слабоострое.
 
+Sunan: I'll have mild.
+
 ---
 
 大龙：好，下单了。对了，我还有几家好吃的餐厅，要不要发给你？
 
 Далун: Готово, заказ оформлен. Кстати, у меня есть ещё пара вкусных ресторанов в закладках — скинуть тебе?
 
+Dalong: Done, order placed. Oh right, I also have a few great restaurants saved—want me to send them to you?
+
 * 下单 (xiàdān) — оформить заказ (вне HSK)
 * 餐厅 (cāntīng) — ресторан (HSK 5)
+
+* 下单 (xiàdān) — to place an order (outside HSK)
+* 餐厅 (cāntīng) — restaurant (HSK 5)
 
 ---
 
 苏南：好啊，谢谢！
 
 Сунань: Давай, спасибо!
+
+Sunan: Sure, thanks!
 
 ---
 

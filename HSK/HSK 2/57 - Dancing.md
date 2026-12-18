@@ -1,8 +1,8 @@
 # Dancing
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Dancing_-_2098.mp3)
+🎧 [Audio](57%20-%20Dancing.mp3) · [online](https://traffic.libsyn.com/learnchinese/Dancing_-_2098.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Dancing_-_2098.mp3"></audio>
+<audio controls src="57%20-%20Dancing.mp3"></audio>
 
 Source: https://mandarinbean.com/dancing/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/dancing/
 
 У учительницы Чжан недавно появилась новая ученица — восьмилетняя девочка, которую привела учиться танцам её мама.
 
+Teacher Zhang recently got a new student—an eight-year-old little girl whose mom brought her to learn dancing.
+
 * 最近 (zuìjìn) — недавно, в последнее время (HSK 3)
 * 女孩 (nǚhái) — девочка (вне HSK)
 * 带 (dài) — приводить (HSK 3)
+
+* 最近 (zuìjìn) — recently (HSK 3)
+* 女孩 (nǚhái) — girl (outside HSK)
+* 带 (dài) — to bring (HSK 3)
 
 ---
 
@@ -22,8 +28,13 @@ Source: https://mandarinbean.com/dancing/
 
 Спустя месяц занятий учительница заметила, что на каждом уроке девочка ни разу не улыбается.
 
+After a month of classes, the teacher noticed this girl never smiled during class.
+
 * 以后 (yǐhòu) — спустя, после (HSK 3)
 * 发现 (fāxiàn) — замечать, обнаруживать (HSK 3)
+
+* 以后 (yǐhòu) — after, later (HSK 3)
+* 发现 (fāxiàn) — to notice, to discover (HSK 3)
 
 ---
 
@@ -31,8 +42,13 @@ Source: https://mandarinbean.com/dancing/
 
 Оказалось, что мама заставляла девочку ходить на танцы, а самой девочке это не нравилось.
 
+It turned out the girl’s mom had forced her to come learn dancing, even though the little girl didn’t like it.
+
 * 原来 (yuánlái) — оказывается (HSK 4)
 * 逼 (bī) — заставлять, принуждать (HSK 6)
+
+* 原来 (yuánlái) — as it turns out (HSK 4)
+* 逼 (bī) — to force, to compel (HSK 6)
 
 ---
 
@@ -40,7 +56,11 @@ Source: https://mandarinbean.com/dancing/
 
 Учительница спросила маму, почему она непременно хочет, чтобы ребёнок учился танцевать.
 
+The teacher asked the mom why she insisted on making the child learn dancing.
+
 * 一定 (yídìng) — обязательно, непременно (HSK 3)
+
+* 一定 (yídìng) — definitely, surely (HSK 3)
 
 ---
 
@@ -48,8 +68,13 @@ Source: https://mandarinbean.com/dancing/
 
 Мама ответила, что с самого детства считала танцующих людей очень красивыми, поэтому и захотела, чтобы дочка научилась.
 
+The mom said it was because ever since she was young she thought people who can dance are all beautiful, so she wanted her child to learn.
+
 * 从小 (cóngxiǎo) — с детства (вне HSK)
 * 美 (měi) — красивый (вне HSK)
+
+* 从小 (cóngxiǎo) — since childhood (outside HSK)
+* 美 (měi) — beautiful (outside HSK)
 
 ---
 
@@ -57,11 +82,19 @@ Source: https://mandarinbean.com/dancing/
 
 Учительница сказала: «Тогда в следующий раз ребёнку приходить не нужно — ей это не нравится и не приносит радости. Танцы любите вы, так что именно вам и стоит стать моей ученицей».
 
+The teacher said: Then next time the child doesn’t need to come—she doesn’t like it and isn’t happy. The one who likes dancing is you; you’re the one who should become my student.
+
 * 那么 (nàme) — тогда (HSK 3)
 * 不用 (búyòng) — не нужно (вне HSK)
 * 才 (cái) — именно (HSK 3)
 * 应该 (yīnggāi) — следует, должен (HSK 3)
 * 当 (dāng) — быть, становиться (HSK 4)
+
+* 那么 (nàme) — then (HSK 3)
+* 不用 (búyòng) — no need to (outside HSK)
+* 才 (cái) — precisely (HSK 3)
+* 应该 (yīnggāi) — should, ought to (HSK 3)
+* 当 (dāng) — to be, to become (HSK 4)
 
 ---
 

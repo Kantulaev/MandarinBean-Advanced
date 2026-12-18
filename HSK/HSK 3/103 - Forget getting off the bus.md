@@ -1,8 +1,8 @@
 # Forget getting off the bus
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Forget_getting_off_the_bus_-_3089.mp3)
+🎧 [Audio](103%20-%20Forget%20getting%20off%20the%20bus.mp3) · [online](https://traffic.libsyn.com/learnchinese/Forget_getting_off_the_bus_-_3089.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Forget_getting_off_the_bus_-_3089.mp3"></audio>
+<audio controls src="103%20-%20Forget%20getting%20off%20the%20bus.mp3"></audio>
 
 Source: https://mandarinbean.com/forget-getting-off-the-bus/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/forget-getting-off-the-bus/
 
 В городе Ухань провинции Хубэй один школьник возвращался из школы на автобусе, сразу уснул, и водитель заметил его только на конечной остановке; поскольку мальчик не мог толком назвать ни свой адрес, ни телефон родных, на автостанции решили, что водитель отвезёт его домой на личном автомобиле.
 
+In Wuhan, Hubei, an elementary school student took the bus home after school and slept the entire ride; only after reaching the final stop did the driver discover the child, and because the child couldn't clearly state his address or family's phone number, the bus station decided to have the driver take him home in a private car.
+
 * 终点 (zhōngdiǎn) — конечная остановка, финиш (вне HSK)
 * 地址 (dìzhǐ) — адрес (HSK 4)
 * 公交站 (gōngjiāozhàn) — автобусная станция, остановка (вне HSK)
 * 私家车 (sījiāchē) — личный автомобиль (вне HSK)
+
+* 终点 (zhōngdiǎn) — terminal stop, finish line (outside HSK)
+* 地址 (dìzhǐ) — address (HSK 4)
+* 公交站 (gōngjiāozhàn) — bus station, bus stop (outside HSK)
+* 私家车 (sījiāchē) — private car (outside HSK)
 
 ---
 
@@ -23,9 +30,15 @@ Source: https://mandarinbean.com/forget-getting-off-the-bus/
 
 Когда водитель привёз ребёнка домой, перепуганные родители горячо поблагодарили его.
 
+When the child was brought home by the driver, the worried parents expressed deep gratitude.
+
 * 家长 (jiāzhǎng) — родители, опекуны (HSK 5)
 * 表示 (biǎoshì) — выражать (HSK 4)
 * 感谢 (gǎnxiè) — благодарность (HSK 4)
+
+* 家长 (jiāzhǎng) — parents, guardians (HSK 5)
+* 表示 (biǎoshì) — to express (HSK 4)
+* 感谢 (gǎnxiè) — gratitude (HSK 4)
 
 ---
 

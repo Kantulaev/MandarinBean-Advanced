@@ -1,8 +1,8 @@
 # City or school?
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/City_or_school_-_3026.mp3)
+🎧 [Audio](45%20-%20City%20or%20school.mp3) · [online](https://traffic.libsyn.com/learnchinese/City_or_school_-_3026.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/City_or_school_-_3026.mp3"></audio>
+<audio controls src="45%20-%20City%20or%20school.mp3"></audio>
 
 Source: https://mandarinbean.com/city-or-school/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/city-or-school/
 
 Гаокао — важнейший вступительный экзамен в университеты Китая.
 
+The Gaokao is China's most important university entrance examination.
+
 * 高考 (gāokǎo) — общенациональный вступительный экзамен в вузы (вне HSK)
 * 入学 (rùxué) — поступление в учебное заведение (вне HSK)
+
+* 高考 (gāokǎo) — gaokao (national college entrance exam) (outside HSK)
+* 入学 (rùxué) — enrollment, entering school (outside HSK)
 
 ---
 
@@ -21,9 +26,15 @@ Source: https://mandarinbean.com/city-or-school/
 
 Недавно один известный предприниматель в своём выступлении сказал, что выбор вуза — не самое главное: когда он сдавал гаокао, то указал только университеты Пекина и Шанхая, чтобы, оказавшись в мегаполисе, смотреть шире и подняться выше.
 
+Recently, a famous entrepreneur said in a speech that choosing a university is not the most important thing; when he took the Gaokao, he only applied to universities in Beijing and Shanghai, precisely so that in a major city he could stand higher and see farther.
+
 * 企业家 (qǐyèjiā) — предприниматель (вне HSK)
 * 演讲 (yǎnjiǎng) — выступать с речью (HSK 5)
 * 填 (tián) — заполнять (анкету, заявку) (HSK 4)
+
+* 企业家 (qǐyèjiā) — entrepreneur (outside HSK)
+* 演讲 (yǎnjiǎng) — to give a speech (HSK 5)
+* 填 (tián) — to fill out (a form) (HSK 4)
 
 ---
 
@@ -31,9 +42,15 @@ Source: https://mandarinbean.com/city-or-school/
 
 Пользователи сети активно спорят, что важнее при поступлении в университет: сам вуз, специальность или город.
 
+Netizens are all debating whether, when applying to college, the school, the major, or the city is more important.
+
 * 网友 (wǎngyǒu) — интернет-пользователь (вне HSK)
 * 讨论 (tǎolùn) — обсуждать (HSK 4)
 * 专业 (zhuānyè) — специальность, профессия (HSK 4)
+
+* 网友 (wǎngyǒu) — netizen, internet user (outside HSK)
+* 讨论 (tǎolùn) — to discuss (HSK 4)
+* 专业 (zhuānyè) — major, specialty (HSK 4)
 
 ---
 
@@ -41,7 +58,11 @@ Source: https://mandarinbean.com/city-or-school/
 
 Одни считают, что важнее вуз, потому что в сильном университете отличные преподаватели и ресурсы, которые помогут получить больше знаний.
 
+Some people think the school is more important, because good universities have great teachers and resources that can help you learn more.
+
 * 资源 (zīyuán) — ресурсы (HSK 5)
+
+* 资源 (zīyuán) — resources (HSK 5)
 
 ---
 
@@ -49,8 +70,13 @@ Source: https://mandarinbean.com/city-or-school/
 
 Другие уверены, что важнее специальность: если выбрать любимое направление, учёба будет в радость, а если перспективное — после выпуска легко найти отличную работу.
 
+Some people think the major is more important—if you choose a major you like, the learning process will be very enjoyable, and if you choose a strong major, you can find a great job after graduation.
+
 * 过程 (guòchéng) — процесс (HSK 4)
 * 毕业 (bìyè) — окончить учебное заведение (HSK 4)
+
+* 过程 (guòchéng) — process (HSK 4)
+* 毕业 (bìyè) — to graduate (HSK 4)
 
 ---
 
@@ -58,15 +84,23 @@ Source: https://mandarinbean.com/city-or-school/
 
 Третьи полагают, что важнее всего город, ведь мегаполис открывает перед тобой большой мир, позволяет встретить больше интересных людей и обогатить свою жизнь и кругозор.
 
+Still others think the city is more important, because a big city lets you see a bigger world, meet more interesting people, and enrich both your life and your thinking.
+
 * 有趣 (yǒuqù) — интересный (HSK 4)
 * 思想 (sīxiǎng) — мысли, мировоззрение (HSK 5)
 * 丰富 (fēngfù) — богатый, разнообразный (HSK 4)
+
+* 有趣 (yǒuqù) — interesting (HSK 4)
+* 思想 (sīxiǎng) — thoughts, worldview (HSK 5)
+* 丰富 (fēngfù) — rich, abundant (HSK 4)
 
 ---
 
 你觉得哪个最重要？
 
 А как вы думаете, что из этого важнее всего?
+
+Which one do you think is most important?
 
 ---
 

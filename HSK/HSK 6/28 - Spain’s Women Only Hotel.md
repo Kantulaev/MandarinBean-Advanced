@@ -1,8 +1,8 @@
 # Spain’s Women Only Hotel
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Spains_Women_Only_Hotel-6038.mp3)
+🎧 [Audio](28%20-%20Spain%E2%80%99s%20Women%20Only%20Hotel.mp3) · [online](https://traffic.libsyn.com/learnchinese/Spains_Women_Only_Hotel-6038.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Spains_Women_Only_Hotel-6038.mp3"></audio>
+<audio controls src="28%20-%20Spain%E2%80%99s%20Women%20Only%20Hotel.mp3"></audio>
 
 Source: https://mandarinbean.com/spains-women-only-hotel/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/spains-women-only-hotel/
 
 Первый в Испании отель только для женщин откроется весной 2019 года на популярном среди туристов острове Майорка.
 
+Spain's first women-only hotel will open in spring 2019 on the hugely popular tourist island of Mallorca.
+
 ---
 
 这家酒店名为索姆夫人女性酒店，只向18岁以上的女性顾客开放。
 
 Отель под названием Som Dona предназначен исключительно для женщин старше 18 лет.
+
+Named Som Dona Women's Hotel, the hotel is open exclusively to female guests aged 18 and over.
 
 ---
 
@@ -24,7 +28,11 @@ Source: https://mandarinbean.com/spains-women-only-hotel/
 
 Президент гостиничной группы Som Hotels Жоан Энрик Капелья заявил: «Мы не проводим кампанию за права женщин, а лишь удовлетворяем растущий спрос».
 
+Joan Enric Capellà, president of Som Hotels Group, said: "We are not making a statement on women's rights, but meeting a growing demand."
+
 * 声张 (shēngzhāng) — провозглашать, громко заявлять (вне HSK)
+
+* 声张 (shēngzhāng) — to proclaim, to announce loudly (outside HSK)
 
 ---
 
@@ -32,7 +40,11 @@ Source: https://mandarinbean.com/spains-women-only-hotel/
 
 В отеле будет 39 стильных номеров в розово-белых тонах, бассейн, бесплатный Wi-Fi, здоровое питание и живая музыка; нанимать в штат также планируют преимущественно женщин.
 
+Som Dona Hotel will offer 39 stylish guest rooms decorated in pink and white, along with a swimming pool, free Wi-Fi, healthy cuisine, and live music performances; Som Dona Hotel also plans to hire predominantly female staff.
+
 * 客房 (kèfáng) — гостиничный номер (вне HSK)
+
+* 客房 (kèfáng) — hotel guest room (outside HSK)
 
 ---
 
@@ -40,17 +52,23 @@ Source: https://mandarinbean.com/spains-women-only-hotel/
 
 Капелья подчеркнул важную особенность женского отеля — он позволяет туристкам чувствовать себя в безопасности.
 
+Capellà highlighted an important feature of a women's hotel: making female travelers feel safe.
+
 ---
 
 他说："我们男人有时注意不到的是，当一名女性进入房间时，很多男人都会向她投去目光，许多女性认为这是一种冒犯。"
 
 Он отметил: «Мы, мужчины, порой не замечаем, что когда женщина входит в комнату, многие мужчины устремляют на неё взгляды, и немало женщин воспринимают это как бестактность».
 
+He said: "What we men sometimes don't notice is that when a woman walks into a room, many men stare at her, and many women find that offensive."
+
 ---
 
 随着女性旅游团的兴起，以及越来越多的女性选择一个人旅游，一些酒店计划为女性游客提供更多的安全空间也就不奇怪了。
 
 На фоне роста популярности женских туристических групп и увеличения числа женщин, путешествующих в одиночку, неудивительно, что некоторые отели стремятся создать для них более безопасное пространство.
+
+With the rise of women's travel groups and more women choosing to travel solo, it is no surprise that some hotels plan to provide safer spaces for female tourists.
 
 ---
 

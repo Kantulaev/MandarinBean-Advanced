@@ -1,8 +1,8 @@
 # A new era of AI-assisted learning
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5159.mp3)
+🎧 [Audio](157%20-%20A%20new%20era%20of%20AI-assisted%20learning.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5159.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5159.mp3"></audio>
+<audio controls src="157%20-%20A%20new%20era%20of%20AI-assisted%20learning.mp3"></audio>
 
 Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
@@ -12,14 +12,21 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Новейший опрос показывает, что доля американских школьников, использующих ИИ для учёбы, стремительно растёт.
 
+The latest survey shows that the proportion of American middle and high school students using AI for studying is rising rapidly.
+
 ---
 
 去年每100个13到17岁的学生中，只有13人使用ChatGPT辅助学习，今年这个数字已经翻倍达到26人。
 
 В прошлом году из каждых 100 учеников в возрасте от 13 до 17 лет лишь 13 использовали ChatGPT в помощь учёбе, а в этом году число удвоилось и достигло 26.
 
+Last year, out of every 100 students aged 13 to 17, only 13 used ChatGPT to assist with studying; this year that number has doubled to 26.
+
 * 辅助 (fǔzhù) — вспомогательный, помогать (HSK 6)
 * 翻倍 (fānbèi) — удваиваться (вне HSK)
+
+* 辅助 (fǔzhù) — auxiliary, to assist (HSK 6)
+* 翻倍 (fānbèi) — to double (outside HSK)
 
 ---
 
@@ -27,7 +34,11 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Это означает, что каждый четвёртый старшеклассник пользуется инструментами ИИ, и показывает, что ИИ становится учебным спутником нового поколения.
 
+This means one in every four high school students is using AI tools, showing that AI is becoming a study partner for the new generation.
+
 * 意味着 (yìwèizhe) — означать (HSK 6)
+
+* 意味着 (yìwèizhe) — to mean, to signify (HSK 6)
 
 ---
 
@@ -35,11 +46,15 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Данные свидетельствуют, что среди учеников старших классов доля пользователей ИИ заметно выше.
 
+Data shows that the proportion of older-grade students using AI is noticeably higher.
+
 ---
 
 31%的11至12年级学生经常使用ChatGPT辅助学习，而9至10年级学生比例为26%，7至8年级学生则为20%。
 
 31% учеников 11–12 классов регулярно применяют ChatGPT в учёбе, среди 9–10 классов таких 26%, а среди 7–8 классов — 20%.
+
+Among students in grades 11 to 12, 31% frequently use ChatGPT to help study, while the share for grades 9 to 10 is 26% and for grades 7 to 8 is 20%.
 
 ---
 
@@ -47,11 +62,15 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Эксперты отмечают, что по мере усложнения учебной программы школьникам всё нужнее умные инструменты для решения сложных задач.
 
+Experts point out that as coursework becomes more difficult, students have a greater need for smart tools to help solve complex problems.
+
 ---
 
 这种现象不仅出现在美国，其他国家教育领域也观察到类似趋势。
 
 Это явление наблюдается не только в США — схожие тенденции фиксируются в сфере образования и других стран.
+
+This phenomenon appears not only in the United States—similar trends have been observed in education systems of other countries as well.
 
 ---
 
@@ -59,8 +78,13 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Уровень осведомлённости школьников об ИИ напрямую влияет на частоту его использования.
 
+Students' level of understanding of AI directly affects how frequently they use it.
+
 * 认知 (rènzhī) — познание, осведомлённость (HSK 6)
 * 频率 (pínlǜ) — частота (HSK 6)
+
+* 认知 (rènzhī) — cognition, awareness (HSK 6)
+* 频率 (pínlǜ) — frequency (HSK 6)
 
 ---
 
@@ -68,11 +92,15 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Опрос выявил, что о ChatGPT знают 79% подростков — на 12 процентных пунктов больше, чем в прошлом году.
 
+The survey found that 79% of teenagers know about ChatGPT, up 12 percentage points from last year.
+
 ---
 
 其中32%的学生对AI工具有深入理解，这些学生中有56%会主动将AI用于学习，而普通了解者的使用率只有18%。
 
 Из них 32% глубоко разбираются в инструментах ИИ, и среди них 56% активно применяют его в учёбе, тогда как среди поверхностно знакомых показатель составляет лишь 18%.
+
+Among them, 32% of students have a deep understanding of AI tools, and 56% of those students proactively use AI for studying, whereas the usage rate among those with only general familiarity is just 18%.
 
 ---
 
@@ -80,7 +108,11 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Это доказывает, что ученики, владеющие знаниями об ИИ, лучше умеют применять технологии для повышения эффективности обучения.
 
+This proves that students who master AI knowledge are better at using technology to boost learning efficiency.
+
 * 提升 (tíshēng) — повышать (HSK 6)
+
+* 提升 (tíshēng) — to raise, to improve (HSK 6)
 
 ---
 
@@ -88,7 +120,11 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Примечательно, что подростки проявляют трезвое суждение при работе с ИИ.
 
+Notably, teenagers demonstrate rational judgment when using AI.
+
 * 理性 (lǐxìng) — рациональный, рассудительный (HSK 6)
+
+* 理性 (lǐxìng) — rational, level-headed (HSK 6)
 
 ---
 
@@ -96,7 +132,11 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Более половины учеников считают, что ИИ подходит для изучения новых тем, но лишь 18% одобряют написание с его помощью целых сочинений.
 
+More than half of students think AI is suitable for researching new topics, yet only 18% approve of using it to write a complete essay.
+
 * 课题 (kètí) — тема исследования, научный вопрос (HSK 6)
+
+* 课题 (kètí) — research topic, scientific question (HSK 6)
 
 ---
 
@@ -104,13 +144,19 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Почти треть школьников допускают использование ИИ для решения математических задач, но столько же решительно против такой практики.
 
+Nearly thirty percent of students accept using AI to solve math problems, while an equal proportion clearly oppose that practice.
+
 ---
 
 这种选择性使用表明，年轻一代正在为AI工具划定清晰的使用边界。
 
 Такое избирательное применение говорит о том, что молодое поколение само выстраивает чёткие границы использования ИИ.
 
+This selective use indicates that the younger generation is drawing clear usage boundaries for AI tools.
+
 * 边界 (biānjiè) — граница, предел (HSK 6)
+
+* 边界 (biānjiè) — boundary, limit (HSK 6)
 
 ---
 
@@ -118,14 +164,21 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Педагоги сталкиваются с новыми вызовами.
 
+Educators face new challenges.
+
 ---
 
 研究发现，过度依赖AI可能导致学生思考能力下降。
 
 Исследования показывают, что чрезмерная зависимость от ИИ способна ослаблять самостоятельное мышление учащихся.
 
+Studies have found that overreliance on AI may lead to a decline in students' thinking abilities.
+
 * 过度 (guòdù) — чрезмерный (HSK 6)
 * 依赖 (yīlài) — зависеть от (HSK 6)
+
+* 过度 (guòdù) — excessive (HSK 6)
+* 依赖 (yīlài) — to depend on (HSK 6)
 
 ---
 
@@ -133,7 +186,11 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Школа Alpha School в Техасе (США) испытывает новаторскую модель обучения: лишь два часа в день отводится на изучение предметов с помощью ИИ, а остальное время посвящено развитию жизненных навыков.
 
+Alpha School in Texas, US, is trying an innovative teaching model: using AI to teach knowledge for only two hours a day, and devoting the rest of the time to cultivating life skills.
+
 * 其余 (qíyú) — остальной, прочий (HSK 6)
+
+* 其余 (qíyú) — the rest, the remaining (HSK 6)
 
 ---
 
@@ -141,13 +198,19 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Результаты экзаменов у 90% учеников этой школы выше среднего по стране, а скорость усвоения материала вдвое выше, чем в обычных классах — это доказывает, что разумное использование ИИ повышает качество образования.
 
+Ninety percent of the school's students score above the national average on exams and learn at twice the speed of traditional classrooms, proving that rational use of AI can elevate educational quality.
+
 ---
 
 专家建议采取平衡策略：既要教会学生利用AI提高效率，也要设计独立思考训练。
 
 Эксперты рекомендуют сбалансированный подход: одновременно учить школьников использовать ИИ для повышения продуктивности и разрабатывать задания на самостоятельное мышление.
 
+Experts recommend adopting a balanced strategy: both teaching students to use AI to raise efficiency and designing independent-thinking training.
+
 * 策略 (cèlüè) — стратегия, тактика (HSK 6)
+
+* 策略 (cèlüè) — strategy, tactics (HSK 6)
 
 ---
 
@@ -155,14 +218,21 @@ Source: https://mandarinbean.com/a-new-era-of-ai-assisted-learning/
 
 Например, требовать от учеников после получения ответа от ИИ пересказать ход решения своими словами или предлагать практические проекты, предполагающие сотрудничество человека и машины.
 
+For example, requiring students to retell the problem-solving process in their own words after using AI for an answer, or assigning practical projects requiring human-machine collaboration.
+
 * 复述 (fùshù) — пересказывать (вне HSK)
 * 协作 (xiézuò) — сотрудничать, взаимодействовать (HSK 6)
+
+* 复述 (fùshù) — to retell (outside HSK)
+* 协作 (xiézuò) — to collaborate, to cooperate (HSK 6)
 
 ---
 
 教育机构需要建立新标准，既要防止技术依赖，也要发挥AI的辅助作用，帮助学生在智能时代培养核心竞争力。
 
 Учебным заведениям необходимо выработать новые стандарты, чтобы одновременно предотвратить зависимость от технологий и раскрыть вспомогательный потенциал ИИ, помогая ученикам формировать ключевые компетенции в эпоху умных технологий.
+
+Educational institutions need to establish new standards—both preventing technological dependency and leveraging AI's supportive role to help students cultivate core competitiveness in the smart era.
 
 ---
 

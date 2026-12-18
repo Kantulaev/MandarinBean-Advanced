@@ -1,8 +1,8 @@
 # My Family
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/My_Family_-_1005.mp3)
+🎧 [Audio](4%20-%20My%20Family.mp3) · [online](https://traffic.libsyn.com/learnchinese/My_Family_-_1005.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/My_Family_-_1005.mp3"></audio>
+<audio controls src="4%20-%20My%20Family.mp3"></audio>
 
 Source: https://mandarinbean.com/my-family/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/my-family/
 
 Я Эрика, моё китайское имя — Ян Чэнь.
 
+I am Erica, and my Chinese name is Yang Chen.
+
 * 中文 (Zhōngwén) — китайский язык (HSK 3)
+
+* 中文 (Zhōngwén) — Chinese language (HSK 3)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/my-family/
 
 В моей семье три человека: муж, сын и я.
 
+There are three people in my family: my husband, my son, and me.
+
 * 口 (kǒu) — счётное слово для членов семьи (HSK 3)
 * 丈夫 (zhàngfu) — муж (HSK 2)
+
+* 口 (kǒu) — measure word for family members (HSK 3)
+* 丈夫 (zhàngfu) — husband (HSK 2)
 
 ---
 
@@ -29,11 +38,15 @@ Source: https://mandarinbean.com/my-family/
 
 Мой муж — американец, он учитель.
 
+My husband is an American, and he is a teacher.
+
 ---
 
 我是中国人，我在医院工作，是一个医生。
 
 Я китаянка, работаю в больнице, я врач.
+
+I am Chinese, I work at a hospital, and I am a doctor.
 
 ---
 
@@ -41,8 +54,13 @@ Source: https://mandarinbean.com/my-family/
 
 Нашему сыну в этом году два года, он очень милый.
 
+Our son is two years old this year, and he is very cute.
+
 * 两 (liǎng) — два (HSK 2)
 * 可爱 (kě'ài) — милый, очаровательный (HSK 3)
+
+* 两 (liǎng) — two (HSK 2)
+* 可爱 (kě'ài) — cute, adorable (HSK 3)
 
 ---
 
@@ -50,8 +68,13 @@ Source: https://mandarinbean.com/my-family/
 
 А ещё у нас есть маленький щенок.
 
+We also have a little dog.
+
 * 还 (hái) — ещё, также (HSK 2)
 * 只 (zhī) — счётное слово для мелких животных (HSK 3)
+
+* 还 (hái) — also, in addition (HSK 2)
+* 只 (zhī) — measure word for small animals (HSK 3)
 
 ---
 
@@ -59,11 +82,15 @@ Source: https://mandarinbean.com/my-family/
 
 Я их очень люблю.
 
+I love them very much.
+
 ---
 
 你家呢？
 
 А твоя семья?
+
+What about your family?
 
 ---
 

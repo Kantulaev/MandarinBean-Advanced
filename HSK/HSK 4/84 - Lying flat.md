@@ -1,8 +1,8 @@
 # Lying flat
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/Wild_consumption_-_4128.mp3)
+🎧 [Audio](84%20-%20Lying%20flat.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/Wild_consumption_-_4128.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/Wild_consumption_-_4128.mp3"></audio>
+<audio controls src="84%20-%20Lying%20flat.mp3"></audio>
 
 Source: https://mandarinbean.com/lying-flat/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/lying-flat/
 
 Слово «танпин» («лечь плашмя») изначально означало «лежать ровно на спине», а также «отдыхать».
 
+The word "lying flat" (tǎngpíng) originally meant lying horizontally, and also refers to resting.
+
 * 躺平 (tǎngpíng) — «лечь плашмя», отказаться от гонки за успехом (вне HSK)
 * 平卧 (píngwò) — лежать ровно, горизонтально (вне HSK)
+
+* 躺平 (tǎngpíng) — lying flat (opting out of the rat race) (outside HSK)
+* 平卧 (píngwò) — to lie flat horizontally (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/lying-flat/
 
 Сейчас в интернете часто говорят о «поколении лежащих плашмя» — что это значит?
 
+Nowadays there are many "lying-flat folks" (tǎngpíngzú) online—what does this mean?
+
 * 躺平族 (tǎngpíngzú) — люди, выбравшие философию «лежания плашмя» (вне HSK)
+
+* 躺平族 (tǎngpíngzú) — lying-flat tribe, people who embrace lying flat (outside HSK)
 
 ---
 
@@ -29,10 +38,17 @@ Source: https://mandarinbean.com/lying-flat/
 
 Оказывается, в этом значении «лечь плашмя» — это жизненная позиция отказа от борьбы, сверхусилий и гонки, а людей, сделавших такой подход своей философией, называют «лежащими плашмя».
 
+It turns out "lying flat" here refers to a lifestyle attitude of not fighting back, not striving, and taking no action, and the community embracing this attitude as their philosophy is the "lying-flat tribe."
+
 * 反抗 (fǎnkàng) — сопротивляться, бороться (HSK 6)
 * 行动 (xíngdòng) — действовать, действие (HSK 5)
 * 理念 (lǐniàn) — концепция, жизненная философия (вне HSK)
 * 群体 (qúntǐ) — группа людей, сообщество (вне HSK)
+
+* 反抗 (fǎnkàng) — to resist, to fight back (HSK 6)
+* 行动 (xíngdòng) — to act, action (HSK 5)
+* 理念 (lǐniàn) — concept, life philosophy (outside HSK)
+* 群体 (qúntǐ) — group, community (outside HSK)
 
 ---
 
@@ -40,7 +56,11 @@ Source: https://mandarinbean.com/lying-flat/
 
 Сталкиваясь с всевозможным давлением в жизни, они выбирают просто «лечь».
 
+Facing all kinds of pressure in life, they choose to lie flat.
+
 * 面对 (miànduì) — сталкиваться с (HSK 5)
+
+* 面对 (miànduì) — to face (HSK 5)
 
 ---
 
@@ -48,9 +68,15 @@ Source: https://mandarinbean.com/lying-flat/
 
 Однако в реальной жизни многие из тех, кто громко заявляет о «лежании плашмя», на самом деле вовсе не опускают руки и продолжают усердно трудиться.
 
+In reality, however, many people loudly proclaiming "lie flat" haven't truly laid flat—they are still working hard at life.
+
 * 现实 (xiànshí) — реальность, реальный (HSK 5)
 * 高喊 (gāohǎn) — громко выкрикивать, провозглашать (вне HSK)
 * 依然 (yīrán) — по-прежнему (HSK 5)
+
+* 现实 (xiànshí) — reality, real (HSK 5)
+* 高喊 (gāohǎn) — to shout loudly, to proclaim (outside HSK)
+* 依然 (yīrán) — still (HSK 5)
 
 ---
 
@@ -58,8 +84,13 @@ Source: https://mandarinbean.com/lying-flat/
 
 Они просто таким образом иронизируют над колоссальным жизненным давлением и жёсткой конкуренцией и выражают свой протест.
 
+They are merely using this way to mock and resist today's immense life pressures and competition.
+
 * 嘲讽 (cháofěng) — насмехаться, иронизировать (вне HSK)
 * 巨大 (jùdà) — огромный, колоссальный (HSK 5)
+
+* 嘲讽 (cháofěng) — to mock, to sneer at (outside HSK)
+* 巨大 (jùdà) — huge, colossal (HSK 5)
 
 ---
 

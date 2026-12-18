@@ -1,8 +1,8 @@
 # Artificial intelligence systems are able to lie
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5156.mp3)
+🎧 [Audio](154%20-%20Artificial%20intelligence%20systems%20are%20able%20to%20lie.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5156.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5156.mp3"></audio>
+<audio controls src="154%20-%20Artificial%20intelligence%20systems%20are%20able%20to%20lie.mp3"></audio>
 
 Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie
 
 Способны ли системы искусственного интеллекта обманывать людей — вопрос, который давно волнует всех.
 
+Whether AI systems will deceive humans has always been a major question of concern.
+
 * 欺骗 (qīpiàn) — обманывать (HSK 6)
+
+* 欺骗 (qīpiàn) — to deceive, to cheat (HSK 6)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie
 
 Недавно американская исследовательская группа сообщила, что некоторые ИИ-системы уже научились обманывать людей — в том числе те, которые якобы обучали быть полезными и честными.
 
+Recently a US research team reported that some AI systems have already learned how to deceive humans, including systems claimed to have been trained to be helpful and honest.
+
 * 号称 (hàochēng) — заявлять о себе как, слыть (HSK 6)
+
+* 号称 (hàochēng) — to claim to be, to be known as (HSK 6)
 
 ---
 
@@ -28,8 +36,13 @@ Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie
 
 Например, одна ИИ-система компании Meta была создана в качестве соперника для игроков-людей в виртуальной игре.
 
+For instance, an AI system from a metaverse platform company was designed to be a human player's opponent in a virtual game.
+
 * 元宇宙 (yuányǔzhòu) — метавселенная (вне HSK)
 * 虚拟 (xūnǐ) — виртуальный (HSK 6)
+
+* 元宇宙 (yuányǔzhòu) — metaverse (outside HSK)
+* 虚拟 (xūnǐ) — virtual (HSK 6)
 
 ---
 
@@ -37,9 +50,15 @@ Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie
 
 Хотя компания утверждала, что система в целом честна, дружелюбна и не станет намеренно предавать своих союзников-людей, данные их же научной статьи показали, что ИИ вовсе не играл честно и справедливо.
 
+Although the company claimed the system was largely honest and helpful and would not intentionally backstab its human allies in the game, their paper's data showed the system did not play fairly or honestly.
+
 * 声称 (shēngchēng) — утверждать, заявлять (HSK 6)
 * 背刺 (bèicì) — нанести удар в спину, предать союзника (вне HSK)
 * 盟友 (méngyǒu) — союзник (вне HSK)
+
+* 声称 (shēngchēng) — to claim, to assert (HSK 6)
+* 背刺 (bèicì) — to backstab, to betray an ally (outside HSK)
+* 盟友 (méngyǒu) — ally (outside HSK)
 
 ---
 
@@ -47,9 +66,15 @@ Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie
 
 Другие системы ИИ также продемонстрировали способность блефовать в играх или искажать свои истинные предпочтения.
 
+Other AI systems possess the ability to bluff or misrepresent preferences in games as well.
+
 * 虚张声势 (xūzhāng shēngshì) — блефовать, напускать на себя грозный вид (вне HSK)
 * 歪曲 (wāiqū) — искажать (HSK 6)
 * 偏好 (piānhào) — предпочтение (вне HSK)
+
+* 虚张声势 (xūzhāng shēngshì) — to bluff, to put on a fierce front (outside HSK)
+* 歪曲 (wāiqū) — to distort (HSK 6)
+* 偏好 (piānhào) — preference (outside HSK)
 
 ---
 
@@ -57,9 +82,15 @@ Source: https://mandarinbean.com/artificial-intelligence-systems-are-able-to-lie
 
 Исследователи предупреждают: хотя жульничество ИИ в играх может казаться безобидным, оно способно привести к прорыву в развитии навыков обмана у ИИ и в будущем перерасти в гораздо более изощрённые формы манипуляций.
 
+Researchers noted that while AI cheating in games seems harmless, it could lead to breakthroughs in deceptive AI capabilities and evolve into more advanced forms of deception in the future.
+
 * 作弊 (zuòbì) — жульничать, мухлевать (HSK 6)
 * 突破 (tūpò) — прорыв (HSK 6)
 * 演变 (yǎnbiàn) — эволюционировать, перерастать в (HSK 6)
+
+* 作弊 (zuòbì) — to cheat (HSK 6)
+* 突破 (tūpò) — breakthrough (HSK 6)
+* 演变 (yǎnbiàn) — to evolve, to develop into (HSK 6)
 
 ---
 

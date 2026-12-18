@@ -1,8 +1,8 @@
 # Doctor and Fisherman
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Doctor_and_Fisherman-3069.mp3)
+🎧 [Audio](85%20-%20Doctor%20and%20Fisherman.mp3) · [online](https://traffic.libsyn.com/learnchinese/Doctor_and_Fisherman-3069.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Doctor_and_Fisherman-3069.mp3"></audio>
+<audio controls src="85%20-%20Doctor%20and%20Fisherman.mp3"></audio>
 
 Source: https://mandarinbean.com/doctor-and-fisherman/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 Однажды один учёный плыл в лодке и любовался пейзажем.
 
+One day, a PhD scholar took a boat ride to enjoy the scenery.
+
 * 博士 (bóshì) — доктор наук (HSK 4)
 * 欣赏 (xīnshǎng) — любоваться, ценить (HSK 5)
 * 风景 (fēngjǐng) — пейзаж (HSK 5)
+
+* 博士 (bóshì) — PhD, doctor (HSK 4)
+* 欣赏 (xīnshǎng) — to admire, to appreciate (HSK 5)
+* 风景 (fēngjǐng) — scenery (HSK 5)
 
 ---
 
@@ -22,7 +28,11 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 В лодке учёный спросил у рыбака: «Ты знаешь математику?»
 
+On the boat, the scholar asked the fisherman: "Do you know mathematics?"
+
 * 渔夫 (yúfū) — рыбак (вне HSK)
+
+* 渔夫 (yúfū) — fisherman (outside HSK)
 
 ---
 
@@ -30,9 +40,15 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 Рыбак ответил, что нет, и учёный произнёс: «Тогда ты потерял четверть своей жизни».
 
+The fisherman said no, so the scholar said: "Then you've already lost a quarter of your life."
+
 * 生命 (shēngmìng) — жизнь (HSK 4)
 * 失去 (shīqù) — потерять, утратить (HSK 5)
 * 四分之一 (sì fēn zhī yī) — одна четверть (вне HSK)
+
+* 生命 (shēngmìng) — life (HSK 4)
+* 失去 (shīqù) — to lose (HSK 5)
+* 四分之一 (sì fēn zhī yī) — one quarter (outside HSK)
 
 ---
 
@@ -40,7 +56,11 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 Через некоторое время учёный снова спросил: «А философию знаешь?»
 
+After a while, the scholar asked again: "Do you know philosophy?"
+
 * 哲学 (zhéxué) — философия (HSK 5)
+
+* 哲学 (zhéxué) — philosophy (HSK 5)
 
 ---
 
@@ -48,11 +68,15 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 Рыбак опять ответил, что нет.
 
+The fisherman again answered no.
+
 ---
 
 博士又说：”那你的生命又要失去四分之一了。”
 
 Учёный заметил: «Тогда ты потерял ещё четверть своей жизни».
+
+The scholar said again: "Then you've lost another quarter of your life."
 
 ---
 
@@ -60,7 +84,11 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 Спустя несколько минут учёный спросил вновь: «А в науках разбираешься?»
 
+A few minutes later, the scholar asked again: "Do you know science?"
+
 * 科学 (kēxué) — наука (HSK 4)
+
+* 科学 (kēxué) — science (HSK 4)
 
 ---
 
@@ -68,7 +96,11 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 Рыбак по-прежнему не знал.
 
+Still, the fisherman did not.
+
 * 仍然 (réngrán) — по-прежнему, всё ещё (HSK 4)
+
+* 仍然 (réngrán) — still (HSK 4)
 
 ---
 
@@ -76,11 +108,15 @@ Source: https://mandarinbean.com/doctor-and-fisherman/
 
 В этот самый миг налетел шквальный ветер, и рыбак спросил учёного: «А вы умеете плавать?»
 
+Just at that moment, a fierce gale suddenly blew up, and the fisherman asked the scholar: "Do you know how to swim?"
+
 ---
 
 博士说不会，渔夫说：”那你的生命可能就要结束了！”
 
 Учёный сказал, что нет, и рыбак ответил: «Тогда ваша жизнь, пожалуй, сейчас закончится!»
+
+The scholar said no, and the fisherman said: "Then your entire life is probably about to end!"
 
 ---
 

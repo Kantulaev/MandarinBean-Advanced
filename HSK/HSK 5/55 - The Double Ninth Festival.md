@@ -1,8 +1,8 @@
 # The Double Ninth Festival
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_Double_Ninth_Festival_-_5041.mp3)
+🎧 [Audio](55%20-%20The%20Double%20Ninth%20Festival.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_Double_Ninth_Festival_-_5041.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_Double_Ninth_Festival_-_5041.mp3"></audio>
+<audio controls src="55%20-%20The%20Double%20Ninth%20Festival.mp3"></audio>
 
 Source: https://mandarinbean.com/the-double-ninth-festival/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-double-ninth-festival/
 
 Ежегодно 9-го числа 9-го месяца по лунному календарю в Китае отмечают традиционный праздник Чунъян (Праздник двойной девятки).
 
+The ninth day of the ninth lunar month each year is the traditional Chinese festival, the Double Ninth Festival.
+
 * 重阳节 (Chóngyángjié) — праздник Чунъян, Праздник двойной девятки (вне HSK)
+
+* 重阳节 (Chóngyángjié) — Chongyang Festival (Double Ninth Festival) (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/the-double-ninth-festival/
 
 «Чунъян» также называют «Чунцзю» («Двойная девятка»): девятка — наибольшее нечётное число, поэтому в китайской культуре она символизирует долгую жизнь, крепкое здоровье и долголетие, выражая добрые пожелания пожилым людям.
 
+"Chongyang" is also called "Chongjiu." Nine is the largest odd number, so in Chinese culture it carries the meaning of long life and health and longevity, expressing people's best wishes for the elderly.
+
 * 长寿 (chángshòu) — долголетие, долгая жизнь (вне HSK)
+
+* 长寿 (chángshòu) — longevity, long life (outside HSK)
 
 ---
 
@@ -28,7 +36,11 @@ Source: https://mandarinbean.com/the-double-ninth-festival/
 
 Поэтому этот день также официально объявлен Днём уважения к пожилым людям.
 
+Therefore, this day has also been designated as "Respect for the Elderly Day."
+
 * 敬老节 (Jìnglǎojié) — День почитания пожилых людей (вне HSK)
+
+* 敬老节 (Jìnglǎojié) — Seniors' Day (Day of Respect for the Elderly) (outside HSK)
 
 ---
 
@@ -36,8 +48,13 @@ Source: https://mandarinbean.com/the-double-ninth-festival/
 
 Праздник Чунъян — лучшее время для любования осенью: в этот день принято подниматься в горы, любоваться хризантемами, пить вино из хризантем, а также носить при себе веточки растения под названием чжуюй (кизил).
 
+The Double Ninth Festival is the best time to enjoy autumn; people are accustomed on this day to climbing high mountains, admiring chrysanthemums, drinking chrysanthemum wine, and wearing a plant called dogwood.
+
 * 菊花 (júhuā) — хризантема (вне HSK)
 * 茱萸 (zhūyú) — чжуюй (кизил лекарственный, традиционный оберег) (вне HSK)
+
+* 菊花 (júhuā) — chrysanthemum (outside HSK)
+* 茱萸 (zhūyú) — cornel (dogwood sprig worn as a traditional charm) (outside HSK)
 
 ---
 

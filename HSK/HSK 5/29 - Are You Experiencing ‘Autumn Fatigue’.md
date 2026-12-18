@@ -1,8 +1,8 @@
 # Are You Experiencing ‘Autumn Fatigue’?
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5176.mp3)
+🎧 [Audio](29%20-%20Are%20You%20Experiencing%20%E2%80%98Autumn%20Fatigue%E2%80%99.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5176.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5176.mp3"></audio>
+<audio controls src="29%20-%20Are%20You%20Experiencing%20%E2%80%98Autumn%20Fatigue%E2%80%99.mp3"></audio>
 
 Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 С приходом осени погода становится всё прохладнее, а температура постепенно снижается.
 
+With the arrival of autumn, the weather gets cooler and the temperature gradually drops.
+
 ---
 
 这本来是一个让人觉得非常舒服的季节。
 
 Вообще говоря, это очень комфортное время года.
+
+Normally, this is a season that makes people feel very comfortable.
 
 ---
 
@@ -24,13 +28,19 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Однако многие замечают, что в последнее время постоянно чувствуют усталость, им всё время хочется спать, по утрам даже вставать не хочется, а днём во время работы и учёбы нет сил.
 
+However, many people find that lately they always feel tired and sleepy, and even don't want to get up in the morning or feel energetic while working and studying during the day.
+
 ---
 
 在中国，人们把这种现象叫作“秋乏”。
 
 В Китае это явление называют «осенней вялостью» (цюфа).
 
+In China, people call this phenomenon "autumn fatigue."
+
 * 秋乏 (qiūfá) — осенняя усталость, осенняя сонливость (вне HSK)
+
+* 秋乏 (qiūfá) — autumn fatigue, autumn drowsiness (outside HSK)
 
 ---
 
@@ -38,11 +48,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Почему возникает «осенняя вялость»?
 
+Why does "autumn fatigue" happen?
+
 ---
 
 其实，这是一种很正常的现象。
 
 На самом деле это совершенно нормальное явление.
+
+Actually, this is a very normal phenomenon.
 
 ---
 
@@ -50,11 +64,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Летом стоит жара, люди часто потеют, и организм тратит много сил.
 
+In summer, the weather is very hot, people sweat often, and the body uses up a lot of energy.
+
 ---
 
 到了秋天，气温降低，身体需要一个过程来适应气候的变化。
 
 С наступлением осени температура падает, и организму требуется время, чтобы приспособиться к перемене климата.
+
+When autumn arrives and the temperature drops, the body needs a process to adapt to the climate change.
 
 ---
 
@@ -62,11 +80,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 В процессе этой адаптации человек легко чувствует усталость и сонливость.
 
+During this adaptation process, people easily feel tired and sleepy.
+
 ---
 
 如果最近你也有“秋乏”的感觉，应该怎么办呢？
 
 Если в последнее время ты тоже ощущаешь «осеннюю вялость», что же делать?
+
+If you have also been feeling "autumn fatigue" lately, what should you do?
 
 ---
 
@@ -74,11 +96,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Во-первых, врачи советуют обеспечить себе достаточное количество сна каждый день.
 
+First, doctors advise us to ensure we get enough sleep every day.
+
 ---
 
 秋天最好能早点儿睡觉，早点儿起床，不要熬夜。
 
 Осенью лучше всего пораньше ложиться, пораньше вставать и не засиживаться допоздна.
+
+In autumn, it is best to go to bed earlier, get up earlier, and not stay up late.
 
 ---
 
@@ -86,11 +112,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Только при правильном режиме сна днём будет бодрость.
 
+With a good sleep habit, you will feel energetic during the day.
+
 ---
 
 其次，平时要坚持锻炼身体。
 
 Во-вторых, нужно регулярно заниматься физкультурой.
+
+Second, you should keep exercising regularly.
 
 ---
 
@@ -98,11 +128,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 На выходных можно сходить с друзьями прогуляться в парк, подняться в горы или поиграть в бадминтон.
 
+On weekends, you can go for a walk in the park, climb mountains, or play badminton with friends.
+
 ---
 
 这不仅可以放松心情，还能让身体变得更健康。
 
 Это не только помогает расслабиться, но и укрепляет здоровье.
+
+This not only relaxes your mood, but also makes your body healthier.
 
 ---
 
@@ -110,11 +144,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Но следует помнить: во время тренировок не нужно переутомляться — достаточно слегка вспотеть.
 
+However, keep in mind not to get too tired when exercising—sweating just a little is enough.
+
 ---
 
 另外，我们吃的东西也要改变一下。
 
 Кроме того, стоит немного скорректировать питание.
+
+In addition, we should also change what we eat.
 
 ---
 
@@ -122,11 +160,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Осенью воздух становится суховатым, поэтому нужно пить больше воды и есть побольше свежих овощей и фруктов, например помидоров, винограда и яблок.
 
+Autumn weather is a bit dry, so we should drink more water and eat more fresh vegetables and fruits, such as tomatoes, grapes, and apples.
+
 ---
 
 尽量少吃太辣或者太咸的食物，否则会让人觉得很渴，更不舒服。
 
 Старайтесь есть как можно меньше слишком острой или слишком солёной пищи, иначе появится сильная жажда и станет ещё некомфортнее.
+
+Try to eat less overly spicy or salty food; otherwise, it will make you feel very thirsty and even more uncomfortable.
 
 ---
 
@@ -134,11 +176,15 @@ Source: https://mandarinbean.com/are-you-experiencing-autumn-fatigue/
 
 Словом, «осенняя вялость» — это не болезнь.
 
+In short, "autumn fatigue" is not an illness.
+
 ---
 
 只要我们注意改变一下生活习惯，保持愉快的心情，就能很快适应秋天的变化，享受这个美丽的季节。
 
 Стоит лишь немного скорректировать образ жизни и сохранять хорошее настроение, как мы быстро адаптируемся к осенним переменам и сможем наслаждаться этим прекрасным временем года.
+
+As long as we pay attention to changing our daily habits and maintaining a cheerful mood, we can quickly adapt to the changes of autumn and enjoy this beautiful season.
 
 ---
 

@@ -1,8 +1,8 @@
 # Hot! Hot! Hot!
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6112.mp3)
+🎧 [Audio](83%20-%20Hot!%20Hot!%20Hot!.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6112.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6112.mp3"></audio>
+<audio controls src="83%20-%20Hot!%20Hot!%20Hot!.mp3"></audio>
 
 Source: https://mandarinbean.com/hot-hot-hot/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 С начала июня этого года многие страны и регионы мира столкнулись с экстремальной жарой, что привело к нехватке воды, отключениям электричества, случаям самовозгорания автомобилей и росту числа лесных пожаров.
 
+Since entering June this year, multiple countries and regions worldwide have suffered extreme heatwaves, leading to water shortages, power outages, spontaneous car fires, and a rise in forest fire accidents.
+
 * 自燃 (zìrán) — самовозгорание (вне HSK)
+
+* 自燃 (zìrán) — spontaneous combustion (outside HSK)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 В последнее время во многих районах Китая также зафиксированы случаи тяжёлого теплового удара.
 
+Recently, cases of heatstroke (heat illness) have also appeared in many parts of China.
+
 * 热射病 (rèshèbìng) — тяжёлый тепловой удар (вне HSK)
 * 病例 (bìnglì) — клинический случай заболевания (вне HSK)
+
+* 热射病 (rèshèbìng) — severe heatstroke (outside HSK)
+* 病例 (bìnglì) — clinical case (outside HSK)
 
 ---
 
@@ -29,9 +38,15 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 Это самая опасная и тяжёлая форма перегрева: температура тела поднимается выше 40 градусов Цельсия, что вызывает системные нарушения нервной системы, мышечной ткани, свёртываемости крови, работы печени, почек, дыхания и сердца и сопровождается высокой летальностью.
 
+Exertional/classic heat stroke (reshèbìng) is the most dangerous and severe form of heatstroke: patients' body temperatures soar above 40°C, causing systemic damage to the nervous system, muscle tissue, blood clotting, liver and kidney function, respiratory function, and cardiovascular function, with a very high mortality rate.
+
 * 中暑 (zhòngshǔ) — получить тепловой/солнечный удар (вне HSK)
 * 凝血 (níngxuè) — свёртывание крови (вне HSK)
 * 病死率 (bìngsǐlǜ) — летальность (вне HSK)
+
+* 中暑 (zhòngshǔ) — to suffer heatstroke (outside HSK)
+* 凝血 (níngxuè) — blood clotting (outside HSK)
+* 病死率 (bìngsǐlǜ) — case fatality rate (outside HSK)
 
 ---
 
@@ -39,7 +54,11 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 Климатологи отмечают, что продолжительная жара сказывается на энергоснабжении, хозяйственной деятельности и здоровье людей: следует по возможности избегать пребывания на открытом воздухе в самые жаркие часы, а тем, кто работает на жаре, необходимо сокращать продолжительность непрерывных смен.
 
+Climate experts say prolonged high temperatures affect power supply security, public production activities, and physical health; everyone should try to avoid outdoor activities during peak heat hours, and people working in high temperatures should shorten continuous working hours.
+
 * 户外 (hùwài) — на открытом воздухе (вне HSK)
+
+* 户外 (hùwài) — outdoors (outside HSK)
 
 ---
 
@@ -47,8 +66,13 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 Если в условиях жары и высокой влажности появляются симптомы теплового удара — учащённое сердцебиение, головокружение, головная боль, затруднённое дыхание, — нужно как можно скорее перейти в прохладное проветриваемое место и отдохнуть.
 
+In hot, humid environments, if heatstroke symptoms such as a racing heartbeat, dizziness, headache, or shortness of breath occur, move immediately to a cool, well-ventilated place to rest.
+
 * 高湿 (gāoshī) — высокая влажность (вне HSK)
 * 阴凉 (yīnliáng) — тенистый и прохладный (вне HSK)
+
+* 高湿 (gāoshī) — high humidity (outside HSK)
+* 阴凉 (yīnliáng) — shady and cool (outside HSK)
 
 ---
 
@@ -56,14 +80,21 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 В последние годы экстремальные погодные явления на планете происходят всё чаще.
 
+In recent years, extreme weather events have occurred increasingly frequently in the global climate.
+
 ---
 
 北极冰川融化、厄尔尼诺等现象的出现都与全球变暖因素有关。
 
 Таяние арктических ледников, явление Эль-Ниньо и другие аномалии связаны с глобальным потеплением.
 
+Phenomena such as melting Arctic glaciers and El Niño are all linked to global warming.
+
 * 冰川 (bīngchuān) — ледник (вне HSK)
 * 厄尔尼诺 (È'ěrnínuò) — Эль-Ниньо (вне HSK)
+
+* 冰川 (bīngchuān) — glacier (outside HSK)
+* 厄尔尼诺 (È'ěrnínuò) — El Niño (outside HSK)
 
 ---
 
@@ -71,7 +102,11 @@ Source: https://mandarinbean.com/hot-hot-hot/
 
 Данные показывают, что в последние 50 лет глобальное потепление идёт беспрецедентными темпами.
 
+Data show that over the past 50 years, global warming has been occurring at an unprecedented pace.
+
 * 前所未有 (qiánsuǒ wèiyǒu) — беспрецедентный, невиданный ранее (вне HSK)
+
+* 前所未有 (qiánsuǒ wèiyǒu) — unprecedented (outside HSK)
 
 ---
 

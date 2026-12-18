@@ -1,8 +1,8 @@
 # Stupid thief
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Stupid_thief_-_4099.mp3)
+🎧 [Audio](70%20-%20Stupid%20thief.mp3) · [online](https://traffic.libsyn.com/learnchinese/Stupid_thief_-_4099.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Stupid_thief_-_4099.mp3"></audio>
+<audio controls src="70%20-%20Stupid%20thief.mp3"></audio>
 
 Source: https://mandarinbean.com/stupid-thief/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/stupid-thief/
 
 Недавно в провинции Цзянсу произошла кража.
 
+Recently, a theft case occurred in Jiangsu Province.
+
 * 偷 (tōu) — красть, воровать (HSK 5)
 * 案件 (ànjiàn) — дело (уголовное), случай (HSK 6)
+
+* 偷 (tōu) — to steal (HSK 5)
+* 案件 (ànjiàn) — case (legal), incident (HSK 6)
 
 ---
 
@@ -21,8 +26,13 @@ Source: https://mandarinbean.com/stupid-thief/
 
 Осматривая обворованную комнату, полиция нашла чужие телефон и банковскую карту, которые не принадлежали хозяину.
 
+While inspecting the burgled room, police discovered an unfamiliar mobile phone and bank card that did not belong to the room's owner.
+
 * 陌生 (mòshēng) — незнакомый, чужой (HSK 5)
 * 主人 (zhǔrén) — хозяин, владелец (HSK 5)
+
+* 陌生 (mòshēng) — unfamiliar, strange (HSK 5)
+* 主人 (zhǔrén) — owner (HSK 5)
 
 ---
 
@@ -30,7 +40,11 @@ Source: https://mandarinbean.com/stupid-thief/
 
 Позже позвонил какой-то мужчина и стал умолять потерпевшего вернуть ему телефон и карту.
 
+Later, a man called begging the victim to return his phone and bank card to him.
+
 * 求 (qiú) — просить, умолять (HSK 5)
+
+* 求 (qiú) — to beg, to plead (HSK 5)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/stupid-thief/
 
 Оказалось, что этот мужчина и был вором: во время кражи он случайно забыл свои вещи в комнате.
 
+It turned out this man was the thief, who had carelessly left his own belongings behind in the room while stealing.
+
 * 小偷 (xiǎotōu) — вор (HSK 5)
+
+* 小偷 (xiǎotōu) — thief (HSK 5)
 
 ---
 
@@ -46,8 +64,13 @@ Source: https://mandarinbean.com/stupid-thief/
 
 Сейчас этого вора уже доставили в полицейский участок.
 
+Currently, this thief has been taken back to the police station by police.
+
 * 目前 (mùqián) — в настоящее время (HSK 5)
 * 警察局 (jǐngchájú) — полицейский участок (вне HSK)
+
+* 目前 (mùqián) — currently, at present (HSK 5)
+* 警察局 (jǐngchájú) — police station (outside HSK)
 
 ---
 

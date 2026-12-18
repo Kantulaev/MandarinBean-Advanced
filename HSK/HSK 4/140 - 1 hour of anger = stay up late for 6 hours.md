@@ -1,8 +1,8 @@
 # 1 hour of anger = stay up late for 6 hours ?
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/1_hour_of_anger__stay_up_late_for_6_hours_-_4015.mp3)
+🎧 [Audio](140%20-%201%20hour%20of%20anger%20%3D%20stay%20up%20late%20for%206%20hours.mp3) · [online](https://traffic.libsyn.com/learnchinese/1_hour_of_anger__stay_up_late_for_6_hours_-_4015.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/1_hour_of_anger__stay_up_late_for_6_hours_-_4015.mp3"></audio>
+<audio controls src="140%20-%201%20hour%20of%20anger%20%3D%20stay%20up%20late%20for%206%20hours.mp3"></audio>
 
 Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 
 Исследования показывают, что один час гнева равносилен шести часам бессонной ночи: последствия злости точно такие же, как от недосыпа, и наносят организму огромный вред.
 
+Research shows that getting angry for 1 hour equals staying up late for 6 hours; the consequences of getting angry are the same as staying up all night, causing tremendous harm to yourself.
+
 * 熬夜 (áoyè) — не спать допоздна, бодрствовать ночью (HSK 5)
 * 后果 (hòuguǒ) — последствия (HSK 5)
 * 伤害 (shānghài) — вред, ущерб (HSK 5)
+
+* 熬夜 (áoyè) — to stay up late (HSK 5)
+* 后果 (hòuguǒ) — consequence (HSK 5)
+* 伤害 (shānghài) — harm, damage (HSK 5)
 
 ---
 
@@ -22,8 +28,13 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 
 Гнев подрывает не только физическое, но и психическое здоровье.
 
+Getting angry not only damages physical health, but also harms mental health.
+
 * 损伤 (sǔnshāng) — повреждать, подрывать (HSK 6)
 * 精神 (jīngshén) — душевный, психический (HSK 5)
+
+* 损伤 (sǔnshāng) — to damage, to undermine (HSK 6)
+* 精神 (jīngshén) — mental, psychological (HSK 5)
 
 ---
 
@@ -31,11 +42,15 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 
 Однако весной порой хочется злиться без всякой причины — возможно, это связано с весенней погодой.
 
+Yet when spring arrives, sometimes you feel like getting angry for no reason. This may be related to spring weather.
+
 ---
 
 那么，春天心情不好，该怎么办呢？
 
 Что же делать, если весной испортилось настроение?
+
+So when you're in a bad mood in spring, what should you do?
 
 ---
 
@@ -45,9 +60,16 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 1. Пейте больше воды, ешьте больше овощей и фруктов.
 Весной воздух довольно сухой, что влияет на водный баланс организма и легко вызывает плохое настроение и раздражительность. Поэтому восполнение запаса влаги полезно и для тела, и для духа.
 
+1. Drink more water and eat more vegetables and fruit
+Spring weather is relatively dry, which affects the moisture in the human body and easily puts people in a bad mood and worsens their temper. Therefore, replenishing fluids is better for both body and mood.
+
 * 干燥 (gānzào) — сухой (HSK 5)
 * 水分 (shuǐfèn) — влага, жидкость (HSK 6)
 * 补充 (bǔchōng) — восполнять (HSK 5)
+
+* 干燥 (gānzào) — dry (HSK 5)
+* 水分 (shuǐfèn) — moisture, fluid (HSK 6)
+* 补充 (bǔchōng) — to replenish (HSK 5)
 
 ---
 
@@ -57,8 +79,14 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 2. Больше занимайтесь спортом на свежем воздухе.
 Можно бегать, ходить в горы и выплеснуть накопившуюся негативную энергию. А общение с природой сразу поднимет настроение.
 
+2. Do more outdoor exercise
+You can do more outdoor sports, such as running and mountain climbing, to release negative energy from your body. Seeing nature will also lift your mood.
+
 * 户外 (hùwài) — на открытом воздухе (вне HSK)
 * 能量 (néngliàng) — энергия (HSK 5)
+
+* 户外 (hùwài) — outdoors (outside HSK)
+* 能量 (néngliàng) — energy (HSK 5)
 
 ---
 
@@ -68,9 +96,16 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 3. Высыпайтесь.
 Лучший способ — не засиживаться допоздна: когда человек хорошо высыпается, он гораздо реже выходит из себя.
 
+3. Get enough sleep
+The best method is not to stay up late; when you get enough sleep, you won't get angry as easily.
+
 * 保持 (bǎochí) — поддерживать (HSK 5)
 * 睡眠 (shuìmián) — сон (HSK 5)
 * 充足 (chōngzú) — достаточный (HSK 6)
+
+* 保持 (bǎochí) — to maintain, to keep (HSK 5)
+* 睡眠 (shuìmián) — sleep (HSK 5)
+* 充足 (chōngzú) — sufficient (HSK 6)
 
 ---
 
@@ -78,8 +113,13 @@ Source: https://mandarinbean.com/1-hour-of-anger-stay-up-late-for-6-hours/
 
 Словом, злиться — значит наказывать себя за чужие ошибки. Не сердитесь!
 
+In short, getting angry is punishing yourself for someone else's mistake. Stop getting angry!
+
 * 总之 (zǒngzhī) — словом, одним словом (HSK 5)
 * 惩罚 (chéngfá) — наказывать (HSK 6)
+
+* 总之 (zǒngzhī) — in short, in a word (HSK 5)
+* 惩罚 (chéngfá) — to punish (HSK 6)
 
 ---
 

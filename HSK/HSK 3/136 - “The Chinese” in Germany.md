@@ -1,8 +1,8 @@
 # “The Chinese” in Germany
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3123.mp3)
+🎧 [Audio](136%20-%20%E2%80%9CThe%20Chinese%E2%80%9D%20in%20Germany.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3123.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3123.mp3"></audio>
+<audio controls src="136%20-%20%E2%80%9CThe%20Chinese%E2%80%9D%20in%20Germany.mp3"></audio>
 
 Source: https://mandarinbean.com/the-chinese-in-germany/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/the-chinese-in-germany/
 
 В Германии есть красивый городок, в котором живёт более 6000 человек, и все — от детей до взрослых — выглядят как обычные европейцы.
 
+There is a pretty little town in Germany with over 6,000 people, and from children to adults, everyone looks European.
+
 * 德国 (Déguó) — Германия (вне HSK)
 * 小镇 (xiǎozhèn) — городок (вне HSK)
 * 欧洲 (Ōuzhōu) — Европа (вне HSK)
 * 样子 (yàngzi) — внешность, вид (HSK 4)
+
+* 德国 (Déguó) — Germany (outside HSK)
+* 小镇 (xiǎozhèn) — small town (outside HSK)
+* 欧洲 (Ōuzhōu) — Europe (outside HSK)
+* 样子 (yàngzi) — appearance, look (HSK 4)
 
 ---
 
@@ -23,11 +30,19 @@ Source: https://mandarinbean.com/the-chinese-in-germany/
 
 Тем не менее они называют себя китайцами, свой городок — «китайским королевством» и даже объявили китайский язык официальным языком города.
 
+However, they say they are Chinese, call their little town a Chinese kingdom, and even treat Chinese as the town's official language.
+
 * 王国 (wángguó) — королевство (вне HSK)
 * 甚至 (shènzhì) — даже (HSK 4)
 * 作为 (zuòwéi) — в качестве (HSK 5)
 * 官方 (guānfāng) — официальный (HSK 6)
 * 语言 (yǔyán) — язык (HSK 4)
+
+* 王国 (wángguó) — kingdom (outside HSK)
+* 甚至 (shènzhì) — even (HSK 4)
+* 作为 (zuòwéi) — as, serving as (HSK 5)
+* 官方 (guānfāng) — official (HSK 6)
+* 语言 (yǔyán) — language (HSK 4)
 
 ---
 
@@ -35,10 +50,17 @@ Source: https://mandarinbean.com/the-chinese-in-germany/
 
 Каждый год на китайский Новый год здесь проходит шумный китайский карнавал, который со всем усердием отмечают и взрослые, и дети.
 
+Every year at Chinese Spring Festival, there is a lively Chinese carnival here, and both adults and children celebrate earnestly.
+
 * 春节 (Chūnjié) — Праздник весны (вне HSK)
 * 热闹 (rènao) — шумный, оживлённый (HSK 4)
 * 狂欢节 (kuánghuānjié) — карнавал (вне HSK)
 * 庆祝 (qìngzhù) — праздновать (HSK 5)
+
+* 春节 (Chūnjié) — Spring Festival (outside HSK)
+* 热闹 (rènao) — lively, bustling (HSK 4)
+* 狂欢节 (kuánghuānjié) — carnival (outside HSK)
+* 庆祝 (qìngzhù) — to celebrate (HSK 5)
 
 ---
 
@@ -46,8 +68,13 @@ Source: https://mandarinbean.com/the-chinese-in-germany/
 
 Говорят, это пошло с тех пор, как несколько столетий назад местные жители начали торговать с китайцами, постепенно полюбили китайскую культуру и завели традицию проводить китайский карнавал.
 
+It is said that this is because centuries ago, people here began doing business with Chinese people, gradually fell in love with Chinese culture, and started celebrating the Chinese carnival.
+
 * 据说 (jùshuō) — говорят, по слухам (HSK 5)
 * 生意 (shēngyi) — торговля, бизнес (HSK 4)
+
+* 据说 (jùshuō) — it is said, allegedly (HSK 5)
+* 生意 (shēngyi) — trade, business (HSK 4)
 
 ---
 

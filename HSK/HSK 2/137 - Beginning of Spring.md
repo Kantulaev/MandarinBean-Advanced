@@ -1,8 +1,8 @@
 # Beginning of Spring
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Beginning_of_Spring_-_2014.mp3)
+🎧 [Audio](137%20-%20Beginning%20of%20Spring.mp3) · [online](https://traffic.libsyn.com/learnchinese/Beginning_of_Spring_-_2014.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Beginning_of_Spring_-_2014.mp3"></audio>
+<audio controls src="137%20-%20Beginning%20of%20Spring.mp3"></audio>
 
 Source: https://mandarinbean.com/beginning-of-spring/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/beginning-of-spring/
 
 Личунь («Начало весны»), четвёртое февраля — это первый малый сезон этого года.
 
+Beginning of Spring [Lichun], February 4th—this is the first solar term of the year.
+
 * 立春 (Lìchūn) — Начало весны (1-й малый сезон) (вне HSK)
 * 节气 (jiéqì) — малый сезон календаря (вне HSK)
+
+* 立春 (Lìchūn) — Beginning of Spring (1st solar term) (outside HSK)
+* 节气 (jiéqì) — solar term (outside HSK)
 
 ---
 
@@ -21,7 +26,11 @@ Source: https://mandarinbean.com/beginning-of-spring/
 
 Иероглиф «ли» означает «начало», так что «Личунь» — это приход весны.
 
+“Li” means to begin, so “Lichun” means spring has begun.
+
 * 春天 (chūntiān) — весна (HSK 3)
+
+* 春天 (chūntiān) — spring (HSK 3)
 
 ---
 
@@ -29,11 +38,19 @@ Source: https://mandarinbean.com/beginning-of-spring/
 
 В этот день китайцы едят редьку, имбирь, блины и другие угощения — этот обычай называют «откусить весну».
 
+On this day, Chinese people eat things like radishes, ginger, and spring pancakes, which is called “biting spring.”
+
 * 萝卜 (luóbo) — редька, редис (вне HSK)
 * 姜 (jiāng) — имбирь (вне HSK)
 * 饼 (bǐng) — лепёшка, блин (вне HSK)
 * 称为 (chēngwéi) — называться (HSK 5)
 * 咬 (yǎo) — кусать (HSK 5)
+
+* 萝卜 (luóbo) — radish (outside HSK)
+* 姜 (jiāng) — ginger (outside HSK)
+* 饼 (bǐng) — flatbread, pancake (outside HSK)
+* 称为 (chēngwéi) — to be called (HSK 5)
+* 咬 (yǎo) — to bite (HSK 5)
 
 ---
 
@@ -41,8 +58,13 @@ Source: https://mandarinbean.com/beginning-of-spring/
 
 Ещё люди едят свежие весенние овощи, встречая приход весны.
 
+Everyone also eats some spring vegetables to welcome the new spring.
+
 * 迎接 (yíngjiē) — встречать (HSK 5)
 * 新春 (xīnchūn) — ранняя весна, Новый год (вне HSK)
+
+* 迎接 (yíngjiē) — to welcome (HSK 5)
+* 新春 (xīnchūn) — early spring, New Year (outside HSK)
 
 ---
 

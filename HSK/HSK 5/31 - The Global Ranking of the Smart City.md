@@ -1,8 +1,8 @@
 # The Global Ranking of the Smart City
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_Global_Ranking_of_the_Smart_City.mp3)
+🎧 [Audio](31%20-%20The%20Global%20Ranking%20of%20the%20Smart%20City.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_Global_Ranking_of_the_Smart_City.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_Global_Ranking_of_the_Smart_City.mp3"></audio>
+<audio controls src="31%20-%20The%20Global%20Ranking%20of%20the%20Smart%20City.mp3"></audio>
 
 Source: https://mandarinbean.com/the-global-ranking-of-the-smart-city/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-global-ranking-of-the-smart-city/
 
 Недавно в рамках одного исследования был составлен рейтинг «умных городов» мира.
 
+Recently, a survey ranked smart cities around the world.
+
 * 智慧城市 (zhìhuì chéngshì) — умный город (вне HSK)
+
+* 智慧城市 (zhìhuì chéngshì) — smart city (outside HSK)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/the-global-ranking-of-the-smart-city/
 
 Китайский город Уси вошёл в первую двадцатку и занял первое место среди «умных городов» Китая.
 
+China's Wuxi entered the top twenty and ranked first among smart cities nationwide.
+
 ---
 
 中国另外两个上榜城市为银川和杭州。
 
 Двумя другими китайскими городами, попавшими в список, стали Иньчуань и Ханчжоу.
 
+The other two Chinese cities on the list are Yinchuan and Hangzhou.
+
 * 上榜 (shàngbǎng) — попасть в список / рейтинг (вне HSK)
+
+* 上榜 (shàngbǎng) — to make the list / ranking (outside HSK)
 
 ---
 
@@ -34,10 +44,17 @@ Source: https://mandarinbean.com/the-global-ranking-of-the-smart-city/
 
 «Умный город» — это город, который использует технологии интернета вещей для сбора и анализа данных, чтобы тем самым улучшать общественную инфраструктуру и услуги.
 
+A "smart city" uses Internet of Things technology to collect and analyze data, thereby improving public infrastructure and services.
+
 * 物联网 (wùliánwǎng) — интернет вещей (вне HSK)
 * 采集 (cǎijí) — собирать (данные, образцы) (HSK 6)
 * 进而 (jìn'ér) — затем, далее, тем самым (HSK 6)
 * 基础设施 (jīchǔ shèshī) — инфраструктура (вне HSK)
+
+* 物联网 (wùliánwǎng) — Internet of Things (IoT) (outside HSK)
+* 采集 (cǎijí) — to collect (data/samples) (HSK 6)
+* 进而 (jìn'ér) — and then, thereby (HSK 6)
+* 基础设施 (jīchǔ shèshī) — infrastructure (outside HSK)
 
 ---
 
@@ -45,7 +62,11 @@ Source: https://mandarinbean.com/the-global-ranking-of-the-smart-city/
 
 Например, умные автобусные табло в Уси экономят жителям немало времени.
 
+For example, Wuxi's smart bus stop signs save residents a lot of time.
+
 * 站牌 (zhànpái) — табличка / табло на остановке (вне HSK)
+
+* 站牌 (zhànpái) — bus stop sign / display board (outside HSK)
 
 ---
 
@@ -53,8 +74,13 @@ Source: https://mandarinbean.com/the-global-ranking-of-the-smart-city/
 
 Этот рейтинг оценивает успехи «умных городов» в экономии времени жителей по четырём направлениям: транспорт, медицина, общественная безопасность и производительность.
 
+This ranking evaluates how well these smart cities save residents time across four areas: transportation, healthcare, public safety, and productivity.
+
 * 生产力 (shēngchǎnlì) — производительность, производительные силы (вне HSK)
 * 评估 (pínggū) — оценивать, давать оценку (HSK 6)
+
+* 生产力 (shēngchǎnlì) — productivity, productive forces (outside HSK)
+* 评估 (pínggū) — to evaluate, to assess (HSK 6)
 
 ---
 

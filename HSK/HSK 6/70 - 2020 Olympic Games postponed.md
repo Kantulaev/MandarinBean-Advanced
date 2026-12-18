@@ -1,8 +1,8 @@
 # 2020 Olympic Games postponed
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/2020_Olympic_Games_postponed_-_6093.mp3)
+🎧 [Audio](70%20-%202020%20Olympic%20Games%20postponed.mp3) · [online](https://traffic.libsyn.com/learnchinese/2020_Olympic_Games_postponed_-_6093.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/2020_Olympic_Games_postponed_-_6093.mp3"></audio>
+<audio controls src="70%20-%202020%20Olympic%20Games%20postponed.mp3"></audio>
 
 Source: https://mandarinbean.com/2020-olympic-games-postponed/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/2020-olympic-games-postponed/
 
 24 марта Международный олимпийский комитет и оргкомитет Токио-2020 объявили, что XXXII Олимпийские игры, запланированные на 2020 год в Токио, переносятся на лето 2021 года, но сохранят название «Олимпийские и Паралимпийские игры Токио-2020».
 
+On March 24, the International Olympic Committee and the Tokyo Organizing Committee announced that the 32nd Olympic Games, originally scheduled to be held in Tokyo in 2020, would be postponed until summer 2021, though the name of the Games will remain the "Tokyo 2020 Olympic and Paralympic Games."
+
 * 奥委会 (Àowěihuì) — Олимпийский комитет (вне HSK)
 * 奥组委 (Àozǔwěi) — оргкомитет Олимпийских игр (вне HSK)
 * 残奥会 (Cán'àohuì) — Паралимпийские игры (вне HSK)
+
+* 奥委会 (Àowěihuì) — Olympic Committee (outside HSK)
+* 奥组委 (Àozǔwěi) — Olympic Organizing Committee (outside HSK)
+* 残奥会 (Cán'àohuì) — Paralympic Games (outside HSK)
 
 ---
 
@@ -22,7 +28,11 @@ Source: https://mandarinbean.com/2020-olympic-games-postponed/
 
 Распространение нового коронавируса сбило привычный ритм жизни во всём мире.
 
+The spread of the novel coronavirus disrupted the pace of the entire world.
+
 * 扰乱 (rǎoluàn) — нарушать, расстраивать (вне HSK)
+
+* 扰乱 (rǎoluàn) — to disrupt, to upset (outside HSK)
 
 ---
 
@@ -30,7 +40,11 @@ Source: https://mandarinbean.com/2020-olympic-games-postponed/
 
 На данный момент ряд компаний уже приостановил маркетинговые кампании, связанные с Олимпиадой.
 
+Currently, some companies have already suspended Olympics-related marketing activities.
+
 * 营销 (yíngxiāo) — маркетинг (вне HSK)
+
+* 营销 (yíngxiāo) — marketing (outside HSK)
 
 ---
 
@@ -38,13 +52,19 @@ Source: https://mandarinbean.com/2020-olympic-games-postponed/
 
 Прямой экономический ущерб от переноса Игр оценивается примерно в 6 миллиардов долларов; серьёзные убытки понесут самые разные отрасли и компании, связанные с Олимпиадой.
 
+The direct economic loss caused by postponing the Olympics is estimated at roughly $6 billion, with various Olympics-related industries and companies suffering severe losses.
+
 ---
 
 日本曾在1964年举办过一届东京奥运会，那次奥运会给东京带来经济的飞速发展，所以日本政府为这次奥运会做了巨大的经济投入和努力，希望这一次成功的奥运会也可以为经济下行的日本带来改变。
 
 В 1964 году Япония уже принимала Олимпиаду в Токио, и тогда Игры дали мощный импульс экономическому буму, поэтому японское правительство вложило огромные средства и усилия в нынешнюю Олимпиаду в надежде, что она вновь поможет оживить замедляющуюся экономику страны.
 
+Japan previously hosted a Tokyo Olympics in 1964, which brought rapid economic growth to Tokyo, so the Japanese government invested huge funds and effort into this Olympics, hoping another successful Games could bring change to a slowing Japanese economy.
+
 * 下行 (xiàxíng) — идти на спад, замедляться (об экономике) (вне HSK)
+
+* 下行 (xiàxíng) — to decline, to slow down (of an economy) (outside HSK)
 
 ---
 

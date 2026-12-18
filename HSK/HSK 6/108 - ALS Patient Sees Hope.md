@@ -1,8 +1,8 @@
 # ALS Patient Sees Hope
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6149.mp3)
+🎧 [Audio](108%20-%20ALS%20Patient%20Sees%20Hope.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6149.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6149.mp3"></audio>
+<audio controls src="108%20-%20ALS%20Patient%20Sees%20Hope.mp3"></audio>
 
 Source: https://mandarinbean.com/als-patient-sees-hope/
 
@@ -12,14 +12,21 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Цай Лэй родился в 1978 году, занимал пост вице-президента корпорации JD.com и был успешным руководителем бизнеса.
 
+Born in 1978, Cai Lei once served as Vice President of JD Group and was a successful corporate executive.
+
 ---
 
 2019 年， 他被确诊为渐冻症。
 
 В 2019 году ему поставили диагноз БАС (боковой амиотрофический склероз).
 
+In 2019, he was diagnosed with ALS.
+
 * 确诊 (quèzhěn) — поставить точный диагноз (вне HSK)
 * 渐冻症 (jiàndòngzhèng) — боковой амиотрофический склероз (БАС) (вне HSK)
+
+* 确诊 (quèzhěn) — to confirm a diagnosis (outside HSK)
+* 渐冻症 (jiàndòngzhèng) — amyotrophic lateral sclerosis (ALS) (outside HSK)
 
 ---
 
@@ -27,11 +34,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Это редкое и беспощадное заболевание, от которого во всём мире до сих пор нет способа полного излечения.
 
+It is a rare and cruel disease for which there is still no complete cure anywhere in the world.
+
 ---
 
 确诊之后， 他的身体状况一年比一年差， 行动能力、 语言能力逐渐被疾病夺走。
 
 После постановки диагноза его состояние ухудшалось с каждым годом, а болезнь постепенно отнимала у него способность двигаться и говорить.
+
+After his diagnosis, his physical condition worsened year by year, as his mobility and speech were gradually taken away by the illness.
 
 ---
 
@@ -39,13 +50,19 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 К настоящему времени Цай Лэй борется с болезнью уже более шести лет.
 
+By now, Cai Lei has been living with the disease for over six years.
+
 ---
 
 他的四肢几乎不能活动， 不能说话， 只能依靠眼控仪与外界交流。
 
 Его конечности почти полностью обездвижены, он не может говорить и общается с окружающим миром только с помощью айтрекера — прибора, управляемого взглядом.
 
+His limbs can barely move and he cannot speak, relying solely on an eye-tracking device to communicate with the outside world.
+
 * 眼控仪 (yǎnkòngyí) — айтрекер, устройство управления взглядом (вне HSK)
+
+* 眼控仪 (yǎnkòngyí) — eye tracker, gaze-control device (outside HSK)
 
 ---
 
@@ -53,7 +70,11 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Показатели физических функций его организма упали до крайне низкого уровня — болезнь вошла в терминальную стадию.
 
+His physical function score has dropped very low, entering the late stage of the disease.
+
 * 末期 (mòqī) — терминальная (последняя) стадия (вне HSK)
+
+* 末期 (mòqī) — terminal (final) stage (outside HSK)
 
 ---
 
@@ -61,8 +82,13 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Каждый день он терпит боль, трудности с глотанием и дыханием, а по ночам может заснуть только в маске аппарата ИВЛ.
 
+Every day he has to endure pain, difficulty swallowing, and shortness of breath, and at night he must wear a ventilator to fall asleep.
+
 * 吞咽 (tūnyàn) — глотать (вне HSK)
 * 呼吸机 (hūxījī) — аппарат искусственной вентиляции лёгких (ИВЛ) (вне HSK)
+
+* 吞咽 (tūnyàn) — to swallow (outside HSK)
+* 呼吸机 (hūxījī) — ventilator (breathing machine) (outside HSK)
 
 ---
 
@@ -70,11 +96,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Несмотря на крайнюю физическую слабость, Цай Лэй не сдался.
 
+Despite being extremely weak physically, Cai Lei has chosen not to give up.
+
 ---
 
 他多次表示： 不怕死亡， 但不愿意什么都不做就离开。
 
 Он не раз говорил: «Я не боюсь смерти, но не хочу уйти, так ничего и не сделав».
+
+He has stated repeatedly: he does not fear death, but refuses to leave without doing anything.
 
 ---
 
@@ -82,13 +112,19 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 После диагноза Цай Лэй вложил почти всё своё время, силы и средства в исследования БАС.
 
+After his diagnosis, Cai Lei poured almost all of his time, energy, and money into ALS research.
+
 ---
 
 他建立了一个面向渐冻症患者的医疗数据和科研的平台， 目前已经连接了上万名病友， 为科学研究提供了大量真实数据。
 
 Он создал платформу медицинских данных и научных исследований для пациентов с БАС, которая уже объединила более десяти тысяч больных и обеспечила науку огромным массивом реальных данных.
 
+He built a medical data and scientific research platform for ALS patients that has now connected over ten thousand fellow patients, providing massive real-world data for scientific research.
+
 * 病友 (bìngyǒu) — товарищ по болезни, пациент с тем же диагнозом (вне HSK)
+
+* 病友 (bìngyǒu) — fellow patient (with the same illness) (outside HSK)
 
 ---
 
@@ -96,7 +132,11 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Этот биобанк заложил важнейшую основу для изучения причин БАС, его генетических разновидностей и разработки лекарств.
 
+This sample database laid an important foundation for studying the causes, genetic types, and drug development of ALS.
+
 * 样本库 (yàngběnkù) — база образцов, биобанк (вне HSK)
+
+* 样本库 (yàngběnkù) — sample bank, biobank (outside HSK)
 
 ---
 
@@ -104,7 +144,11 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Он также вложил десятки миллионов юаней в научные премии и стипендии, чтобы привлечь учёных и молодых исследователей к изучению редких заболеваний.
 
+He has also invested tens of millions of yuan to establish research awards and scholarships, encouraging scientists and young researchers to enter rare disease research.
+
 * 罕见病 (hǎnjiànbìng) — редкое (орфанное) заболевание (вне HSK)
+
+* 罕见病 (hǎnjiànbìng) — rare (orphan) disease (outside HSK)
 
 ---
 
@@ -112,8 +156,13 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 В сотрудничестве с китайскими учёными, врачами и фармацевтическими компаниями Цай Лэй сосредоточился на разработке препаратов для отдельных генетических форм БАС и добился передовых результатов в доклинических и клинических испытаниях.
 
+Cai Lei collaborates with Chinese scientists, doctors, and pharmaceutical companies to focus on advancing drug research for certain genetic types of ALS, achieving leading progress in preclinical and clinical trials.
+
 * 药企 (yàoqǐ) — фармацевтическая компания (вне HSK)
 * 临床试验 (línchuáng shìyàn) — клинические испытания (вне HSK)
+
+* 药企 (yàoqǐ) — pharmaceutical company (outside HSK)
+* 临床试验 (línchuáng shìyàn) — clinical trials (outside HSK)
 
 ---
 
@@ -121,11 +170,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Благодаря непрерывным исследованиям и испытаниям судьбы некоторых пациентов начали меняться.
 
+Amid ongoing research and trials, the fates of some patients have begun to change.
+
 ---
 
 29 岁的小刘就是其中一位。
 
 29-летняя Сяо Лю — одна из них.
+
+Twenty-nine-year-old Xiao Liu is one of them.
 
 ---
 
@@ -133,11 +186,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Она страдает БАС и уже два года принимает препарат, разработанный при участии команды Цай Лэя.
 
+She is an ALS patient who has been taking a drug co-developed with Cai Lei's team for two years.
+
 ---
 
 令人欣慰的是， 她的病情没有继续发展。
 
 К огромному облегчению, её болезнь перестала прогрессировать.
+
+Hearteningly, her condition has not progressed further.
 
 ---
 
@@ -145,11 +202,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Теперь Сяо Лю может вставать без опоры, жить самостоятельно, обслуживать себя и даже подрабатывать, зарабатывая себе на жизнь.
 
+Now Xiao Liu can stand up without holding onto anything, live independently, take care of herself, and even work a part-time job to earn her own money.
+
 ---
 
 她说， 自己第一次站起来的时候， 既开心又害怕。
 
 Она вспоминает, что когда впервые смогла подняться на ноги, испытала одновременно радость и страх.
+
+She said that the first time she stood up, she felt both happy and afraid.
 
 ---
 
@@ -157,11 +218,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Радость — оттого что наконец появилась надежда, а страх — от неизвестности, удастся ли удержать это состояние.
 
+Happy because she finally saw hope, and afraid because she didn't know if this condition could last.
+
 ---
 
 小刘对蔡磊说， 她不知道该怎样感谢他。
 
 Сяо Лю призналась Цай Лэю, что не знает, как отблагодарить его.
+
+Xiao Liu told Cai Lei she didn't know how to thank him.
 
 ---
 
@@ -169,11 +234,15 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Цай Лэй ответил: «Благодарность не нужна. Вы — самые счастливые пациенты за последние двести лет; обязательно берегите жизнь и проживите её достойно».
 
+Cai Lei said: No repayment is needed—you are the luckiest group of people in these two hundred years; you must cherish life and live a meaningful life.
+
 ---
 
 像小刘这样的患者不只一个。
 
 И Сяо Лю — далеко не единственная такая пациентка.
+
+Patients like Xiao Liu are not the only ones.
 
 ---
 
@@ -181,17 +250,23 @@ Source: https://mandarinbean.com/als-patient-sees-hope/
 
 Хотя о «полном излечении» пока говорить рано, нынешние препараты уже позволили стабилизировать состояние части пациентов и заметно улучшить качество их жизни.
 
+Although current drugs cannot yet be called a "complete cure," they have already stabilized some patients' conditions and significantly improved their quality of life.
+
 ---
 
 这些真实的案例， 也让很多病友重新看到了希望。
 
 Эти реальные истории вновь подарили надежду множеству других больных.
 
+These real cases have also given many fellow patients new hope.
+
 ---
 
 蔡磊自己正站在生命的边缘， 但他用有限的时间， 为无数患者争取到了未来的可能。
 
 Сам Цай Лэй стоит на самом краю жизни, но отведённым ему временем он сумел отвоевать шанс на будущее для бесчисленного множества пациентов.
+
+Cai Lei himself stands on the edge of life, yet with his limited time, he has won the possibility of a future for countless patients.
 
 ---
 

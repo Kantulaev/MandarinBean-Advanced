@@ -1,8 +1,8 @@
 # Travel to China
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Travel_to_China_-_2015.mp3)
+🎧 [Audio](120%20-%20Travel%20to%20China.mp3) · [online](https://traffic.libsyn.com/learnchinese/Travel_to_China_-_2015.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Travel_to_China_-_2015.mp3"></audio>
+<audio controls src="120%20-%20Travel%20to%20China.mp3"></audio>
 
 Source: https://mandarinbean.com/travel-to-china/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/travel-to-china/
 
 Хочешь поехать путешествовать в Китай?
 
+Do you want to travel to China?
+
 ---
 
 你觉得什么时候去最好？
 
 Как ты думаешь, в какое время года лучше всего ехать?
+
+When do you think is the best time to go?
 
 ---
 
@@ -24,7 +28,11 @@ Source: https://mandarinbean.com/travel-to-china/
 
 На этот вопрос немного сложно ответить.
 
+This question is a bit difficult.
+
 * 难 (nán) — трудный (HSK 3)
+
+* 难 (nán) — difficult (HSK 3)
 
 ---
 
@@ -32,7 +40,11 @@ Source: https://mandarinbean.com/travel-to-china/
 
 Потому что все четыре времени года — лучшее время.
 
+Because all four seasons are the best time to visit.
+
 * 四季 (sìjì) — четыре времени года (вне HSK)
+
+* 四季 (sìjì) — four seasons (outside HSK)
 
 ---
 
@@ -40,9 +52,15 @@ Source: https://mandarinbean.com/travel-to-china/
 
 Весной можно поехать в Чжэцзян и Юньнань — там много цветов и прекрасные водоёмы.
 
+In spring, you can go to Zhejiang and Yunnan; there are lots of flowers and beautiful waters there.
+
 * 春天 (chūntiān) — весна (HSK 3)
 * 花 (huā) — цветок (HSK 3)
 * 美 (měi) — красивый (вне HSK)
+
+* 春天 (chūntiān) — spring (HSK 3)
+* 花 (huā) — flower (HSK 3)
+* 美 (měi) — beautiful (outside HSK)
 
 ---
 
@@ -50,9 +68,15 @@ Source: https://mandarinbean.com/travel-to-china/
 
 Летом можно отправиться в Тибет и Внутреннюю Монголию — там есть заснеженные горы и степи.
 
+In summer, you can go to Tibet and Inner Mongolia; there are snow-capped mountains and grasslands there.
+
 * 夏天 (xiàtiān) — лето (HSK 3)
 * 雪山 (xuěshān) — снежная гора (вне HSK)
 * 草地 (cǎodì) — луг, степь (вне HSK)
+
+* 夏天 (xiàtiān) — summer (HSK 3)
+* 雪山 (xuěshān) — snowy mountain (outside HSK)
+* 草地 (cǎodì) — grassland, meadow (outside HSK)
 
 ---
 
@@ -60,8 +84,13 @@ Source: https://mandarinbean.com/travel-to-china/
 
 Осенью можно поехать в Синьцзян и Пекин — погода ни холодная, ни жаркая, а осень на севере необыкновенно красива.
 
+In autumn, you can go to Xinjiang and Beijing; the weather is neither cold nor hot, and autumn in the north is very beautiful.
+
 * 秋天 (qiūtiān) — осень (HSK 3)
 * 北方 (běifāng) — север (HSK 3)
+
+* 秋天 (qiūtiān) — autumn (HSK 3)
+* 北方 (běifāng) — the north (HSK 3)
 
 ---
 
@@ -69,15 +98,23 @@ Source: https://mandarinbean.com/travel-to-china/
 
 Зимой, если ты не любишь холод, можно поехать поплавать на Хайнань; а если любишь снег, поезжай на Северо-Восток — это настоящий снежный рай.
 
+In winter, if you don’t like very cold weather, you can go swimming in Hainan; if you like snow, you can go to the Northeast—it’s a snowy paradise.
+
 * 冬天 (dōngtiān) — зима (HSK 3)
 * 如果 (rúguǒ) — если (HSK 3)
 * 天堂 (tiāntáng) — рай (HSK 6)
+
+* 冬天 (dōngtiān) — winter (HSK 3)
+* 如果 (rúguǒ) — if (HSK 3)
+* 天堂 (tiāntáng) — paradise, heaven (HSK 6)
 
 ---
 
 你最想去哪儿？
 
 Куда тебе хочется поехать больше всего?
+
+Where do you want to go most?
 
 ---
 

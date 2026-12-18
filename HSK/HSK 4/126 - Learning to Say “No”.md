@@ -1,8 +1,8 @@
 # Learning to Say “No”
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4183.mp3)
+🎧 [Audio](126%20-%20Learning%20to%20Say%20%E2%80%9CNo%E2%80%9D.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4183.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4183.mp3"></audio>
+<audio controls src="126%20-%20Learning%20to%20Say%20%E2%80%9CNo%E2%80%9D.mp3"></audio>
 
 Source: https://mandarinbean.com/learning-to-say-no/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 В жизни нам часто приходится сталкиваться с ситуациями, когда неудобно отказать: например, кто-то признаётся в любви, приглашает на ужин, просит о помощи, или же начальник и родственники выдвигают какие-то просьбы.
 
+In daily life, we often encounter things that are hard to turn down—for example, someone confessing their feelings to you, inviting you to dinner, asking you for a favor, or a boss or relative making a request of you.
+
 * 表白 (biǎobái) — признаться в чувствах (вне HSK)
 * 领导 (lǐngdǎo) — руководитель, начальство (HSK 5)
 * 亲戚 (qīnqi) — родственник (HSK 5)
+
+* 表白 (biǎobái) — to confess one's feelings (outside HSK)
+* 领导 (lǐngdǎo) — leader, boss (HSK 5)
+* 亲戚 (qīnqi) — relative (HSK 5)
 
 ---
 
@@ -22,7 +28,11 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Многие на самом деле хотят сказать «нет», но не знают, как завести об этом разговор.
 
+Many people actually want to say 'no,' but don't know how to bring it up.
+
 * 开口 (kāikǒu) — заговорить, решиться сказать (вне HSK)
+
+* 开口 (kāikǒu) — to speak up, to bring oneself to say (outside HSK)
 
 ---
 
@@ -30,10 +40,17 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Исследования показали, что чаще всего люди используют три способа отказа: притвориться, что не понял, найти предлог или перевести тему.
 
+A survey found that people commonly use three ways to refuse: pretending not to understand, making excuses, or changing the subject.
+
 * 装作 (zhuāngzuò) — притворяться (вне HSK)
 * 借口 (jièkǒu) — предлог, отговорка (HSK 5)
 * 转移 (zhuǎnyí) — переводить, переключать (HSK 5)
 * 话题 (huàtí) — тема разговора (HSK 5)
+
+* 装作 (zhuāngzuò) — to pretend (outside HSK)
+* 借口 (jièkǒu) — excuse, pretext (HSK 5)
+* 转移 (zhuǎnyí) — to shift, to divert (HSK 5)
+* 话题 (huàtí) — topic of conversation (HSK 5)
 
 ---
 
@@ -41,9 +58,15 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 На самом деле умение вовремя сказать «нет» — признак психологической зрелости.
 
+In fact, being able to say 'no' at the right time is a sign of psychological maturity.
+
 * 心理 (xīnlǐ) — психика, психологический (HSK 5)
 * 成熟 (chéngshú) — зрелый (HSK 5)
 * 表现 (biǎoxiàn) — проявление (HSK 5)
+
+* 心理 (xīnlǐ) — psychology, psychological (HSK 5)
+* 成熟 (chéngshú) — mature (HSK 5)
+* 表现 (biǎoxiàn) — manifestation (HSK 5)
 
 ---
 
@@ -51,8 +74,13 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Преподаватель психологии Юго-Западного университета Тан Юнлун советует освоить так называемый «метод сэндвича» для отказа.
 
+Tang Yonglong, a psychology teacher at Southwest University, says we can learn a refusal method called the 'sandwich method.'
+
 * 心理学 (xīnlǐxué) — психология (вне HSK)
 * 三明治 (sānmíngzhì) — сэндвич (вне HSK)
+
+* 心理学 (xīnlǐxué) — psychology (outside HSK)
+* 三明治 (sānmíngzhì) — sandwich (outside HSK)
 
 ---
 
@@ -60,15 +88,23 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Суть метода такова: сначала сказать что-нибудь приятное, в середине изложить свою позицию, а в конце добавить тёплые, смягчающие слова.
 
+This method means saying something nice first, stating your own view in the middle, and ending with a few words that make the other person feel comfortable.
+
 ---
 
 这样可以减少伤害， 让对方理解你的想法。 下面是这个方法的三个步骤。
 
 Так можно сгладить обиду и помочь собеседнику вас понять. Вот три шага этого метода.
 
+Doing so reduces hurt feelings and helps the other person understand your perspective. Below are the three steps of this method.
+
 * 伤害 (shānghài) — ранить, причинять вред/обиду (HSK 5)
 * 对方 (duìfāng) — собеседник, другая сторона (HSK 5)
 * 步骤 (bùzhòu) — шаг, этап (HSK 6)
+
+* 伤害 (shānghài) — to hurt, to offend (HSK 5)
+* 对方 (duìfāng) — the other person, interlocutor (HSK 5)
+* 步骤 (bùzhòu) — step, stage (HSK 6)
 
 ---
 
@@ -76,8 +112,13 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Сначала выразите признательность. Можно сказать: «Спасибо, что вспомнил обо мне». Такие слова показывают, что вы цените доверие собеседника и дорожите вашими отношениями.
 
+First, show affirmation. You can say, 'Thank you for thinking of me.' Words like this show you recognize that the other person trusts you and also indicate that you value the relationship.
+
 * 信任 (xìnrèn) — доверять, доверие (HSK 5)
 * 珍惜 (zhēnxī) — дорожить, беречь (HSK 5)
+
+* 信任 (xìnrèn) — to trust, trust (HSK 5)
+* 珍惜 (zhēnxī) — to cherish, to value (HSK 5)
 
 ---
 
@@ -85,11 +126,15 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Это даст человеку почувствовать ваше доброжелательное отношение.
 
+This lets the other person feel your friendliness.
+
 ---
 
 然后说出自己的困难， 比如： “ 我现在有一些经济问题” 、 “ 最近太忙了” 、 “ 我实在没有时间” 、 “ 我已经有别的安排了” 等。
 
 Затем объясните свои трудности, например: «У меня сейчас финансовые затруднения», «В последнее время слишком много дел», «У меня действительно нет времени» или «У меня уже другие планы».
+
+Then explain your own difficulty—for example: 'I'm having some financial trouble right now,' 'I've been too busy lately,' 'I really don't have time,' or 'I already have other plans.'
 
 ---
 
@@ -97,7 +142,11 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Если озвучить реальное положение дел, собеседник поймёт, что вы не просто отмахнулись, а серьёзно всё обдумали.
 
+Sharing your real situation makes the other person feel you aren't refusing casually, but have thought it through carefully.
+
 * 真实 (zhēnshí) — подлинный, реальный (HSK 5)
+
+* 真实 (zhēnshí) — genuine, real (HSK 5)
 
 ---
 
@@ -105,8 +154,13 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 В завершение выскажите доброе пожелание или предложите альтернативу, например: «Если позже понадобится помощь в другом деле, посмотрю, смогу ли выручить». Это сохранит лицо собеседнику и сбережёт ваши отношения.
 
+Finally, express good wishes or offer another option, such as: 'If there's something else you need help with in the future, I'll see if I can help.' This protects the other person's pride and keeps your relationship intact.
+
 * 祝福 (zhùfú) — добрые пожелания (HSK 5)
 * 面子 (miànzi) — «лицо», достоинство, репутация (HSK 5)
+
+* 祝福 (zhùfú) — good wishes (HSK 5)
+* 面子 (miànzi) — face, dignity, reputation (HSK 5)
 
 ---
 
@@ -114,8 +168,13 @@ Source: https://mandarinbean.com/learning-to-say-no/
 
 Научившись так выражать свою позицию, вы не только добьётесь понимания от окружающих, но и будете увереннее справляться со сложностями в общении.
 
+Learning to express your thoughts this way not only helps others understand you, but also lets you face difficulties in interpersonal relationships with greater confidence.
+
 * 面对 (miànduì) — сталкиваться с, встречать (HSK 5)
 * 人际关系 (rénjì guānxi) — межличностные отношения (вне HSK)
+
+* 面对 (miànduì) — to face (HSK 5)
+* 人际关系 (rénjì guānxi) — interpersonal relationships (outside HSK)
 
 ---
 

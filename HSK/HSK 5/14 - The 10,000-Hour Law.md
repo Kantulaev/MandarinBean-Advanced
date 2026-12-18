@@ -1,8 +1,8 @@
 # The 10,000-Hour Law
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_10000-Hour_Law_-_5071.mp3)
+🎧 [Audio](14%20-%20The%2010%2C000-Hour%20Law.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_10000-Hour_Law_-_5071.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_10000-Hour_Law_-_5071.mp3"></audio>
+<audio controls src="14%20-%20The%2010%2C000-Hour%20Law.mp3"></audio>
 
 Source: https://mandarinbean.com/the-10000-hour-law/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Правило десяти тысяч часов гласит: чтобы стать экспертом мирового уровня в какой-либо области, нужно посвятить практике около десяти тысяч часов.
 
+The 10,000-hour rule: to become a world-class expert in a field, you need to spend roughly ten thousand hours practicing.
+
 * 定律 (dìnglǜ) — закон, правило (вне HSK)
+
+* 定律 (dìnglǜ) — law, rule (outside HSK)
 
 ---
 
@@ -20,11 +24,15 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Другого пути нет: если хочешь добиться успеха, эти часы придётся отработать.
 
+There is no other way—if you want to succeed, you must put in those hours.
+
 ---
 
 那么，你应该把这一万个小时花在哪里呢？这个问题很重要，因为一万个小时是很长的一段时间。
 
 Но на что именно потратить эти десять тысяч часов? Вопрос крайне важный, ведь это огромный отрезок времени.
+
+So where should you spend those ten thousand hours? This question is crucial, because ten thousand hours is a very long stretch of time.
 
 ---
 
@@ -32,11 +40,15 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Если заниматься по 4 часа в день 6 дней в неделю, на достижение этой отметки уйдёт целых 8 лет.
 
+If you practice 4 hours a day, 6 days a week, it takes 8 years to reach ten thousand hours.
+
 ---
 
 你要付出这么多的时间，你就必须选好方向，选择最合适的方向。
 
 Раз предстоит вложить столько времени, нужно тщательно выбрать верное, наиболее подходящее направление.
+
+To invest that much time, you must choose your direction well—pick the direction that suits you best.
 
 ---
 
@@ -44,14 +56,21 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Ответив на следующие три вопроса, вы сможете определить свой путь.
 
+If you can answer the three questions below, you can find your direction.
+
 ---
 
 1.你过去都把时间花在了哪里？演奏音乐？攀岩？还是写文章？因为你已经花了一部分时间了，那么你只需要把一万个小时中剩下的那部分时间用上去就可以了。
 
 1. На что вы тратили время раньше — играли на музыкальных инструментах, занимались скалолазанием или писали статьи? Часть пути уже пройдена, так что вам останется добрать недостающие часы.
 
+1. Where have you spent your time in the past? Playing music? Rock climbing? Or writing articles? Since you've already invested part of the time, you only need to put in the remaining hours of the ten thousand.
+
 * 演奏 (yǎnzòu) — исполнять (музыку) (HSK 6)
 * 攀岩 (pānyán) — скалолазание (вне HSK)
+
+* 演奏 (yǎnzòu) — to perform (music) (HSK 6)
+* 攀岩 (pānyán) — rock climbing (outside HSK)
 
 ---
 
@@ -59,14 +78,21 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Разница лишь в том, что теперь вы вкладываете время в эту сферу осознанно и целенаправленно, а значит, и отдача будет выше.
 
+The difference is that now you are consciously and deliberately devoting time to a specific field, so the results will be better too.
+
 ---
 
 2.你最感兴趣的是什么？事实上，兴趣就是一万个小时天才理论的秘密，因为很多人都在达到这个数量级之前就放弃了。
 
 2. Что интересует вас больше всего? На деле именно интерес — главный секрет теории «десяти тысяч часов», ведь большинство сдаётся задолго до этой отметки.
 
+2. What interests you most? In fact, interest is the secret behind the 10,000-hour genius theory, because many people give up before reaching that order of magnitude.
+
 * 天才 (tiāncái) — гений, выдающийся талант (HSK 6)
 * 数量级 (shùliàngjí) — порядок величин, масштаб (вне HSK)
+
+* 天才 (tiāncái) — genius, prodigy (HSK 6)
+* 数量级 (shùliàngjí) — order of magnitude, scale (outside HSK)
 
 ---
 
@@ -74,7 +100,11 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Лишь немногие способны выдержать десять тысяч часов — и именно они становятся мастерами мирового класса.
 
+Only a small fraction of people can stick with it for ten thousand hours, and they become world-class masters.
+
 * 高手 (gāoshǒu) — мастер, ас, профи (вне HSK)
+
+* 高手 (gāoshǒu) — master, expert, ace (outside HSK)
 
 ---
 
@@ -82,8 +112,13 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 Чтобы не бросить начатое, крайне важно заниматься любимым делом: оно поможет преодолеть трудности и побороть скуку.
 
+To help yourself persist for ten thousand hours, doing what interests you is vital: it helps you pull through hard patches and conquer boredom.
+
 * 渡过难关 (dùguò nánguān) — преодолеть трудности/кризис (вне HSK)
 * 战胜 (zhànshèng) — победить, одолеть (HSK 6)
+
+* 渡过难关 (dùguò nánguān) — to pull through a difficult period / crisis (outside HSK)
+* 战胜 (zhànshèng) — to defeat, to overcome (HSK 6)
 
 ---
 
@@ -91,14 +126,21 @@ Source: https://mandarinbean.com/the-10000-hour-law/
 
 3. Чем вас наделила ваша эпоха? Какие возможности принесло время, в которое вы родились, и какие шансы открывает сегодняшняя среда?
 
+3. What did the era you live in endow you with? What chances did the era you were born into bring you? And what opportunities has today's social environment created for you?
+
 * 赋予 (fùyǔ) — наделить, даровать (HSK 6)
 * 机遇 (jīyù) — благоприятная возможность, шанс (HSK 6)
+
+* 赋予 (fùyǔ) — to endow, to bestow (HSK 6)
+* 机遇 (jīyù) — opportunity, chance (HSK 6)
 
 ---
 
 你需要对自己选择的方向有信心，要相信最终这些小的点都会连成线。
 
 Нужно верить в выбранный путь и знать, что в конце концов все отдельные точки соединятся в единую линию.
+
+You need confidence in the direction you choose, and trust that all these small dots will eventually connect into a line.
 
 ---
 

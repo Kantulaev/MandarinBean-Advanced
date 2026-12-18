@@ -1,8 +1,8 @@
 # Working in open office space
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Working_in_open_office_space_-_5028.mp3)
+🎧 [Audio](45%20-%20Working%20in%20open%20office%20space.mp3) · [online](https://traffic.libsyn.com/learnchinese/Working_in_open_office_space_-_5028.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Working_in_open_office_space_-_5028.mp3"></audio>
+<audio controls src="45%20-%20Working%20in%20open%20office%20space.mp3"></audio>
 
 Source: https://mandarinbean.com/working-in-open-office-space/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/working-in-open-office-space/
 
 Сейчас в Китае всё больше малых и средних предприятий отказываются от традиционных офисов и выбирают офисы открытого типа.
 
+Nowadays in China, more and more small and medium-sized enterprises are abandoning traditional offices and choosing open-plan office spaces.
+
 * 开放式 (kāifàngshì) — открытого типа (о планировке, системе) (вне HSK)
+
+* 开放式 (kāifàngshì) — open-plan (layout, system) (outside HSK)
 
 ---
 
@@ -20,11 +24,15 @@ Source: https://mandarinbean.com/working-in-open-office-space/
 
 Но действительно ли работа в открытом офисе усиливает общение и сотрудничество?
 
+But does working in an open office really increase communication and collaboration?
+
 ---
 
 科学家对这个问题进行了研究，结果表明，这种现代办公室可能并没有你想的那么好。
 
 Учёные исследовали этот вопрос, и результаты показали, что такой современный офис, возможно, вовсе не так хорош, как принято думать.
+
+Scientists studied this question, and the results show that this modern office may not be as good as you think.
 
 ---
 
@@ -32,7 +40,11 @@ Source: https://mandarinbean.com/working-in-open-office-space/
 
 В ходе эксперимента живое общение сотрудников лицом к лицу сократилось более чем на 70%, тогда как количество отправляемых электронных писем выросло примерно на 20–50%.
 
+In the research experiment, face-to-face social interaction among employees dropped by over 70%, while the number of emails sent increased by roughly 20% to 50%.
+
 * 互动 (hùdòng) — взаимодействие (HSK 6)
+
+* 互动 (hùdòng) — interaction (HSK 6)
 
 ---
 
@@ -40,7 +52,11 @@ Source: https://mandarinbean.com/working-in-open-office-space/
 
 Таким образом, работая в пространстве, где каждый может видеть тебя, люди на самом деле не тратят больше времени на общение и совместную работу, а пытаются всеми способами защитить свою приватность.
 
+So in fact, working in a space where everyone can see you, people do not spend more time communicating and collaborating, but instead try various ways to protect their privacy.
+
 * 试图 (shìtú) — пытаться, стараться (HSK 6)
+
+* 试图 (shìtú) — to try, to attempt (HSK 6)
 
 ---
 
@@ -48,14 +64,21 @@ Source: https://mandarinbean.com/working-in-open-office-space/
 
 Это также может негативно сказываться на психологическом состоянии сотрудников, снижая их удовлетворённость, уровень концентрации и чувство личного пространства на рабочем месте.
 
+It may also negatively affect employees' psychology, lowering employee satisfaction, attention levels, and sense of workplace privacy.
+
 * 负面 (fùmiàn) — негативный, отрицательный (вне HSK)
 * 私密 (sīmì) — личный, приватный (вне HSK)
+
+* 负面 (fùmiàn) — negative (outside HSK)
+* 私密 (sīmì) — private, personal (outside HSK)
 
 ---
 
 但是公司现在还是更喜欢这种开放式的办公方式，毕竟可以省很多钱。
 
 Однако компании всё равно предпочитают такой открытый формат офиса, ведь он позволяет сэкономить немало денег.
+
+However, companies still prefer this open-plan office style, because after all it saves a lot of money.
 
 ---
 

@@ -1,8 +1,8 @@
 # Smart Policeman
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Smart_Policeman-2052.mp3)
+🎧 [Audio](39%20-%20Smart%20Policeman.mp3) · [online](https://traffic.libsyn.com/learnchinese/Smart_Policeman-2052.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Smart_Policeman-2052.mp3"></audio>
+<audio controls src="39%20-%20Smart%20Policeman.mp3"></audio>
 
 Source: https://mandarinbean.com/smart-policeman/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/smart-policeman/
 
 Однажды три дамы пришли в полицейский участок из-за какого-то пустяка.
 
+One day, three ladies came to the police station over a small matter.
+
 * 位 (wèi) — вежливое счётное слово для людей (HSK 3)
 * 女士 (nǚshì) — дама, госпожа (HSK 5)
 * 警察局 (jǐngchájú) — полицейский участок (вне HSK)
+
+* 位 (wèi) — polite measure word for people (HSK 3)
+* 女士 (nǚshì) — lady, madam (HSK 5)
+* 警察局 (jǐngchájú) — police station (outside HSK)
 
 ---
 
@@ -22,11 +28,19 @@ Source: https://mandarinbean.com/smart-policeman/
 
 Они так яростно ссорились и ни одна не давала другой сказать первой, что никто не знал, что делать.
 
+They argued fiercely; none of them would let another speak first, and nobody knew what to do.
+
 * 吵 (chǎo) — ссориться, шуметь (HSK 4)
 * 厉害 (lìhai) — сильный, яростный (HSK 4)
 * 别人 (biérén) — другие (HSK 3)
 * 先 (xiān) — сначала, первым (HSK 3)
 * 办法 (bànfǎ) — способ, выход (HSK 3)
+
+* 吵 (chǎo) — to quarrel, to make noise (HSK 4)
+* 厉害 (lìhai) — fierce, intense (HSK 4)
+* 别人 (biérén) — others (HSK 3)
+* 先 (xiān) — first (HSK 3)
+* 办法 (bànfǎ) — method, way out (HSK 3)
 
 ---
 
@@ -34,7 +48,11 @@ Source: https://mandarinbean.com/smart-policeman/
 
 Тогда находчивый Джерри спросил: «Погодите спорить, кто будет говорить первой?»
 
+Just then, clever Jerry asked, “Stop arguing for a moment—who should speak first?”
+
 * 聪明 (cōngming) — умный, находчивый (HSK 3)
+
+* 聪明 (cōngming) — clever, resourceful (HSK 3)
 
 ---
 
@@ -42,7 +60,11 @@ Source: https://mandarinbean.com/smart-policeman/
 
 Каждая из трёх дам считала себя правой и хотела высказаться первой.
 
+All three ladies thought they were right and all wanted to speak first.
+
 * 自己 (zìjǐ) — сама, себя (HSK 3)
+
+* 自己 (zìjǐ) — herself, oneself (HSK 3)
 
 ---
 
@@ -50,7 +72,11 @@ Source: https://mandarinbean.com/smart-policeman/
 
 Джерри сказал: «Тогда пусть первой говорит самая старшая из вас».
 
+Jerry said, “Then let the oldest one among you speak first.”
+
 * 中间 (zhōngjiān) — среди, между (HSK 3)
+
+* 中间 (zhōngjiān) — among, between (HSK 3)
 
 ---
 
@@ -58,7 +84,11 @@ Source: https://mandarinbean.com/smart-policeman/
 
 Как только он это сказал, в комнате сразу воцарилась тишина.
 
+After he finished speaking, the room went quiet.
+
 * 安静 (ānjìng) — тихий, спокойный (HSK 3)
+
+* 安静 (ānjìng) — quiet, calm (HSK 3)
 
 ---
 

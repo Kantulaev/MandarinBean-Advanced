@@ -1,8 +1,8 @@
 # The distraction factors in office
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/The_distraction_factors_in_office_-_6065.mp3)
+🎧 [Audio](51%20-%20The%20distraction%20factors%20in%20office.mp3) · [online](https://traffic.libsyn.com/learnchinese/The_distraction_factors_in_office_-_6065.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/The_distraction_factors_in_office_-_6065.mp3"></audio>
+<audio controls src="51%20-%20The%20distraction%20factors%20in%20office.mp3"></audio>
 
 Source: https://mandarinbean.com/the-distraction-factors-in-office/
 
@@ -12,8 +12,13 @@ Source: https://mandarinbean.com/the-distraction-factors-in-office/
 
 При работе в офисе больше всего отвлекает не температура воздуха и не уличный шум машин, а мы сами.
 
+When working in an office, what distracts us most isn't the room temperature or traffic noise outside—it's ourselves.
+
 * 分心 (fēnxīn) — отвлекаться, терять сосредоточенность (вне HSK)
 * 室温 (shìwēn) — комнатная температура (вне HSK)
+
+* 分心 (fēnxīn) — to get distracted, to lose focus (outside HSK)
+* 室温 (shìwēn) — room temperature (outside HSK)
 
 ---
 
@@ -21,8 +26,13 @@ Source: https://mandarinbean.com/the-distraction-factors-in-office/
 
 Одна исследовательская компания провела глобальный опрос об офисной среде и отвлекающих факторах среди 5150 сотрудников, проработавших в офисе не менее трёх дней: 76% респондентов заявили, что громкие телефонные разговоры коллег создают средний, высокий или критический уровень помех — и это оказался самый часто упоминаемый раздражитель.
 
+A research firm conducted a global survey on office design and distractions, interviewing 5,150 employees who worked in corporate environments for at least three days a week; the results showed that 76% of respondents said colleagues talking loudly on the phone in the office causes moderate-to-high or extremely high levels of distraction, making it the most frequently cited source of distraction in the survey.
+
 * 受访者 (shòufǎngzhě) — респондент, участник опроса (вне HSK)
 * 干扰源 (gānrǎoyuán) — источник помех/раздражения (вне HSK)
+
+* 受访者 (shòufǎngzhě) — respondent, survey participant (outside HSK)
+* 干扰源 (gānrǎoyuán) — source of distraction / annoyance (outside HSK)
 
 ---
 
@@ -30,11 +40,15 @@ Source: https://mandarinbean.com/the-distraction-factors-in-office/
 
 65% опрошенных указали, что работе мешают разговоры коллег рядом.
 
+65% of respondents noted that colleagues talking nearby interferes with their work.
+
 ---
 
 26%的人认为磨咖啡的声音会造成中度至极高水平的干扰，46%的人反映他们会因办公室里的宠物而分心，53%的人表示来访的儿童会造成中度至极高水平的干扰。
 
 26% считают ощутимой помехой шум кофемолки, 46% признались, что отвлекаются на офисных питомцев, а 53% отметили, что приходящие в офис дети серьёзно мешают работе.
+
+26% said the sound of grinding coffee causes moderate to extremely high distraction, 46% reported being distracted by pets in the office, and 53% said visiting children cause moderate to extremely high distraction.
 
 ---
 
@@ -42,7 +56,11 @@ Source: https://mandarinbean.com/the-distraction-factors-in-office/
 
 Всё больше людей начинают выступать против концепции офисов открытого типа (опенспейсов).
 
+More and more people are beginning to push back against open-plan office designs.
+
 * 开放式办公室 (kāifàngshì bàngōngshì) — офис открытого типа, опенспейс (вне HSK)
+
+* 开放式办公室 (kāifàngshì bàngōngshì) — open-plan office (outside HSK)
 
 ---
 
@@ -50,17 +68,23 @@ Source: https://mandarinbean.com/the-distraction-factors-in-office/
 
 Исследования показали, что опенспейсы приводят к сокращению личного взаимодействия и снижению продуктивности, особенно среди сотрудников творческих профессий.
 
+Research found that open-plan offices lead to less face-to-face collaboration and lower productivity, especially for those engaged in creative work.
+
 ---
 
 不过，工作时受到干扰不是开放式办公室才存在的问题。
 
 Впрочем, проблема отвлечения на рабочем месте свойственна не только открытым офисам.
 
+However, being distracted at work is not a problem exclusive to open-plan offices.
+
 ---
 
 此次调查中只有61%的人称在开放式办公室里工作，但所有受访者中有98%的人表示自己在工作时受到了干扰。
 
 В этом опросе лишь 61% участников работали в опенспейсах, но 98% всех респондентов сообщили, что сталкиваются с отвлекающими факторами во время работы.
+
+Only 61% of respondents in the survey said they worked in an open-plan office, yet 98% of all respondents reported being distracted while working.
 
 ---
 

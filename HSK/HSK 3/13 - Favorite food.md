@@ -1,8 +1,8 @@
 # Favorite food
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3139.mp3)
+🎧 [Audio](13%20-%20Favorite%20food.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3139.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3139.mp3"></audio>
+<audio controls src="13%20-%20Favorite%20food.mp3"></audio>
 
 Source: https://mandarinbean.com/favorite-food/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/favorite-food/
 
 В нашей семье три человека, и у каждого есть своя любимая еда.
 
+In our family of three, each of us has our own favorite foods.
+
 * 食物 (shíwù) — еда, пища (HSK 5)
+
+* 食物 (shíwù) — food (HSK 5)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/favorite-food/
 
 Я люблю овощи, особенно острую пищу, но не люблю рис.
 
+I like eating vegetables and especially spicy food, but I don't like eating rice.
+
 * 蔬菜 (shūcài) — овощи (HSK 5)
 * 辣 (là) — острый (HSK 4)
+
+* 蔬菜 (shūcài) — vegetables (HSK 5)
+* 辣 (là) — spicy (HSK 4)
 
 ---
 
@@ -29,7 +38,11 @@ Source: https://mandarinbean.com/favorite-food/
 
 Мой муж любит не только овощи, но и мясо.
 
+My husband not only likes eating vegetables, he also likes eating meat.
+
 * 不但 (bùdàn) — не только (HSK 4)
+
+* 不但 (bùdàn) — not only (HSK 4)
 
 ---
 
@@ -37,7 +50,11 @@ Source: https://mandarinbean.com/favorite-food/
 
 Однако он не переносит острое и любит только лёгкую, нежирную еду.
 
+However, he can't eat spicy food and only likes mild dishes.
+
 * 清淡 (qīngdàn) — лёгкий, неострый, пресный (о пище) (HSK 5)
+
+* 清淡 (qīngdàn) — light, mild, bland (of food) (HSK 5)
 
 ---
 
@@ -45,17 +62,23 @@ Source: https://mandarinbean.com/favorite-food/
 
 Наш ребёнок больше всего любит сладкое: хлеб, пирожные и фрукты — его главные лакомства.
 
+Our child likes sweet things best—bread, cake, and fruit are all his favorites.
+
 ---
 
 但是我们也很担心，因为他总是不喜欢吃肉和蔬菜，每次只能吃一点儿。
 
 Но мы очень переживаем, потому что он совсем не любит мясо и овощи и каждый раз съедает лишь чуть-чуть.
 
+But we are also very worried, because he never likes eating meat or vegetables and only eats a tiny bit each time.
+
 ---
 
 怎么才能让孩子多吃健康的食物呢？
 
 Как же приучить ребёнка есть больше здоровой пищи?
+
+How can we get our child to eat more healthy foods?
 
 ---
 

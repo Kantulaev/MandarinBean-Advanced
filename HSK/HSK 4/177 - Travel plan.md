@@ -1,8 +1,8 @@
 # Travel plan
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4167.mp3)
+🎧 [Audio](177%20-%20Travel%20plan.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4167.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4167.mp3"></audio>
+<audio controls src="177%20-%20Travel%20plan.mp3"></audio>
 
 Source: https://mandarinbean.com/travel-plan/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Далун, куда ты ездил на каникулах?
 
+Su Nan: Dalong, where did you go over the holiday?
+
 * 假期 (jiàqī) — каникулы, отпуск (HSK 5)
+
+* 假期 (jiàqī) — vacation, holiday (HSK 5)
 
 ---
 
@@ -20,11 +24,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Далун: Я ездил в Шанхай. У меня двое друзей оттуда, так что погостил там несколько дней.
 
+Dalong: I went to Shanghai. I have two friends who are Shanghainese, so I went to Shanghai to hang out for a few days.
+
 ---
 
 苏南：上海怎么样？
 
 Сунань: И как тебе Шанхай?
+
+Su Nan: How was Shanghai?
 
 ---
 
@@ -32,11 +40,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Далун: Очень красивый город, и шанхайская кухня отличная.
 
+Dalong: Pretty beautiful. Shanghainese food is delicious too.
+
 ---
 
 苏南：那里的天气怎么样？
 
 Сунань: А как там погода?
+
+Su Nan: What was the weather like there?
 
 ---
 
@@ -44,11 +56,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Далун: Погода была отличная, каждый день солнечно. Но, как и в Сиане, очень жарко.
 
+Dalong: The weather was great—sunny every day. But just like Xi'an, it was very hot too.
+
 ---
 
 苏南：那你还去了别的地方吗？
 
 Сунань: А в других местах ты ещё побывал?
+
+Su Nan: Did you go anywhere else as well?
 
 ---
 
@@ -56,7 +72,11 @@ Source: https://mandarinbean.com/travel-plan/
 
 Далун: Конечно! Съездил в Шаньдун, поднялся на знаменитую гору Тайшань. Там услышал, как красив Синьцзян, и отправился к Огненным горам, посмотрел пустыню и даже море!
 
+Dalong: Of course! I went to Shandong and climbed the famous Mount Tai. In Shandong I heard Xinjiang is very beautiful, so I went to Xinjiang's Flaming Mountains, saw the desert, and even saw a sea!
+
 * 沙漠 (shāmò) — пустыня (HSK 5)
+
+* 沙漠 (shāmò) — desert (HSK 5)
 
 ---
 
@@ -64,13 +84,19 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Разве в Синьцзяне есть море?
 
+Su Nan: Xinjiang has a sea?
+
 ---
 
 大龙：不是真的海，是花海。新疆的草原上有很多花，从远处看就像海一样。
 
 Далун: Не настоящее, а море цветов! В синьцзянских степях столько цветов, что издалека они выглядят точь-в-точь как море.
 
+Dalong: Not a real sea—a sea of flowers. There are tons of flowers on Xinjiang's grasslands, and from afar they look just like an ocean.
+
 * 草原 (cǎoyuán) — степь, луг (HSK 5)
+
+* 草原 (cǎoyuán) — grassland, steppe (HSK 5)
 
 ---
 
@@ -78,11 +104,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Вот оно что! Здорово же ты провёл каникулы.
 
+Su Nan: So that's how it was. You really had a great time this holiday.
+
 ---
 
 大龙：是啊！你这个假期去哪儿了？
 
 Далун: Да уж! А ты куда ездил?
+
+Dalong: Yeah! Where did you go over the holiday?
 
 ---
 
@@ -90,11 +120,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Я никуда не ездил, всё время оставался в Сиане.
 
+Su Nan: I didn't go anywhere—I stayed in Xi'an the whole time.
+
 ---
 
 大龙：为什么？
 
 Далун: Почему?
+
+Dalong: Why?
 
 ---
 
@@ -102,11 +136,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Ко мне скоро приедут родители, вот я и решил дождаться их, чтобы попутешествовать вместе.
 
+Su Nan: My parents are coming to visit me, so I wanted to wait until they arrive to go travel together.
+
 ---
 
 大龙：他们什么时候来？
 
 Далун: Когда они приезжают?
+
+Dalong: When are they coming?
 
 ---
 
@@ -114,11 +152,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Двенадцатого числа этого месяца. Они пробудут в Китае две недели.
 
+Su Nan: On the twelfth of this month. They're going to travel around China for two weeks.
+
 ---
 
 大龙：你打算带他们去哪里玩儿？
 
 Далун: Куда собираешься их свозить?
+
+Dalong: Where do you plan to take them?
 
 ---
 
@@ -126,11 +168,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Ещё не решил. Ты был в Пекине? Как думаешь, стоит свозить их туда на Великую стену?
 
+Su Nan: I haven't decided yet. Have you been to Beijing? What do you think about taking them to Beijing to climb the Great Wall?
+
 ---
 
 大龙：我去过北京。北京好是好，不过现在北京热得很，秋天去北京比较好。
 
 Далун: Был. Пекин хорош, но сейчас там жутко жарко — туда лучше ехать осенью.
+
+Dalong: I've been to Beijing. Beijing is nice and all, though it's super hot in Beijing right now—autumn is a better time to go to Beijing.
 
 ---
 
@@ -138,11 +184,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Куда же тогда лучше поехать?
 
+Su Nan: Then where would be a good place to visit?
+
 ---
 
 大龙：你去过云南吗？
 
 Далун: Ты бывал в Юньнани?
+
+Dalong: Have you been to Yunnan?
 
 ---
 
@@ -150,11 +200,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Не был. Как там?
 
+Su Nan: No, I haven't. How is it there?
+
 ---
 
 大龙：我去过昆明、丽江和香格里拉。特别是洱海，非常美。云南不光天气好，而且风景也很漂亮。
 
 Далун: Я был в Куньмине, Лицзяне и Шангри-Ла. Особенно прекрасно озеро Эрхай. В Юньнани не только чудесная погода, но и потрясающие пейзажи.
+
+Dalong: I've been to Kunming, Lijiang, and Shangri-La. Erhai Lake in particular is gorgeous. Yunnan not only has great weather, but also very beautiful scenery.
 
 ---
 
@@ -162,7 +216,11 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Я тоже слышал, что в Юньнани отличный климат и туда ездит много туристов.
 
+Su Nan: I've heard Yunnan's climate is nice too, and lots of people go there for travel.
+
 * 气候 (qìhòu) — климат (HSK 5)
+
+* 气候 (qìhòu) — climate (HSK 5)
 
 ---
 
@@ -170,7 +228,11 @@ Source: https://mandarinbean.com/travel-plan/
 
 Далун: Куньмин называют «Городом вечной весны», потому что зимой там не холодно, а летом не жарко — климат просто идеальный. В Юньнани есть и озёра, и снежные горы, и леса, и множество национальных меньшинств. А ещё там очень вкусная еда.
 
+Dalong: Kunming is called the 'Spring City' because Kunming isn't cold in winter and isn't hot in summer—its climate is wonderful. Yunnan not only has lakes, snow-capped mountains, and forests, it also has many ethnic minorities. Oh, and the food there is delicious too.
+
 * 少数民族 (shǎoshù mínzú) — национальные меньшинства (вне HSK)
+
+* 少数民族 (shǎoshù mínzú) — ethnic minorities (outside HSK)
 
 ---
 
@@ -178,11 +240,15 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Звучит замечательно! Значит, повезу родителей в Юньнань. А куда ты собираешься на зимние каникулы?
 
+Su Nan: That sounds awesome! This time I'll take my parents to Yunnan. Where do you plan to go over winter break?
+
 ---
 
 大龙：冬天我打算去东北。
 
 Далун: Зимой планирую поехать на северо-восток Китая.
+
+Dalong: In winter I plan to go to the Northeast.
 
 ---
 
@@ -190,14 +256,21 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: На северо-восток? В какой город?
 
+Su Nan: The Northeast? Which city?
+
 ---
 
 大龙：我打算先去哈尔滨看冰雕，哈尔滨的冰雕很有名；然后再从哈尔滨去吉林的长白山滑雪，听说那儿的雪景也很美。
 
 Далун: Сначала хочу поехать в Харбин посмотреть знаменитые ледяные скульптуры, а потом оттуда — в Цзилинь, покататься на лыжах в горах Чанбайшань: говорят, снежные пейзажи там необыкновенные.
 
+Dalong: First I plan to go to Harbin to see the ice sculptures—Harbin's ice sculptures are very famous; then from Harbin I'll go to Changbai Mountain in Jilin to ski—I heard the snowy scenery there is also breathtaking.
+
 * 冰雕 (bīngdiāo) — ледяная скульптура (вне HSK)
 * 滑雪 (huáxuě) — кататься на лыжах (вне HSK)
+
+* 冰雕 (bīngdiāo) — ice sculpture (outside HSK)
+* 滑雪 (huáxuě) — to ski (outside HSK)
 
 ---
 
@@ -205,7 +278,11 @@ Source: https://mandarinbean.com/travel-plan/
 
 Сунань: Да ты теперь знаешь города Китая как свои пять пальцев!
 
+Su Nan: You really know China's cities like the back of your hand now.
+
 * 了如指掌 (liǎorú-zhǐzhǎng) — знать как свои пять пальцев (вне HSK)
+
+* 了如指掌 (liǎorú-zhǐzhǎng) — to know like the back of one's hand (outside HSK)
 
 ---
 
@@ -213,13 +290,19 @@ Source: https://mandarinbean.com/travel-plan/
 
 Далун: Да что ты, есть ещё полно мест, где я не бывал! Ну как, поедешь со мной на зимние каникулы?
 
+Dalong: Not at all, there are still lots of places I haven't been. How about it—do you want to come travel with me over winter break?
+
 ---
 
 苏南：好啊！泰国一年四季都很热，我趁这次机会去看看雪。
 
 Сунань: С радостью! В Таиланде круглый год жара — воспользуюсь случаем посмотреть на снег.
 
+Su Nan: Sure! Thailand is hot all year round, so I'll take this opportunity to go see the snow.
+
 * 趁 (chèn) — воспользоваться (случаем) (HSK 5)
+
+* 趁 (chèn) — to take advantage of (an opportunity) (HSK 5)
 
 ---
 

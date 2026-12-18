@@ -1,8 +1,8 @@
 # Shoulder
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Shoulders_-3081.mp3)
+🎧 [Audio](95%20-%20Shoulder.mp3) · [online](https://traffic.libsyn.com/learnchinese/Shoulders_-3081.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Shoulders_-3081.mp3"></audio>
+<audio controls src="95%20-%20Shoulder.mp3"></audio>
 
 Source: https://mandarinbean.com/shoulder/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/shoulder/
 
 Когда я была совсем маленькой, я считала самой важной частью тела глаза, ведь ими можно видеть голубое небо, белые облака и тех, кого мы любим.
 
+When I was very little, I thought the most important part of the body was the eyes, because eyes can see the blue sky, white clouds, and the people we love.
+
 * 部位 (bùwèi) — часть тела, участок (вне HSK)
+
+* 部位 (bùwèi) — part (of the body), area (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/shoulder/
 
 Бабушка сказала: «Но ведь в мире живёт много незрячих людей».
 
+Grandma said: There are many blind people in this world.
+
 * 盲人 (mángrén) — слепой человек (вне HSK)
+
+* 盲人 (mángrén) — blind person (outside HSK)
 
 ---
 
@@ -28,7 +36,11 @@ Source: https://mandarinbean.com/shoulder/
 
 Позже я занялась музыкой и решила, что самое важное — уши или рот, ведь уши слышат прекраснейшие звуки мира, а рот поёт чудесные песни.
 
+Later, I began studying music, and I thought the most important part of the body was the ears or the mouth, because ears can hear the most beautiful sounds in the world, and the mouth can sing lovely songs.
+
 * 嘴 (zuǐ) — рот (HSK 5)
+
+* 嘴 (zuǐ) — mouth (HSK 5)
 
 ---
 
@@ -36,7 +48,11 @@ Source: https://mandarinbean.com/shoulder/
 
 Дедушка возразил: «Но в мире есть и много глухонемых».
 
+Grandpa said: Yet there are also many deaf and mute people in this world.
+
 * 聋哑人 (lóngyǎrén) — глухонемой человек (вне HSK)
+
+* 聋哑人 (lóngyǎrén) — deaf-mute person (outside HSK)
 
 ---
 
@@ -44,10 +60,17 @@ Source: https://mandarinbean.com/shoulder/
 
 Несколько лет спустя умер папа моей лучшей подруги; она была убита горем, и я провела рядом с ней те тяжёлые дни.
 
+Several years later, my best friend's father passed away; she was heartbroken, and I stayed by her side to help her get through those unhappy days.
+
 * 去世 (qùshì) — скончаться, умереть (HSK 5)
 * 伤心 (shāngxīn) — убитый горем (HSK 4)
 * 陪 (péi) — составлять компанию, быть рядом (HSK 4)
 * 度过 (dùguò) — пережить, провести (время) (HSK 5)
+
+* 去世 (qùshì) — to pass away (HSK 5)
+* 伤心 (shāngxīn) — heartbroken (HSK 4)
+* 陪 (péi) — to keep company, to stay with (HSK 4)
+* 度过 (dùguò) — to get through, to spend (time) (HSK 5)
 
 ---
 
@@ -55,14 +78,21 @@ Source: https://mandarinbean.com/shoulder/
 
 Когда я вернулась домой, мама спросила: «Теперь ты знаешь, какая часть тела самая важная?»
 
+After returning home, Mom said to me: Now do you know which part of the body is the most important?
+
 ---
 
 没错，是肩膀。
 
 Верно, это плечо.
 
+That's right—it's the shoulders.
+
 * 没错 (méicuò) — верно, точно (вне HSK)
 * 肩膀 (jiānbǎng) — плечо (HSK 5)
+
+* 没错 (méicuò) — right, exact (outside HSK)
+* 肩膀 (jiānbǎng) — shoulder (HSK 5)
 
 ---
 
@@ -70,8 +100,13 @@ Source: https://mandarinbean.com/shoulder/
 
 Потому что, когда дорогие нам люди плачут, на плечо можно опереться.
 
+Because when the people we love are crying, shoulders give them something to lean on.
+
 * 哭泣 (kūqì) — плакать, рыдать (вне HSK)
 * 依靠 (yīkào) — опираться, полагаться (HSK 6)
+
+* 哭泣 (kūqì) — to cry, to weep (outside HSK)
+* 依靠 (yīkào) — to lean on, to rely on (HSK 6)
 
 ---
 
@@ -79,7 +114,11 @@ Source: https://mandarinbean.com/shoulder/
 
 Каждому из нас нужно плечо, и сами мы должны иметь крепкое плечо для других.
 
+Each of us needs shoulders, and we ourselves must also have strong shoulders to offer to others.
+
 * 强壮 (qiángzhuàng) — крепкий, сильный (вне HSK)
+
+* 强壮 (qiángzhuàng) — strong, sturdy (outside HSK)
 
 ---
 

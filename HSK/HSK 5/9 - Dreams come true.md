@@ -1,8 +1,8 @@
 # Dreams come true
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Dreams_come_true_-_5024.mp3)
+🎧 [Audio](9%20-%20Dreams%20come%20true.mp3) · [online](https://traffic.libsyn.com/learnchinese/Dreams_come_true_-_5024.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Dreams_come_true_-_5024.mp3"></audio>
+<audio controls src="9%20-%20Dreams%20come%20true.mp3"></audio>
 
 Source: https://mandarinbean.com/dreams-come-true/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/dreams-come-true/
 
 Недавно автолюбительница из Внутренней Монголии сняла видео прямо за рулём и выложила его в интернет.
 
+Recently, a female driver in Inner Mongolia filmed a video while driving and uploaded it online.
+
 * 上传 (shàngchuán) — загрузить в сеть (вне HSK)
+
+* 上传 (shàngchuán) — to upload online (outside HSK)
 
 ---
 
@@ -20,8 +24,13 @@ Source: https://mandarinbean.com/dreams-come-true/
 
 На видео она заявила: «Я еду пьяная и без водительских прав — приезжайте скорее меня ловить!»
 
+In the video, she said: "I'm driving drunk and don't have a driver's license either—come catch me!"
+
 * 醉驾 (zuìjià) — вождение в нетрезвом виде (вне HSK)
 * 驾驶证 (jiàshǐzhèng) — водительское удостоверение (вне HSK)
+
+* 醉驾 (zuìjià) — drunk driving (outside HSK)
+* 驾驶证 (jiàshǐzhèng) — driver's license (outside HSK)
 
 ---
 
@@ -29,8 +38,13 @@ Source: https://mandarinbean.com/dreams-come-true/
 
 В итоге полиция действительно её задержала; проверка подтвердила, что она управляла машиной без прав, и ей назначили 12 суток ареста.
 
+In the end, she was caught by police; after investigation, they found she truly was driving without a license and will be detained for 12 days.
+
 * 无证驾驶 (wúzhèng jiàshǐ) — вождение без прав (вне HSK)
 * 拘留 (jūliú) — задержать, административный арест (HSK 6)
+
+* 无证驾驶 (wúzhèng jiàshǐ) — driving without a license (outside HSK)
+* 拘留 (jūliú) — to detain, administrative detention (HSK 6)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/dreams-come-true/
 
 Пользователи сети иронично прокомментировали: «Поздравляем со сбывшейся мечтой!»
 
+Netizens all said: Congratulations on making your dream come true!
+
 * 美梦成真 (měimèng-chéngzhēn) — мечта сбылась (вне HSK)
+
+* 美梦成真 (měimèng-chéngzhēn) — dream come true (outside HSK)
 
 ---
 

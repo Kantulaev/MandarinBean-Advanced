@@ -1,8 +1,8 @@
 # Imagination Is More Important
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Imagination_Is_More_Important-3053.mp3)
+🎧 [Audio](70%20-%20Imagination%20Is%20More%20Important.mp3) · [online](https://traffic.libsyn.com/learnchinese/Imagination_Is_More_Important-3053.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Imagination_Is_More_Important-3053.mp3"></audio>
+<audio controls src="70%20-%20Imagination%20Is%20More%20Important.mp3"></audio>
 
 Source: https://mandarinbean.com/imagination-is-more-important/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/imagination-is-more-important/
 
 Если бы вам пришлось подраться с кем-то, кого бы вы выбрали в соперники — обычного человека или чемпиона по карате?
 
+If you had to fight someone, would you choose an ordinary person or a karate champion?
+
 * 打架 (dǎjià) — драться (HSK 5)
 * 普通 (pǔtōng) — обычный (HSK 5)
 * 空手道 (kōngshǒudào) — карате (вне HSK)
 * 冠军 (guànjūn) — чемпион (HSK 5)
+
+* 打架 (dǎjià) — to fight (HSK 5)
+* 普通 (pǔtōng) — ordinary (HSK 5)
+* 空手道 (kōngshǒudào) — karate (outside HSK)
+* 冠军 (guànjūn) — champion (HSK 5)
 
 ---
 
@@ -23,11 +30,15 @@ Source: https://mandarinbean.com/imagination-is-more-important/
 
 Уверен, большинство выбрало бы обычного человека.
 
+Surely most people would choose the ordinary person.
+
 ---
 
 因为大家很清楚，空手道冠军很会打架。
 
 Ведь всем прекрасно известно, что чемпион по карате мастерски дерётся.
+
+Because everyone knows very well that a karate champion knows how to fight.
 
 ---
 
@@ -35,14 +46,21 @@ Source: https://mandarinbean.com/imagination-is-more-important/
 
 Но в Америке произошла такая история: двое подрались из-за пустяка — один был обычным человеком, а другой известным чемпионом по карате.
 
+Yet in America, there is a story like this: two people got into a fight over a trivial matter—one was an ordinary person, and the other was a famous karate champion.
+
 ---
 
 几分钟后，结果出来了——空手道冠军输了。
 
 Через несколько минут исход был решён — чемпион по карате проиграл.
 
+A few minutes later, the outcome was clear—the karate champion lost.
+
 * 结果 (jiéguǒ) — итог, результат (HSK 4)
 * 输 (shū) — проиграть (HSK 4)
+
+* 结果 (jiéguǒ) — outcome, result (HSK 4)
+* 输 (shū) — to lose (HSK 4)
 
 ---
 
@@ -50,11 +68,19 @@ Source: https://mandarinbean.com/imagination-is-more-important/
 
 Дело в том, что чемпион был скован правилами и не бил в голову, а его противник ничему такому не учился, изо всех сил ударил его по носу, и тот не смог подняться.
 
+Because the karate champion was bound by the rules and didn't strike the head, whereas the other person had never trained, punched him hard right in the nose, and he couldn't get back up.
+
 * 受到 (shòudào) — подвергаться (HSK 4)
 * 规则 (guīzé) — правила (HSK 5)
 * 束缚 (shùfù) — сковывать, ограничивать (HSK 6)
 * 头部 (tóubù) — область головы (вне HSK)
 * 重重地 (zhòngzhòng de) — сильно, тяжело (вне HSK)
+
+* 受到 (shòudào) — to be subjected to (HSK 4)
+* 规则 (guīzé) — rules (HSK 5)
+* 束缚 (shùfù) — to bind, to restrict (HSK 6)
+* 头部 (tóubù) — head area (outside HSK)
+* 重重地 (zhòngzhòng de) — heavily, hard (outside HSK)
 
 ---
 
@@ -62,8 +88,13 @@ Source: https://mandarinbean.com/imagination-is-more-important/
 
 Так что воображение важнее знаний!
 
+Therefore, imagination is more important than knowledge!
+
 * 想象力 (xiǎngxiànglì) — воображение (вне HSK)
 * 知识 (zhīshi) — знания (HSK 4)
+
+* 想象力 (xiǎngxiànglì) — imagination (outside HSK)
+* 知识 (zhīshi) — knowledge (HSK 4)
 
 ---
 

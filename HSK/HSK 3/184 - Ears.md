@@ -1,8 +1,8 @@
 # Ears
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/3188.mp3)
+🎧 [Audio](184%20-%20Ears.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/3188.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/3188.mp3"></audio>
+<audio controls src="184%20-%20Ears.mp3"></audio>
 
 Source: https://mandarinbean.com/ears/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/ears/
 
 Сяо Ван спросил у Сяо Ли: «Что будет, если у тебя не станет левого уха?»
 
+Xiao Wang asked Xiao Li: What would happen if you didn't have your left ear?
+
 ---
 
 小李说：我会听不见。
 
 Сяо Ли ответил: «Я перестану им слышать».
+
+Xiao Li said: I wouldn't be able to hear.
 
 ---
 
@@ -24,11 +28,15 @@ Source: https://mandarinbean.com/ears/
 
 Сяо Ван снова спросил: «А если не станет ещё и правого уха?»
 
+Xiao Wang asked again: And what if your right ear were gone too?
+
 ---
 
 小李说：我会看不见。
 
 Сяо Ли ответил: «Тогда я перестану видеть».
+
+Xiao Li said: I wouldn't be able to see.
 
 ---
 
@@ -36,7 +44,11 @@ Source: https://mandarinbean.com/ears/
 
 Сяо Ван поразился: «Почему?»
 
+Xiao Wang asked in astonishment: Why?
+
 * 惊讶 (jīngyà) — удивлённый (HSK 5)
+
+* 惊讶 (jīngyà) — surprised (HSK 5)
 
 ---
 
@@ -44,7 +56,11 @@ Source: https://mandarinbean.com/ears/
 
 Сяо Ли пояснил: «Потому что я вижу только в очках (а их не на что будет надеть)!»
 
+Xiao Li said: Because I need to wear glasses to see.
+
 * 戴 (dài) — надевать, носить (очки) (HSK 4)
+
+* 戴 (dài) — to wear (glasses) (HSK 4)
 
 ---
 

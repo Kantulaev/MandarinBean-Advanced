@@ -1,8 +1,8 @@
 # US Layoffs Hit Record High
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/6147.mp3)
+🎧 [Audio](106%20-%20US%20Layoffs%20Hit%20Record%20High.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/6147.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/6147.mp3"></audio>
+<audio controls src="106%20-%20US%20Layoffs%20Hit%20Record%20High.mp3"></audio>
 
 Source: https://mandarinbean.com/us-layoffs-hit-record-high/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/us-layoffs-hit-record-high/
 
 По данным последнего отчёта, в октябре американские компании объявили о сокращении более 150 тысяч рабочих мест — почти в три раза больше, чем за аналогичный период прошлого года, что стало октябрьским рекордом с 2003 года.
 
+The latest report shows that U.S. companies announced over 150,000 layoffs in October—nearly three times the same period last year and the highest October record since 2003.
+
 * 裁员 (cáiyuán) — сокращение персонала, увольнение (вне HSK)
+
+* 裁员 (cáiyuán) — layoffs, staff reduction (outside HSK)
 
 ---
 
@@ -20,13 +24,19 @@ Source: https://mandarinbean.com/us-layoffs-hit-record-high/
 
 Эта ситуация усилила тревогу по поводу состояния рынка труда.
 
+This situation has heightened concerns about the health of the job market.
+
 ---
 
 分析指出， 造成此次裁员潮的主要原因包括人工智能技术的广泛应用、 消费者与企业支出减少以及企业经营成本上升。
 
 Аналитики отмечают, что главными причинами новой волны сокращений стали широкое внедрение технологий искусственного интеллекта, снижение потребительских и корпоративных расходов, а также рост операционных издержек бизнеса.
 
+Analyses point out that the main reasons for this wave of layoffs include the widespread application of artificial intelligence technology, reduced consumer and corporate spending, and rising corporate operating costs.
+
 * 裁员潮 (cáiyuáncháo) — волна массовых сокращений (вне HSK)
+
+* 裁员潮 (cáiyuáncháo) — wave of mass layoffs (outside HSK)
 
 ---
 
@@ -34,7 +44,11 @@ Source: https://mandarinbean.com/us-layoffs-hit-record-high/
 
 Совокупность этих факторов вынудила многие компании, особенно в технологическом и складском секторах, урезать бюджеты и заморозить наём.
 
+Together, these factors have forced many companies, especially in technology and warehousing, to cut expenses and freeze hiring.
+
 * 仓储 (cāngchǔ) — складское хозяйство, логистика хранения (вне HSK)
+
+* 仓储 (cāngchǔ) — warehousing, storage logistics (outside HSK)
 
 ---
 
@@ -42,13 +56,19 @@ Source: https://mandarinbean.com/us-layoffs-hit-record-high/
 
 С начала года общее число сокращённых в США уже превысило один миллион человек, тогда как планы компаний по найму опустились до многолетнего минимума.
 
+So far this year, total U.S. layoffs have exceeded one million, while corporate hiring plans have fallen to a multi-year low.
+
 ---
 
 目前， 失业人员寻找新工作的难度明显增加， 这可能会进一步导致劳动力市场疲软。
 
 Сейчас безработным стало заметно труднее находить новую работу, что может ещё сильнее ослабить рынок труда.
 
+At present, it has become noticeably harder for unemployed workers to find new jobs, which could further weaken the labor market.
+
 * 疲软 (píruǎn) — вялый, ослабленный (о рынке) (вне HSK)
+
+* 疲软 (píruǎn) — sluggish, weak (of a market) (outside HSK)
 
 ---
 
@@ -56,11 +76,15 @@ Source: https://mandarinbean.com/us-layoffs-hit-record-high/
 
 Хотя часть недавних показателей занятости стабилизировалась, эксперты прогнозируют, что сезонный наём в 2025 году, вероятно, останется слабым.
 
+Although some recent employment data have stabilized somewhat, experts predict that the seasonal hiring environment in 2025 may still not be strong enough.
+
 ---
 
 亚马逊、 Meta 等多家知名企业均出现在十月的裁员名单中。
 
 В октябрьском списке компаний, проводящих сокращения, оказались такие известные корпорации, как Amazon и Meta.
+
+Several well-known companies, including Amazon and Meta, appeared on October's layoff list.
 
 ---
 

@@ -1,8 +1,8 @@
 # Blind and lantern
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Blind_and_lantern_-_2023.mp3)
+🎧 [Audio](121%20-%20Blind%20and%20lantern.mp3) · [online](https://traffic.libsyn.com/learnchinese/Blind_and_lantern_-_2023.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Blind_and_lantern_-_2023.mp3"></audio>
+<audio controls src="121%20-%20Blind%20and%20lantern.mp3"></audio>
 
 Source: https://mandarinbean.com/blind-and-lantern/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/blind-and-lantern/
 
 Когда ещё не было фонарей и ламп, люди по вечерам зажигали бумажные фонарики, чтобы освещать дорогу.
 
+Back when there were no electric lights yet, people would light lanterns at night to illuminate the road.
+
 * 灯 (dēng) — лампа, свет (HSK 3)
 * 点 (diǎn) — зажигать (HSK 5)
 * 灯笼 (dēnglong) — фонарик (HSK 6)
 * 照 (zhào) — освещать (HSK 4)
+
+* 灯 (dēng) — lamp, light (HSK 3)
+* 点 (diǎn) — to light (HSK 5)
+* 灯笼 (dēnglong) — lantern (HSK 6)
+* 照 (zhào) — to illuminate, to shine on (HSK 4)
 
 ---
 
@@ -23,9 +30,15 @@ Source: https://mandarinbean.com/blind-and-lantern/
 
 Однажды незрячий человек пришёл в гости к другу. Когда стемнело, друг зажёг для него фонарь и сказал: «Уже поздно, дорога тёмная, возьми фонарь по пути домой!»
 
+One day, a blind man visited a friend’s house; after it got dark, his friend lit a lantern for him and said, “It’s late and the road is dark—take a lantern to walk home!”
+
 * 盲人 (mángrén) — слепой человек (вне HSK)
 * 做客 (zuòkè) — ходить в гости (вне HSK)
 * 为 (wèi) — для (HSK 3)
+
+* 盲人 (mángrén) — blind person (outside HSK)
+* 做客 (zuòkè) — to visit someone (outside HSK)
+* 为 (wèi) — for (HSK 3)
 
 ---
 
@@ -33,8 +46,13 @@ Source: https://mandarinbean.com/blind-and-lantern/
 
 Слепой обиделся и сказал: «Ты же знаешь, что я не вижу, а всё равно даёшь мне фонарь освещать дорогу — ты что, смеёшься надо мной?»
 
+The blind man said angrily, “You know I can’t see, yet you tell me to carry a lantern to light the way—aren’t you making fun of me?”
+
 * 生气 (shēngqì) — злиться (HSK 3)
 * 笑话 (xiàohua) — насмехаться, шутка (HSK 4)
+
+* 生气 (shēngqì) — to get angry (HSK 3)
+* 笑话 (xiàohua) — to laugh at, joke (HSK 4)
 
 ---
 
@@ -42,8 +60,13 @@ Source: https://mandarinbean.com/blind-and-lantern/
 
 Друг ответил: «Ты не прав. По дороге идёшь не только ты, но и другие люди — если ты несёшь фонарь, прохожие увидят тебя и не столкнутся с тобой».
 
+His friend said, “You’re mistaken. You’re walking on the road and other people are walking on the road too; if you carry a lantern, others can see you and won’t bump into you.”
+
 * 别人 (biérén) — другие люди (HSK 3)
 * 撞 (zhuàng) — сталкиваться, врезаться (HSK 5)
+
+* 别人 (biérén) — other people (HSK 3)
+* 撞 (zhuàng) — to bump into, to collide (HSK 5)
 
 ---
 

@@ -1,8 +1,8 @@
 # The long history of beer
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5136.mp3)
+🎧 [Audio](143%20-%20The%20long%20history%20of%20beer.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5136.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5136.mp3"></audio>
+<audio controls src="143%20-%20The%20long%20history%20of%20beer.mp3"></audio>
 
 Source: https://mandarinbean.com/the-long-history-of-beer/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Многие люди по всему миру любят выпить.
 
+Many people all around the world enjoy drinking alcohol.
+
 ---
 
 你知道酒的历史吗？
 
 А знаешь ли ты историю алкоголя?
+
+Do you know the history of alcohol?
 
 ---
 
@@ -24,7 +28,11 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Говорят, ещё в 10 000 году до нашей эры люди уже начали изготавливать алкоголь, однако исторических подтверждений этому нет.
 
+It is said that by 10,000 BCE humans had already begun brewing alcohol, though there are no historical records to prove it.
+
 * 酿酒 (niàngjiǔ) — варить пиво, делать вино (вне HSK)
+
+* 酿酒 (niàngjiǔ) — to brew beer, to make wine (outside HSK)
 
 ---
 
@@ -32,14 +40,21 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Самые ранние свидетельства употребления пива человеком были найдены на севере Китая и относятся к эпохе 9000 лет назад.
 
+The earliest evidence of humans drinking beer appeared in northern China 9,000 years ago.
+
 ---
 
 这种古老的啤酒用山楂、葡萄、大米和蜂蜜制作，是目前历史上已知最古老的酿造饮料，比葡萄酒的历史还长。
 
 Этот древний напиток делали из боярышника, винограда, риса и мёда — на сегодня это старейший известный сброженный напиток в истории, более древний, чем вино.
 
+This ancient beer was made with hawthorn, grapes, rice, and honey, making it the oldest known fermented beverage in history—older even than wine.
+
 * 山楂 (shānzhā) — боярышник (вне HSK)
 * 酿造 (niàngzào) — варить (пиво), сбраживать (вне HSK)
+
+* 山楂 (shānzhā) — hawthorn (outside HSK)
+* 酿造 (niàngzào) — to brew (beer), to ferment (outside HSK)
 
 ---
 
@@ -47,8 +62,13 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Согласно записям, около 5000 года до нашей эры пиво начали варить египтяне, используя финики, гранаты и другие местные растения.
 
+According to records, around 5,000 BCE Egyptians began brewing beer using dates, pomegranates, and other local plants.
+
 * 记载 (jìzǎi) — записывать, летописные сведения (HSK 6)
 * 石榴 (shíliu) — гранат (вне HSK)
+
+* 记载 (jìzǎi) — to record, historical records (HSK 6)
+* 石榴 (shíliu) — pomegranate (outside HSK)
 
 ---
 
@@ -56,9 +76,15 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Примерно в 3150 году до нашей эры египтяне возвели пивоварни промышленного масштаба, чтобы обеспечивать пивом строителей пирамид.
 
+Around 3,150 BCE, Egyptians built industrialized breweries to supply beer to workers constructing the pyramids.
+
 * 酿酒厂 (niàngjiǔchǎng) — пивоварня (вне HSK)
 * 金字塔 (jīnzìtǎ) — пирамида (вне HSK)
 * 供应 (gōngyìng) — снабжать, поставлять (HSK 6)
+
+* 酿酒厂 (niàngjiǔchǎng) — brewery (outside HSK)
+* 金字塔 (jīnzìtǎ) — pyramid (outside HSK)
+* 供应 (gōngyìng) — to supply, to provide (HSK 6)
 
 ---
 
@@ -66,7 +92,11 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 В конечном итоге пиво попало с Ближнего Востока в Европу, где было в избытке ячменя, пригодного для пивоварения.
 
+Eventually beer spread from the Middle East to Europe, where there was plenty of barley available for brewing.
+
 * 大麦 (dàmài) — ячмень (вне HSK)
+
+* 大麦 (dàmài) — barley (outside HSK)
 
 ---
 
@@ -74,13 +104,19 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Постепенно пиво обрело тот облик, который хорошо знаком нам сегодня.
 
+Slowly, beer became the drink we are familiar with today.
+
 ---
 
 研究认为，史前人类会饮酒庆祝各种节日和聚会。
 
 Исследователи полагают, что доисторические люди пили алкоголь на различных праздниках и собраниях.
 
+Researchers believe prehistoric humans drank alcohol to celebrate various festivals and gatherings.
+
 * 史前 (shǐqián) — доисторический (вне HSK)
+
+* 史前 (shǐqián) — prehistoric (outside HSK)
 
 ---
 
@@ -88,7 +124,11 @@ Source: https://mandarinbean.com/the-long-history-of-beer/
 
 Поскольку алкоголь давал людям ощущение раскрепощённости и прилива сил, он, возможно, помогал развивать воображение и способствовал становлению языка, искусства и религии.
 
+Because alcohol can make people feel freer and more spirited, drinking may have helped humans become more creative, advancing the development of language, art, and religion.
+
 * 酒精 (jiǔjīng) — алкоголь, спирт (HSK 6)
+
+* 酒精 (jiǔjīng) — alcohol, spirits (HSK 6)
 
 ---
 

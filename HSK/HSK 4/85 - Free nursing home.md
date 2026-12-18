@@ -1,8 +1,8 @@
 # Free nursing home
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4132.mp3)
+🎧 [Audio](85%20-%20Free%20nursing%20home.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4132.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4132.mp3"></audio>
+<audio controls src="85%20-%20Free%20nursing%20home.mp3"></audio>
 
 Source: https://mandarinbean.com/free-nursing-home/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 Парень из провинции Хэнань по имени Фань Цзиньлинь родился в 1997 году, но уже руководит четырьмя домами престарелых и является директором дома престарелых с самым большим числом подписчиков в стране.
 
+Young man Fan Jinlin from Henan, born in 1997, is already the director of four nursing homes—and the nursing home director with the most followers in China.
+
 * 小伙子 (xiǎohuǒzi) — парень, юноша (HSK 5)
 * 养老院 (yǎnglǎoyuàn) — дом престарелых (вне HSK)
 * 院长 (yuànzhǎng) — директор (больницы, дома престарелых, института) (вне HSK)
 * 粉丝 (fěnsī) — поклонники, подписчики (вне HSK)
+
+* 小伙子 (xiǎohuǒzi) — young man, lad (HSK 5)
+* 养老院 (yǎnglǎoyuàn) — nursing home, retirement home (outside HSK)
+* 院长 (yuànzhǎng) — director (of a hospital/nursing home/institute) (outside HSK)
+* 粉丝 (fěnsī) — fans, followers (outside HSK)
 
 ---
 
@@ -23,13 +30,19 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 После окончания университета при поддержке семьи он открыл свой первый дом престарелых.
 
+After graduating from college, with his family's support he opened his first nursing home.
+
 ---
 
 一个偶然的机会让他改变了想法，决定把自己的养老院变成免费的。
 
 Один случайный эпизод заставил его пересмотреть свои взгляды и решить сделать дом престарелых бесплатным.
 
+A chance encounter changed his mind, leading him to decide to make his nursing home free of charge.
+
 * 偶然 (ǒurán) — случайный (HSK 5)
+
+* 偶然 (ǒurán) — accidental, by chance (HSK 5)
 
 ---
 
@@ -37,8 +50,13 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 Один пожилой человек как-то сказал Фань Цзиньлиню, что хотел бы жить там постоянно и надеется на более низкую плату, а взамен готов чем-то помогать учреждению и ему самому.
 
+One elderly resident once told Fan Jinlin he hoped to live in the nursing home long-term and hoped the fee could be a bit cheaper, adding that he was willing to do other tasks for the nursing home and Fan Jinlin.
+
 * 长期 (chángqī) — длительный, постоянный (HSK 5)
 * 居住 (jūzhù) — проживать (HSK 6)
+
+* 长期 (chángqī) — long-term, permanent (HSK 5)
+* 居住 (jūzhù) — to reside, to live (HSK 6)
 
 ---
 
@@ -46,8 +64,13 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 Эта просьба подтолкнула Фань Цзиньлиня к идее основать бесплатный дом престарелых.
 
+This request led Fan Jinlin to consider founding a free nursing home.
+
 * 请求 (qǐngqiú) — просьба, просить (HSK 5)
 * 创办 (chuàngbàn) — основать, учредить (HSK 6)
+
+* 请求 (qǐngqiú) — request, to ask (HSK 5)
+* 创办 (chuàngbàn) — to found, to establish (HSK 6)
 
 ---
 
@@ -55,11 +78,19 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 Он планирует вложить 1,2 миллиона юаней, чтобы пожилые люди жили бесплатно, но им нужно будет сниматься в коротких роликах и превратить заведение в популярный в сети дом престарелых, а доход от видео поможет покрывать расходы на его работу.
 
+He planned to invest 1.2 million yuan so seniors could stay for free, while the seniors there would film videos to turn the free nursing home into a viral internet nursing home, with revenue from those videos helping fund the nursing home's operations.
+
 * 投资 (tóuzī) — инвестировать (HSK 5)
 * 拍摄 (pāishè) — снимать (видео, фото) (HSK 5)
 * 视频 (shìpín) — видео (HSK 5)
 * 网红 (wǎnghóng) — интернет-знаменитость, популярный в сети (вне HSK)
 * 运营 (yùnyíng) — эксплуатация, ведение деятельности (вне HSK)
+
+* 投资 (tóuzī) — to invest (HSK 5)
+* 拍摄 (pāishè) — to film, to shoot (HSK 5)
+* 视频 (shìpín) — video (HSK 5)
+* 网红 (wǎnghóng) — internet celebrity, viral online (outside HSK)
+* 运营 (yùnyíng) — operation, running (outside HSK)
 
 ---
 
@@ -67,7 +98,11 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 Фань Цзиньлинь также оборудовал для постояльцев комнату с видеоиграми, потому что многие пожилые очень хотят узнать, чем увлекается молодёжь.
 
+Fan Jinlin also set up a video game room for the seniors, because many elderly people are eager to learn about young people's things.
+
 * 电子游戏 (diànzǐ yóuxì) — видеоигры (вне HSK)
+
+* 电子游戏 (diànzǐ yóuxì) — video games (outside HSK)
 
 ---
 
@@ -75,9 +110,15 @@ Source: https://mandarinbean.com/free-nursing-home/
 
 Он убеждён, что дом престарелых тоже должен быть полон энергии и смеха.
 
+He believes a nursing home should also be filled with vitality and laughter.
+
 * 充满 (chōngmǎn) — быть наполненным (HSK 5)
 * 活力 (huólì) — жизненная энергия, бодрость (HSK 6)
 * 欢笑 (huānxiào) — весёлый смех (вне HSK)
+
+* 充满 (chōngmǎn) — to be filled with (HSK 5)
+* 活力 (huólì) — vitality, vigor (HSK 6)
+* 欢笑 (huānxiào) — merry laughter (outside HSK)
 
 ---
 

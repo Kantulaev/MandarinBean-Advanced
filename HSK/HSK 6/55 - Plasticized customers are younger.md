@@ -1,8 +1,8 @@
 # Plasticized customers are younger
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Plasticized_customers_are_younger_-_6070.mp3)
+🎧 [Audio](55%20-%20Plasticized%20customers%20are%20younger.mp3) · [online](https://traffic.libsyn.com/learnchinese/Plasticized_customers_are_younger_-_6070.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Plasticized_customers_are_younger_-_6070.mp3"></audio>
+<audio controls src="55%20-%20Plasticized%20customers%20are%20younger.mp3"></audio>
 
 Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
 Как сообщается, число пластических операций в мире растёт, а средний возраст пациентов снижается.
 
+According to reports, the number of cosmetic plastic surgeries worldwide is increasing, while the average age of clients is dropping.
+
 * 整形手术 (zhěngxíng shǒushù) — пластическая операция (вне HSK)
+
+* 整形手术 (zhěngxíng shǒushù) — plastic surgery (outside HSK)
 
 ---
 
@@ -20,7 +24,11 @@ Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
 Среди 22 миллионов китайцев, сделавших пластические операции в 2018 году, клиенты младше 28 лет составили 54% (почти 12 миллионов человек).
 
+Among the 22 million Chinese people who underwent cosmetic surgery in 2018, clients under age 28 accounted for 54% (nearly 12 million).
+
 * 整容 (zhěngróng) — пластическая хирургия, коррекция внешности (вне HSK)
+
+* 整容 (zhěngróng) — cosmetic surgery (outside HSK)
 
 ---
 
@@ -28,13 +36,19 @@ Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
 При этом на долю подростков пришлось 8% от общего числа.
 
+Meanwhile, teenagers accounted for 8% of the total.
+
 ---
 
 全球整容手术的客户都呈年轻化趋势，医生和心理学家指出，这是受社交媒体兴起的影响。
 
 Аудитория пластических хирургов молодеет во всём мире; врачи и психологи отмечают, что на это повлиял расцвет социальных сетей.
 
+Cosmetic surgery clients worldwide are trending younger, and doctors and psychologists point out this is influenced by the rise of social media.
+
 * 年轻化 (niánqīnghuà) — омоложение (аудитории, тренда) (вне HSK)
+
+* 年轻化 (niánqīnghuà) — trend toward younger demographics (outside HSK)
 
 ---
 
@@ -42,7 +56,11 @@ Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
 В прежние годы характерным трендом пластической хирургии было желание переделать черты лица под знаменитостей.
 
+An early hallmark trend in cosmetic surgery was asking to have facial features altered to look like celebrities.
+
 * 五官 (wǔguān) — черты лица (вне HSK)
+
+* 五官 (wǔguān) — facial features (outside HSK)
 
 ---
 
@@ -50,7 +68,11 @@ Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
 Теперь же культура соцсетей, завязанная на селфи, подталкивает всё больше молодых людей к эстетическим операциям.
 
+Now, selfie-driven social media culture is prompting more young people to get cosmetic surgery.
+
 * 自拍 (zìpāi) — селфи (вне HSK)
+
+* 自拍 (zìpāi) — selfie (outside HSK)
 
 ---
 
@@ -58,13 +80,19 @@ Source: https://mandarinbean.com/plasticized-customers-are-younger/
 
 55% пластических хирургов заявили, что к ним обращались клиенты с просьбой улучшить свой облик именно для селфи; чаще всего такие запросы поступают от подростков, которые пользуются соцсетями активнее взрослых.
 
+55% of plastic surgeons claim to have seen clients wanting to improve their selfie appearance, and those making such requests are mostly teenagers, who use social media more frequently than adults.
+
 * 外科医生 (wàikē yīshēng) — хирург (вне HSK)
+
+* 外科医生 (wàikē yīshēng) — surgeon (outside HSK)
 
 ---
 
 专家表示，社交媒体对心理健康和幸福度会造成一定的负面影响。
 
 Эксперты отмечают, что социальные сети способны оказывать заметное негативное влияние на психическое здоровье и ощущение счастья.
+
+Experts say social media exerts a certain negative impact on mental health and happiness.
 
 ---
 

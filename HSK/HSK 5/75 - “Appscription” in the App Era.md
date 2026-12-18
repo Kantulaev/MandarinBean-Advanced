@@ -1,8 +1,8 @@
 # “Appscription” in the App Era
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Appscription_in_the_App_Era-5061.mp3)
+🎧 [Audio](75%20-%20%E2%80%9CAppscription%E2%80%9D%20in%20the%20App%20Era.mp3) · [online](https://traffic.libsyn.com/learnchinese/Appscription_in_the_App_Era-5061.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Appscription_in_the_App_Era-5061.mp3"></audio>
+<audio controls src="75%20-%20%E2%80%9CAppscription%E2%80%9D%20in%20the%20App%20Era.mp3"></audio>
 
 Source: https://mandarinbean.com/appscription-in-the-app-era/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/appscription-in-the-app-era/
 
 В эпоху смартфонов постоянно появляются самые разные приложения.
 
+In the smartphone era, all kinds of apps keep emerging.
+
 * 涌现 (yǒngxiàn) — появляться в большом количестве, возникать (HSK 6)
+
+* 涌现 (yǒngxiàn) — to emerge in large numbers (HSK 6)
 
 ---
 
@@ -20,9 +24,15 @@ Source: https://mandarinbean.com/appscription-in-the-app-era/
 
 Помимо привычных игровых и развлекательных программ, сегодня немало врачей начинают предлагать через приложения способы поддержания здоровья и удалённо помогать пациентам облегчить страдания — это и есть «рецепты на приложения».
 
+Besides the usual gaming and entertainment apps, many doctors have now also begun providing medical and health care methods through apps to help patients relieve pain remotely—these are "app prescriptions."
+
 * 保健 (bǎojiàn) — здравоохранение, поддержание здоровья (вне HSK)
 * 远程 (yuǎnchéng) — удалённый, дистанционный (вне HSK)
 * 病患 (bìnghuàn) — пациент, больной (вне HSK)
+
+* 保健 (bǎojiàn) — healthcare, health maintenance (outside HSK)
+* 远程 (yuǎnchéng) — remote, distant (outside HSK)
+* 病患 (bìnghuàn) — patient (outside HSK)
 
 ---
 
@@ -30,7 +40,11 @@ Source: https://mandarinbean.com/appscription-in-the-app-era/
 
 Когда врачи начинают использовать оздоровительные приложения и сервисы для повышения эффективности лечения, цифровые технологии сами превращаются в новое лекарство.
 
+When doctors start using health care apps and services to improve health outcomes, electronic technology becomes a new kind of medicine.
+
 * 提升 (tíshēng) — повышать (HSK 6)
+
+* 提升 (tíshēng) — to raise, to improve (HSK 6)
 
 ---
 
@@ -38,7 +52,11 @@ Source: https://mandarinbean.com/appscription-in-the-app-era/
 
 Сегодня в магазине приложений Apple насчитывается более 13 тысяч программ для здоровья; учитывая, что речь идёт о здоровье, нам следует искать точные и безопасные приложения.
 
+Today there are over 13,000 health care apps in Apple's App Store; since this concerns health, what we should look for are accurate and safe health care apps.
+
 * 鉴于 (jiànyú) — учитывая, принимая во внимание (HSK 6)
+
+* 鉴于 (jiànyú) — considering, in view of (HSK 6)
 
 ---
 
@@ -46,8 +64,13 @@ Source: https://mandarinbean.com/appscription-in-the-app-era/
 
 Потребители обращаются к медицинским специалистам или учреждениям для проверки и оценки этих программ, да и сами врачи выписывают полезные приложения точно так же, как обычные лекарства, в качестве части курса лечения.
 
+Consumers ask medical professionals or institutions to verify and evaluate these app products, and doctors themselves prescribe certain health care apps just like prescribing medicine as part of treatment.
+
 * 验证 (yànzhèng) — проверять, подтверждать (HSK 6)
 * 鉴别 (jiànbié) — отличать, оценивать подлинность / качество (HSK 6)
+
+* 验证 (yànzhèng) — to verify, to confirm (HSK 6)
+* 鉴别 (jiànbié) — to distinguish, to authenticate (HSK 6)
 
 ---
 
@@ -55,8 +78,13 @@ Source: https://mandarinbean.com/appscription-in-the-app-era/
 
 Для поставщиков медицинских услуг такие цифровые рецепты помогают пациентам внимательнее следить за собой и лучше сотрудничать с врачом, а также позволяют вести дистанционный мониторинг, чтобы как можно раньше замечать тревожные сигналы — в результате расходы на медицину неизбежно снизятся.
 
+For healthcare providers, these digital prescriptions make users pay more attention to their own health and cooperate better with doctors, and allow remote monitoring to spot early health warning signs, which will inevitably lower medical costs.
+
 * 监控 (jiānkòng) — мониторить, контролировать (HSK 6)
 * 预警 (yùjǐng) — раннее предупреждение (вне HSK)
+
+* 监控 (jiānkòng) — to monitor, to control (HSK 6)
+* 预警 (yùjǐng) — early warning (outside HSK)
 
 ---
 

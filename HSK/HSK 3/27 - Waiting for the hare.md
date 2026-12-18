@@ -1,8 +1,8 @@
 # Waiting for the hare
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Waiting_for_the_hare_3003.mp3)
+🎧 [Audio](27%20-%20Waiting%20for%20the%20hare.mp3) · [online](https://traffic.libsyn.com/learnchinese/Waiting_for_the_hare_3003.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Waiting_for_the_hare_3003.mp3"></audio>
+<audio controls src="27%20-%20Waiting%20for%20the%20hare.mp3"></audio>
 
 Source: https://mandarinbean.com/waiting-for-the-hare/
 
@@ -12,10 +12,17 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 В эпоху Сражающихся царств жил один крестьянин, и посреди его поля росло дерево.
 
+During the Warring States period, there was a farmer who had a tree in his field.
+
 * 战国 (Zhànguó) — эпоха Сражающихся царств (вне HSK)
 * 农民 (nóngmín) — крестьянин (HSK 5)
 * 田 (tián) — поле, пашня (вне HSK)
 * 棵 (kē) — счётное слово для деревьев (HSK 4)
+
+* 战国 (Zhànguó) — Warring States period (outside HSK)
+* 农民 (nóngmín) — farmer, peasant (HSK 5)
+* 田 (tián) — field, farmland (outside HSK)
+* 棵 (kē) — measure word for trees (HSK 4)
 
 ---
 
@@ -23,7 +30,11 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 Однажды он увидел зайца, бегущего со всех ног.
 
+One day, he saw a rabbit running very fast.
+
 * 兔子 (tùzi) — заяц, кролик (HSK 5)
+
+* 兔子 (tùzi) — hare, rabbit (HSK 5)
 
 ---
 
@@ -31,8 +42,13 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 Заяц врезался в дерево и погиб.
 
+The rabbit crashed into the tree and died.
+
 * 撞 (zhuàng) — удариться, врезаться (HSK 5)
 * 死 (sǐ) — умереть (HSK 4)
+
+* 撞 (zhuàng) — to crash into, to bump into (HSK 5)
+* 死 (sǐ) — to die (HSK 4)
 
 ---
 
@@ -40,11 +56,15 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 И тогда крестьянин стал каждый день сидеть у дерева, ждал и ждал в надежде дождаться ещё одного зайца.
 
+So the farmer waited beside the tree every day, waiting and waiting, hoping to get another rabbit.
+
 ---
 
 当然不可能等到第二只兔子！
 
 Конечно же, второго зайца дождаться было невозможно!
+
+Of course it was impossible to wait and get a second rabbit!
 
 ---
 
@@ -52,7 +72,11 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 Все подняли его на смех.
 
+He was laughed at by everyone.
+
 * 笑话 (xiàohua) — высмеивать, насмехаться (HSK 4)
+
+* 笑话 (xiàohua) — to laugh at, to mock (HSK 4)
 
 ---
 
@@ -60,8 +84,13 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 Идиома «стеречь пень в ожидании зайца» означает желание добиться успеха без усилий, а также привычку цепляться за один старый способ вместо поиска нового.
 
+"Guarding a tree stump waiting for a rabbit" means wanting to succeed without making an effort, and also refers to always using the same old method without thinking of new ones.
+
 * 守株待兔 (shǒu zhū dài tù) — стеречь пень в ожидании зайца (надеяться на авось) (вне HSK)
 * 成功 (chénggōng) — успех, преуспеть (HSK 4)
+
+* 守株待兔 (shǒu zhū dài tù) — to guard a tree stump waiting for a rabbit (rely on sheer luck) (outside HSK)
+* 成功 (chénggōng) — success, to succeed (HSK 4)
 
 ---
 
@@ -69,7 +98,11 @@ Source: https://mandarinbean.com/waiting-for-the-hare/
 
 Эта история взята из трактата «Хань Фэй-цзы».
 
+This is a story from the Han Feizi.
+
 * 《韩非子》 (Hánfēizǐ) — трактат «Хань Фэй-цзы» (вне HSK)
+
+* 《韩非子》 (Hánfēizǐ) — Han Feizi (philosophical text) (outside HSK)
 
 ---
 

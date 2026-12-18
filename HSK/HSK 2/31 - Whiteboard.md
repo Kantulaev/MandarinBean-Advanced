@@ -1,8 +1,8 @@
 # Whiteboard
 
-🎧 [Audio](https://traffic.libsyn.com/learnchinese/Whiteboard_-_2044.mp3)
+🎧 [Audio](31%20-%20Whiteboard.mp3) · [online](https://traffic.libsyn.com/learnchinese/Whiteboard_-_2044.mp3)
 
-<audio controls src="https://traffic.libsyn.com/learnchinese/Whiteboard_-_2044.mp3"></audio>
+<audio controls src="31%20-%20Whiteboard.mp3"></audio>
 
 Source: https://mandarinbean.com/whiteboard/
 
@@ -12,9 +12,15 @@ Source: https://mandarinbean.com/whiteboard/
 
 Один учитель зашёл в класс и нарисовал на белой доске чёрную точку.
 
+A teacher walked into the classroom and drew a black dot on the whiteboard.
+
 * 白板 (báibǎn) — маркерная белая доска (вне HSK)
 * 画 (huà) — рисовать (HSK 3)
 * 点 (diǎn) — точка (вне HSK)
+
+* 白板 (báibǎn) — whiteboard (outside HSK)
+* 画 (huà) — to paint, to draw (HSK 3)
+* 点 (diǎn) — dot (outside HSK)
 
 ---
 
@@ -22,11 +28,15 @@ Source: https://mandarinbean.com/whiteboard/
 
 Он спросил учеников: «Что это?»
 
+He asked the students, “What is this?”
+
 ---
 
 大家都回答：“一个黑点。”
 
 Все ответили: «Чёрная точка».
+
+Everyone answered, “A black dot.”
 
 ---
 
@@ -34,8 +44,13 @@ Source: https://mandarinbean.com/whiteboard/
 
 Учитель сказал: «Неужели здесь только одна чёрная точка? Неужели никто не заметил такую огромную белую доску?»
 
+The teacher said, “Is there only a black dot? Didn’t any of you see such a big whiteboard?”
+
 * 只 (zhǐ) — только (HSK 3)
 * 这么 (zhème) — такой, настолько (HSK 3)
+
+* 只 (zhǐ) — only (HSK 3)
+* 这么 (zhème) — so, such (HSK 3)
 
 ---
 
@@ -43,15 +58,23 @@ Source: https://mandarinbean.com/whiteboard/
 
 А что видишь ты?
 
+What do you see?
+
 ---
 
 每个人都有一些缺点，但是也一定会有很多的优点。
 
 У каждого человека есть какие-то недостатки, но обязательно найдётся и множество достоинств.
 
+Everyone has some shortcomings, yet they will definitely have many strengths too.
+
 * 缺点 (quēdiǎn) — недостаток (HSK 4)
 * 一定 (yídìng) — обязательно (HSK 3)
 * 优点 (yōudiǎn) — достоинство (HSK 4)
+
+* 缺点 (quēdiǎn) — shortcoming, flaw (HSK 4)
+* 一定 (yídìng) — definitely (HSK 3)
+* 优点 (yōudiǎn) — strength, good point (HSK 4)
 
 ---
 
@@ -59,8 +82,13 @@ Source: https://mandarinbean.com/whiteboard/
 
 Попробуй взглянуть под другим углом!
 
+Try looking from a different perspective!
+
 * 换 (huàn) — менять, сменить (HSK 3)
 * 角度 (jiǎodù) — угол зрения, ракурс (HSK 5)
+
+* 换 (huàn) — to change, to switch (HSK 3)
+* 角度 (jiǎodù) — angle, perspective (HSK 5)
 
 ---
 
@@ -68,8 +96,13 @@ Source: https://mandarinbean.com/whiteboard/
 
 И ты сделаешь гораздо больше новых открытий.
 
+You will make many more new discoveries.
+
 * 更 (gèng) — ещё более (HSK 3)
 * 发现 (fāxiàn) — открытие (HSK 3)
+
+* 更 (gèng) — even more (HSK 3)
+* 发现 (fāxiàn) — discovery (HSK 3)
 
 ---
 

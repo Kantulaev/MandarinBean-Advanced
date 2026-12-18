@@ -1,8 +1,8 @@
 # Confucius
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/5173.mp3)
+🎧 [Audio](169%20-%20Confucius.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/5173.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/5173.mp3"></audio>
+<audio controls src="169%20-%20Confucius.mp3"></audio>
 
 Source: https://mandarinbean.com/confucius/
 
@@ -12,11 +12,15 @@ Source: https://mandarinbean.com/confucius/
 
 Конфуций — один из самых знаменитых людей в истории Китая.
 
+Confucius is one of the most famous figures in Chinese history.
+
 ---
 
 他出生在2500 多年前， 也就是春秋时期。
 
 Он родился более 2500 лет назад, в эпоху Вёсен и Осеней (Чуньцю).
+
+He was born over 2,500 years ago, during the Spring and Autumn period.
 
 ---
 
@@ -24,11 +28,15 @@ Source: https://mandarinbean.com/confucius/
 
 В те времена Китай был раздроблен на множество мелких царств, постоянно шли войны, и в обществе царила смута.
 
+At that time China was divided into many small states, wars happened frequently, and society was chaotic.
+
 ---
 
 所以孔子一生都在思考如何让人们生活得更好。
 
 Поэтому всю свою жизнь Конфуций размышлял о том, как сделать жизнь людей лучше.
+
+So Confucius spent his entire life thinking about how to let people live better lives.
 
 ---
 
@@ -36,11 +44,15 @@ Source: https://mandarinbean.com/confucius/
 
 В детстве его семья была очень бедной, отец умер рано, и им с матерью жилось нелегко.
 
+When Confucius was a child his family was very poor; his father died early, and he and his mother lived a hard life.
+
 ---
 
 但他从小就很爱学习， 什么知识都想弄明白。
 
 Но с малых лет он страстно любил учиться и стремился докопаться до сути любых знаний.
+
+Yet from a young age he loved learning and wanted to understand all kinds of knowledge.
 
 ---
 
@@ -48,7 +60,11 @@ Source: https://mandarinbean.com/confucius/
 
 Повзрослев, он сменил немало занятий — например, заведовал складами и присматривал за скотом.
 
+After growing up, he worked many jobs, such as looking after granaries and tending cattle and sheep.
+
 * 仓库 (cāngkù) — склад, амбар (HSK 6)
+
+* 仓库 (cāngkù) — warehouse, storehouse (HSK 6)
 
 ---
 
@@ -56,11 +72,15 @@ Source: https://mandarinbean.com/confucius/
 
 За что бы он ни брался, он делал всё добросовестно и ответственно.
 
+No matter what he did, he was conscientious and responsible.
+
 ---
 
 因为孔子知识丰富， 慢慢有人来向他请教问题。
 
 Поскольку Конфуций обладал глубокими познаниями, к нему постепенно стали приходить за советом и наставлениями.
+
+Because Confucius possessed rich knowledge, people gradually came to ask him questions.
 
 ---
 
@@ -68,7 +88,11 @@ Source: https://mandarinbean.com/confucius/
 
 Позже он стал первым человеком в истории Китая, открывшим частную школу.
 
+Later, he became the first person in Chinese history to establish a private school.
+
 * 私学 (sīxué) — частная школа (в древнем Китае) (вне HSK)
+
+* 私学 (sīxué) — private school (in ancient China) (outside HSK)
 
 ---
 
@@ -76,7 +100,11 @@ Source: https://mandarinbean.com/confucius/
 
 В ту пору учиться могли лишь дети знати, однако Конфуций принимал в ученики многих выходцев из простых семей.
 
+Back then only children of the nobility could attend school, yet Confucius accepted many children from ordinary families as students.
+
 * 贵族 (guìzú) — аристократия, знать (HSK 6)
+
+* 贵族 (guìzú) — aristocracy, nobility (HSK 6)
 
 ---
 
@@ -84,7 +112,11 @@ Source: https://mandarinbean.com/confucius/
 
 Он говорил: «В обучении не должно быть деления на знатных и простолюдинов».
 
+He said: 'In education, there should be no distinction between high and low status.'
+
 * 贵贱 (guìjiàn) — знатный и незнатный, высокий и низкий статус (вне HSK)
+
+* 贵贱 (guìjiàn) — noble and humble, high and low status (outside HSK)
 
 ---
 
@@ -92,11 +124,15 @@ Source: https://mandarinbean.com/confucius/
 
 Его ученики приходили из самых разных мест и принадлежали к самым разным занятиям.
 
+His students came from all over and worked in every kind of occupation.
+
 ---
 
 孔子教给学生的东西， 很多是关于怎么做人、 怎么与人相处的。
 
 Многое из того, чему Конфуций учил учеников, касалось того, как быть достойным человеком и как ладить с людьми.
+
+Much of what Confucius taught his students was about how to conduct oneself as a person and how to get along with others.
 
 ---
 
@@ -104,7 +140,11 @@ Source: https://mandarinbean.com/confucius/
 
 Центральным понятием его учения была «жэнь» (гуманность, человеколюбие).
 
+His most important idea was 'ren' (benevolence).
+
 * 仁 (rén) — гуманность, человеколюбие (ключевая категория конфуцианства) (вне HSK)
+
+* 仁 (rén) — benevolence, humaneness (core Confucian virtue) (outside HSK)
 
 ---
 
@@ -112,11 +152,15 @@ Source: https://mandarinbean.com/confucius/
 
 Что же такое «жэнь»?
 
+What is 'ren'?
+
 ---
 
 简单来说， 就是心里有别人， 要爱别人、 尊重别人。
 
 Проще говоря, это умение помнить о других в своём сердце, любить и уважать людей.
+
+Put simply, it means keeping others in your heart—loving others and respecting others.
 
 ---
 
@@ -124,7 +168,11 @@ Source: https://mandarinbean.com/confucius/
 
 Однажды ученик спросил его, что есть «жэнь», и он ответил: «Обуздывать себя и поступать в согласии с нормами ритуала — это и есть гуманность».
 
+Once, a student asked him what 'ren' was, and he said: 'Restraining oneself and acting in accordance with ritual propriety is benevolence.'
+
 * 克制 (kèzhì) — сдерживать, обуздывать (HSK 6)
+
+* 克制 (kèzhì) — to restrain, to curb (HSK 6)
 
 ---
 
@@ -132,11 +180,15 @@ Source: https://mandarinbean.com/confucius/
 
 Конфуций также придавал большое значение понятию «ли» (ритуал, благопристойность).
 
+Confucius also emphasized 'li' (ritual propriety).
+
 ---
 
 “ 礼” 不只是礼仪规矩， 更是一种人与人相处的方式。
 
 «Ли» — это не просто правила этикета, а прежде всего способ гармоничного сосуществования людей.
+
+'Li' is not merely ceremonial rules, but a way for people to interact with one another.
 
 ---
 
@@ -144,9 +196,15 @@ Source: https://mandarinbean.com/confucius/
 
 Он считал, что каждый должен осознавать свой долг: родители — любить детей, дети — почитать родителей, правитель — заботиться о народе, а сановники — быть преданными государю.
 
+He believed everyone must understand their own duties: parents should love their children, children should be filial to their parents, rulers should care for the common people, and ministers should be loyal to the ruler.
+
 * 君主 (jūnzhǔ) — правитель, монарх (вне HSK)
 * 臣子 (chénzǐ) — сановник, подданный (вне HSK)
 * 忠诚 (zhōngchéng) — верный, преданный (HSK 6)
+
+* 君主 (jūnzhǔ) — ruler, monarch (outside HSK)
+* 臣子 (chénzǐ) — minister, subject (outside HSK)
+* 忠诚 (zhōngchéng) — loyal, devoted (HSK 6)
 
 ---
 
@@ -154,14 +212,21 @@ Source: https://mandarinbean.com/confucius/
 
 В отношении слов и поступков Конфуций оставил множество наставлений.
 
+In speech and conduct, Confucius offered many teachings.
+
 ---
 
 他说： “ 己所不欲，勿施于人。 ” 意思是自己不愿意接受的事情， 不要强加给别人。
 
 Он говорил: «Чего не желаешь себе, того не делай другим» — то есть не навязывай другим того, чего сам не хотел бы принять.
 
+He said: 'Do not impose on others what you yourself do not desire.' It means things you wouldn't willingly accept yourself, don't force onto others.
+
 * 己所不欲，勿施于人 (jǐ suǒ bù yù, wù shī yú rén) — чего не желаешь себе, не делай другим (вне HSK)
 * 强加 (qiángjiā) — навязывать (вне HSK)
+
+* 己所不欲，勿施于人 (jǐ suǒ bù yù, wù shī yú rén) — do not do to others what you would not wish for yourself (outside HSK)
+* 强加 (qiángjiā) — to impose, to force upon (outside HSK)
 
 ---
 
@@ -169,7 +234,11 @@ Source: https://mandarinbean.com/confucius/
 
 Это изречение по сей день цитируют люди во всём мире.
 
+That saying is still quoted by people all over the world today.
+
 * 引用 (yǐnyòng) — цитировать, ссылаться (HSK 6)
+
+* 引用 (yǐnyòng) — to quote, to cite (HSK 6)
 
 ---
 
@@ -177,11 +246,15 @@ Source: https://mandarinbean.com/confucius/
 
 Он также сказал: «Учиться и время от времени повторять изученное — разве это не радость?» — то есть получать новые знания и регулярно их закреплять — разве не прекрасно?
 
+He also said: 'To learn and repeatedly practice what one has learned—is that not a joy?' It means learning new knowledge and reviewing it often—isn't that a delightful thing?
+
 ---
 
 孔子很希望把自己的想法用在治国上， 让更多人过上好日子。
 
 Конфуций горячо желал воплотить свои идеи в управлении государством, чтобы как можно больше людей жили счастливо.
+
+Confucius hoped deeply to apply his ideas to governing states so more people could live good lives.
 
 ---
 
@@ -189,8 +262,13 @@ Source: https://mandarinbean.com/confucius/
 
 Вместе с учениками он странствовал по разным царствам, побывал во многих землях и излагал свои взгляды местным правителям.
 
+With his students, he traveled from state to state, visiting many places and presenting his proposals to the rulers of each state.
+
 * 周游列国 (zhōuyóu lièguó) — странствовать по разным царствам / странам (вне HSK)
 * 主张 (zhǔzhāng) — взгляды, позиция, отстаивать идею (HSK 6)
+
+* 周游列国 (zhōuyóu lièguó) — to travel around various states / countries (outside HSK)
+* 主张 (zhǔzhāng) — views, stance, to advocate (HSK 6)
 
 ---
 
@@ -198,7 +276,11 @@ Source: https://mandarinbean.com/confucius/
 
 Однако тогдашних правителей куда больше интересовали войны и расширение владений, поэтому к идеям Конфуция они остались равнодушны.
 
+Yet the rulers back then cared more about waging war and expanding territory, and weren't very interested in Confucius's ideas.
+
 * 地盘 (dìpán) — территория, владения (вне HSK)
+
+* 地盘 (dìpán) — territory, domain (outside HSK)
 
 ---
 
@@ -206,11 +288,15 @@ Source: https://mandarinbean.com/confucius/
 
 В пути Конфуций столкнулся с множеством тягот: порой его преследовали, порой ему нечего было есть.
 
+Confucius ran into many hardships on the road—sometimes chased by people, sometimes without food to eat.
+
 ---
 
 但他从不放弃自己的理想。
 
 Но он никогда не отказывался от своих идеалов.
+
+Even so, he never gave up his ideals.
 
 ---
 
@@ -218,13 +304,19 @@ Source: https://mandarinbean.com/confucius/
 
 Спустя более десяти лет странствий Конфуций вернулся на родину и полностью посвятил себя упорядочению древних книг и обучению учеников.
 
+After more than ten years of traveling from state to state, Confucius returned to his homeland and devoted himself to compiling ancient books and teaching students.
+
 ---
 
 他把古代的诗歌、 历史文献整理成书， 还编写了一本历史书叫《 春秋》 。
 
 Он собрал и отредактировал древние стихи и исторические памятники, а также составил летопись под названием «Чуньцю» («Вёсны и Осени»).
 
+He organized ancient poetry and historical records into books, and also compiled a history book called the Spring and Autumn Annals.
+
 * 文献 (wénxiàn) — письменные памятники, исторические документы (HSK 6)
+
+* 文献 (wénxiàn) — written records, historical documents (HSK 6)
 
 ---
 
@@ -232,11 +324,15 @@ Source: https://mandarinbean.com/confucius/
 
 Эти труды впоследствии стали бесценным достоянием китайской культуры.
 
+These books later became treasured wealth of Chinese culture.
+
 ---
 
 孔子活到70 多岁。
 
 Конфуций прожил более 70 лет.
+
+Confucius lived to over 70 years old.
 
 ---
 
@@ -244,7 +340,11 @@ Source: https://mandarinbean.com/confucius/
 
 Когда он скончался, ученики глубоко скорбели: многие построили хижины возле его могилы и прожили там, соблюдая трёхлетний траур.
 
+When he passed away, his students were all heartbroken; many built huts beside his grave and lived there, observing mourning for three years.
+
 * 守孝 (shǒuxiào) — соблюдать траур (по родителям или учителю) (вне HSK)
+
+* 守孝 (shǒuxiào) — to observe mourning (for parents or a teacher) (outside HSK)
 
 ---
 
@@ -252,7 +352,11 @@ Source: https://mandarinbean.com/confucius/
 
 Позднее ученики записали изречения Конфуция и составили книгу — «Лунь юй» («Беседы и суждения»).
 
+Later, his students wrote down the words Confucius normally spoke and compiled them into a book—The Analects.
+
 * 论语 (Lúnyǔ) — «Лунь юй» («Беседы и суждения» Конфуция) (вне HSK)
+
+* 论语 (Lúnyǔ) — The Analects of Confucius (outside HSK)
 
 ---
 
@@ -260,7 +364,11 @@ Source: https://mandarinbean.com/confucius/
 
 Хотя эта книга невелика по объёму, слова в ней передаются уже более двух тысяч лет, и их до сих пор читают множество людей.
 
+Though this book is not thick, the sayings inside have been passed down for over two thousand years, and many people still read it today.
+
 * 流传 (liúchuán) — передаваться из поколения в поколение, бытовать (HSK 6)
+
+* 流传 (liúchuán) — to be handed down, to circulate (HSK 6)
 
 ---
 
@@ -268,13 +376,19 @@ Source: https://mandarinbean.com/confucius/
 
 После смерти Конфуция его учение приобретало всё большее значение.
 
+After Confucius passed away, his ideas grew increasingly valued.
+
 ---
 
 汉朝的时候， 皇帝把儒家思想作为国家的指导思想。
 
 Во времена династии Хань император утвердил конфуцианство в качестве государственной идеологии.
 
+During the Han Dynasty, the emperor adopted Confucian thought as the guiding ideology of the state.
+
 * 儒家 (Rújiā) — конфуцианство, конфуцианская школа (вне HSK)
+
+* 儒家 (Rújiā) — Confucianism, Confucian school (outside HSK)
 
 ---
 
@@ -282,13 +396,19 @@ Source: https://mandarinbean.com/confucius/
 
 С тех пор книги Конфуция стали обязательными учебниками для всех образованных людей, а государственные экзамены строились преимущественно на них.
 
+From then on, Confucius's books became required textbooks for scholars, and imperial exams tested mainly this material.
+
 ---
 
 现在， 世界上很多国家都建立了“ 孔子学院” ， 教外国人学中文、 了解中国文化。
 
 Сегодня во многих странах мира открыты Институты Конфуция, где иностранцев обучают китайскому языку и знакомят с китайской культурой.
 
+Nowadays, many countries around the world have established 'Confucius Institutes' to teach foreigners Chinese and help them understand Chinese culture.
+
 * 孔子学院 (Kǒngzǐ Xuéyuàn) — Институт Конфуция (вне HSK)
+
+* 孔子学院 (Kǒngzǐ Xuéyuàn) — Confucius Institute (outside HSK)
 
 ---
 
@@ -296,7 +416,11 @@ Source: https://mandarinbean.com/confucius/
 
 Изречения Конфуция — например, «Если идут трое, среди них непременно найдётся мой учитель» — напоминают нам учиться у окружающих, а «Повторяя старое, познавать новое» говорит о важности правильного метода учёбы.
 
+Sayings of Confucius—such as 'When three walk together, there is surely one who can be my teacher' (among three people walking together, there is definitely someone I can learn from), reminding us to learn from others; and 'Reviewing the old to gain new insights' (revisiting old knowledge brings new discoveries), telling us that study methods matter.
+
 * 温故而知新 (wēngù ér zhīxīn) — повторяя старое, открывать новое (вне HSK)
+
+* 温故而知新 (wēngù ér zhīxīn) — by reviewing the old, one gains new insights (outside HSK)
 
 ---
 
@@ -304,11 +428,15 @@ Source: https://mandarinbean.com/confucius/
 
 Конфуций был обычным человеком, но всю жизнь стремился к знаниям и идеалам, стараясь сделать мир лучше.
 
+Confucius was an ordinary person, yet he spent his whole life pursuing knowledge and ideals, striving to make the world better.
+
 ---
 
 他不只是个历史人物， 更像一位永远活在书里的老师， 随时给我们提醒和帮助。
 
 Он не просто историческая фигура, а скорее учитель, вечно живущий на страницах книг и готовый в любой момент дать нам совет и поддержку.
+
+He is not just a historical figure, but more like a teacher living forever inside books, ready anytime to remind and help us.
 
 ---
 

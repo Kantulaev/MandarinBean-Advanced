@@ -1,8 +1,8 @@
 # The Hanging Temple
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/The_Hanging_Temple_-_6097.mp3)
+🎧 [Audio](137%20-%20The%20Hanging%20Temple.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/The_Hanging_Temple_-_6097.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/The_Hanging_Temple_-_6097.mp3"></audio>
+<audio controls src="137%20-%20The%20Hanging%20Temple.mp3"></audio>
 
 Source: https://mandarinbean.com/the-hanging-temple/
 
@@ -12,7 +12,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Висячий монастырь (Сюанькунсы) расположен в ущелье Цзиньлунся у подножия Северного пика Хэншань, примерно в 80 километрах от города Датун; по преданию, его построил монах Ляожань при династии Северная Вэй более 1400 лет назад.
 
+Located in Jinlong Gorge at the foot of Mount Heng (the Northern Sacred Mountain) about 80 kilometers from Datong City, the Hanging Temple is said to have been built by a monk named Liaoran during the Northern Wei Dynasty and has a history of over 1,400 years.
+
 * 悬空 (xuánkōng) — висеть в воздухе, парить над пропастью (вне HSK)
+
+* 悬空 (xuánkōng) — suspended in midair, hanging over a chasm (outside HSK)
 
 ---
 
@@ -20,9 +24,15 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Горы здесь круты и обрывисты, с обеих сторон вздымаются стометровые отвесные утёсы, словно обрубленные топором, и Висячий монастырь возведён прямо на этом обрыве — кажется, будто он приклеен к скале, создавая ощущение чего-то недосягаемого.
 
+The mountains here are steep and precipitous, flanked by sheer hundred-meter cliffs that look cut by an axe or carved by a knife; the Hanging Temple is built right onto this cliff—or rather looks as if pasted onto the cliff—giving an impression of being within sight yet out of reach.
+
 * 陡峻 (dǒujùn) — крутой и обрывистый (вне HSK)
 * 斧劈刀削 (fǔpī dāoxiāo) — словно обрубленный топором и обтёсанный ножом (о крутых скалах) (вне HSK)
 * 可望而不可即 (kěwàng ér bùkějì) — недосягаемый, видимый, но недоступный (вне HSK)
+
+* 陡峻 (dǒujùn) — steep and sheer (outside HSK)
+* 斧劈刀削 (fǔpī dāoxiāo) — as if hacked by an axe and carved by a knife (of sheer cliffs) (outside HSK)
+* 可望而不可即 (kěwàng ér bùkějì) — visible yet unattainable (outside HSK)
 
 ---
 
@@ -30,8 +40,13 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Если поднять взгляд, видны лишь ярусы павильонов и храмов, которые подпирают всего десяток с лишним тонких, словно палочки для еды, деревянных столбов.
 
+Looking up, one sees tier upon tier of halls and pavilions held up only by a dozen or so wooden pillars as thin as chopsticks.
+
 * 层层叠叠 (céngcéng diédié) — расположенный ярусами, нагромождённый друг на друга (вне HSK)
 * 殿阁 (diàngé) — храмовые павильоны и залы (вне HSK)
+
+* 层层叠叠 (céngcéng diédié) — tiered, stacked layer upon layer (outside HSK)
+* 殿阁 (diàngé) — temple halls and pavilions (outside HSK)
 
 ---
 
@@ -39,7 +54,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Пословица гласит: «Высокие терема строят на ровной земле», но Висячий монастырь бросил вызов этому правилу.
 
+As the saying goes: "Tall buildings rise from flat ground." Yet the Hanging Temple goes completely the opposite way.
+
 * 反其道而行之 (fǎn qí dào ér xíng zhī) — поступать прямо противоположным образом (вне HSK)
+
+* 反其道而行之 (fǎn qí dào ér xíng zhī) — to do the exact opposite (outside HSK)
 
 ---
 
@@ -47,7 +66,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Хотя с первого взгляда монастырь кажется шаткой, опасной постройкой, любопытство и дух приключений заставляют каждого набраться смелости и переступить его порог.
 
+Although the Hanging Temple's first impression is that of a precarious building, out of curiosity and an impulse for adventure, anyone is willing to pluck up courage and step through its gate.
+
 * 危楼 (wēilóu) — высокое/опасное строение, шаткая башня (вне HSK)
+
+* 危楼 (wēilóu) — tall/precarious tower, towering structure (outside HSK)
 
 ---
 
@@ -55,8 +78,13 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Ступая на галереи, соединяющие павильоны, посетители невольно приподнимаются на носки, затаивают дыхание и осторожно ступают по доскам, словно идут по тонкому первому льду, боясь, что от тяжёлого шага монастырь обрушится.
 
+Stepping onto the corridors connecting the halls, people instinctively rise onto their tiptoes, hold their breath, and tread cautiously across the wooden planks, as if walking on a freshly frozen river—afraid a heavy step might bring the temple crashing down.
+
 * 殿宇 (diànyǔ) — храмовые постройки (вне HSK)
 * 屏住呼吸 (bǐngzhù hūxī) — затаить дыхание (вне HSK)
+
+* 殿宇 (diànyǔ) — temple buildings (outside HSK)
+* 屏住呼吸 (bǐngzhù hūxī) — to hold one's breath (outside HSK)
 
 ---
 
@@ -64,7 +92,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Если выглянуть наружу, видно, что парящие в воздухе переходы держатся лишь на нескольких вертикальных и поперечных брусьях.
 
+Leaning sideways to look out and up, one sees the suspended corridors supported only by a few vertical posts and horizontal beams.
+
 * 凌空 (língkōng) — парить в воздухе, высоко в небе (вне HSK)
+
+* 凌空 (língkōng) — soaring in midair, high in the sky (outside HSK)
 
 ---
 
@@ -72,7 +104,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Эти поперечные балки называют «железными коромыслами»: их вытёсывали квадратного сечения из местной тсуги (железной сосны) и глубоко вбивали прямо в скальную породу.
 
+These horizontal beams, also called "iron shoulder poles," are square wooden beams processed from local iron-fir wood and driven deeply into the rock.
+
 * 铁杉 (tiěshān) — тсуга, железная сосна (вне HSK)
+
+* 铁杉 (tiěshān) — hemlock (iron pine) (outside HSK)
 
 ---
 
@@ -80,9 +116,15 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Говорят, балки пропитывали тунговым маслом, поэтому они не боятся термитов и не подвержены гниению.
 
+It is said the wooden beams were soaked in tung oil, so they are resistant to termites and also protected against decay.
+
 * 桐油 (tóngyóu) — тунговое масло (вне HSK)
 * 白蚁 (báiyǐ) — термит (вне HSK)
 * 防腐 (fángfǔ) — предохранять от гниения, антисептический (вне HSK)
+
+* 桐油 (tóngyóu) — tung oil (outside HSK)
+* 白蚁 (báiyǐ) — termite (outside HSK)
+* 防腐 (fángfǔ) — to prevent rot, antiseptic (outside HSK)
 
 ---
 
@@ -90,7 +132,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 На самом деле монастырь держится в воздухе не только благодаря «железным коромыслам» — огромную роль играют и вертикальные столбы.
 
+Actually, the Hanging Temple can stay suspended in midair not only thanks to the "iron shoulder poles"—the pillars also rendered great service.
+
 * 汗马功劳 (hànmǎ gōngláo) — огромные заслуги, выдающийся вклад (вне HSK)
+
+* 汗马功劳 (hànmǎ gōngláo) — outstanding contributions, great merits (outside HSK)
 
 ---
 
@@ -98,13 +144,19 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Точка опоры каждого столба тщательно рассчитана, чтобы надёжно удерживать весь комплекс.
 
+Every placement point for these pillars was carefully calculated to ensure they can support the entire Hanging Temple.
+
 ---
 
 据说，有的木柱起承重作用；有的是用来平衡楼阁的高低；有的要有一定重量加在上面，才能够发挥它的支撑作用，如果空无一物，它就无所借力而身不由己了。
 
 Говорят, одни столбы несут основную нагрузку, другие выравнивают высоту павильонов, а третьи включаются в работу лишь под определённым весом сверху — без нагрузки они словно не находят опоры и остаются свободными.
 
+It is said some wooden posts carry weight; some balance the differing heights of the pavilions; and some need weight pressed down on top of them before they can exert their supporting effect—if completely unweighted, they have nothing to brace against and lose stability.
+
 * 承重 (chéngzhòng) — нести весовую нагрузку, несущий (вне HSK)
+
+* 承重 (chéngzhòng) — load-bearing (outside HSK)
 
 ---
 
@@ -112,8 +164,13 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 При строительстве монастыря зодчие умело приспособились к местности, максимально использовав естественные очертания скалы для планировки всех построек — замысел поражает искусностью.
 
+When building the Hanging Temple, builders adapted to local conditions, making full use of the cliff's natural contours to lay out and construct every part of the temple in an extraordinarily ingenious design.
+
 * 因地制宜 (yīndì zhìyí) — действовать сообразно местным условиям (вне HSK)
 * 峭壁 (qiàobì) — отвесная скала, крутой утёс (вне HSK)
+
+* 因地制宜 (yīndì zhìyí) — to adapt measures to local conditions (outside HSK)
+* 峭壁 (qiàobì) — sheer cliff, crag (outside HSK)
 
 ---
 
@@ -121,7 +178,11 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Например, в Зале Трёх Правителей — одном из двух крупнейших сооружений монастыря — применили принцип «заимствования пространства у скалы»: передняя часть представляет собой деревянную постройку, а сзади в скале вырублены глубокие ниши-пещеры, благодаря чему зал выглядит удивительно просторным.
 
+For example, the Hall of the Three Officials, one of the two largest buildings in the temple, applied the principle of carving space out of the rock face: the front is a wooden structure, while many grottoes were carved into the cliff behind, making the hall very spacious.
+
 * 石窟 (shíkū) — вырубленный в скале грот, пещерный зал (вне HSK)
+
+* 石窟 (shíkū) — rock-cut grotto, cave hall (outside HSK)
 
 ---
 
@@ -129,8 +190,13 @@ Source: https://mandarinbean.com/the-hanging-temple/
 
 Остальные залы монастыря в основном миниатюрны и изящны, небольшой глубины, и статуи внутри них также выполнены в уменьшенном масштабе.
 
+Most other halls of the Hanging Temple are compact and exquisite, with shallow depth, and the statues inside are also scaled down accordingly.
+
 * 小巧玲珑 (xiǎoqiǎo línglóng) — миниатюрный и изящный (вне HSK)
 * 进深 (jìnshēn) — глубина помещения/здания (вне HSK)
+
+* 小巧玲珑 (xiǎoqiǎo línglóng) — compact and exquisite (outside HSK)
+* 进深 (jìnshēn) — depth of a room/building (outside HSK)
 
 ---
 

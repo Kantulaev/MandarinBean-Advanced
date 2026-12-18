@@ -1,8 +1,8 @@
 # Xiao Wang’s Healthy Life
 
-🎧 [Audio](https://traffic.libsyn.com/secure/learnchinese/4193.mp3)
+🎧 [Audio](135%20-%20Xiao%20Wang%E2%80%99s%20Healthy%20Life.mp3) · [online](https://traffic.libsyn.com/secure/learnchinese/4193.mp3)
 
-<audio controls src="https://traffic.libsyn.com/secure/learnchinese/4193.mp3"></audio>
+<audio controls src="135%20-%20Xiao%20Wang%E2%80%99s%20Healthy%20Life.mp3"></audio>
 
 Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
@@ -12,13 +12,19 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Сейчас ритм жизни людей становится всё стремительнее.
 
+Nowadays, people's lives are becoming faster and faster.
+
 ---
 
 很多人因为每天工作很忙，没有时间自己做饭，经常点外卖或者去外面的饭馆吃东西。
 
 Многие из-за большой занятости на работе не успевают готовить сами и часто заказывают доставку или едят в кафе.
 
+Because many people are very busy with work every day and have no time to cook for themselves, they often order takeout or eat at restaurants outside.
+
 * 外卖 (wàimài) — доставка еды, еда на вынос (вне HSK)
+
+* 外卖 (wàimài) — food delivery, takeout (outside HSK)
 
 ---
 
@@ -26,11 +32,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Хотя это и удобно, постоянное питание вне дома сильно влияет на здоровье.
 
+Although this is convenient, eating out for a long time has a huge impact on one's health.
+
 ---
 
 我的同事小王以前就是一个非常喜欢吃外卖的人。
 
 Мой коллега Сяо Ван раньше как раз очень любил заказывать доставку.
+
+My colleague Xiao Wang used to be someone who really loved eating takeout.
 
 ---
 
@@ -38,11 +48,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Каждый день в обед он ел на работе хлеб и пирожные, запивая всё большим стаканом сладкого напитка.
 
+Every noon at the company he would eat bread and cake, and also drink a big cup of sweet beverage.
+
 ---
 
 晚上在办公室工作的时候，他也会点外卖。
 
 Когда вечером он задерживался в офисе, то тоже заказывал еду.
+
+When working in the office in the evening, he would also order takeout.
 
 ---
 
@@ -50,7 +64,11 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Поначалу ему казалось, что это здорово: и время экономит, и вкусно.
 
+At the beginning, he felt this was great—not only did it save time, it was also delicious.
+
 * 节省 (jiéshěng) — экономить (HSK 5)
+
+* 节省 (jiéshěng) — to save (HSK 5)
 
 ---
 
@@ -58,13 +76,19 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Однако через несколько месяцев он заметил, что поправился, постоянно чувствует усталость и стал часто простужаться и болеть.
 
+However, a few months later, he found that he had gained weight, always felt tired, and often caught colds and got sick.
+
 ---
 
 去医院检查以后，医生告诉他，他的身体出现了一些问题，必须改变现在的饮食习惯。
 
 После обследования в больнице врач сказал ему, что у него появились проблемы со здоровьем и нужно обязательно менять пищевые привычки.
 
+After going to the hospital for an exam, the doctor told him that his body was showing some problems and he must change his current eating habits.
+
 * 饮食 (yǐnshí) — питание, рацион (HSK 5)
+
+* 饮食 (yǐnshí) — diet, food (HSK 5)
 
 ---
 
@@ -72,11 +96,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Прислушавшись к врачу, Сяо Ван решил начать здоровый образ жизни.
 
+After listening to the doctor, Xiao Wang decided to start living a healthy life.
+
 ---
 
 他把以前喜欢的甜饮料换成了绿茶和水。
 
 Он заменил любимые раньше сладкие напитки на зелёный чай и воду.
+
+He replaced the sweet drinks he used to like with green tea and water.
 
 ---
 
@@ -84,11 +112,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Каждый день после работы он заходит в супермаркет за свежими овощами, фруктами и мясом и готовит дома сам.
 
+Every day after getting off work, he would go to the supermarket to buy fresh vegetables, fruit, and meat, and go home to cook for himself.
+
 ---
 
 除了自己做饭，他还开始锻炼身体，每个周末都去公园跑步、骑自行车。
 
 Помимо домашней готовки, он начал заниматься спортом — каждые выходные бегает и катается на велосипеде в парке.
+
+Besides cooking for himself, he also started exercising, going to the park to run and ride a bicycle every weekend.
 
 ---
 
@@ -96,11 +128,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Прошло полгода, и с Сяо Ваном произошли заметные перемены.
 
+Half a year passed, and big changes took place in Xiao Wang's body.
+
 ---
 
 他不仅变瘦了，而且每天看起来都很高兴，工作也做得更好了。
 
 Он не только похудел, но и каждый день выглядит радостным, а дела на работе пошли ещё лучше.
+
+Not only did he slim down, he also looked happy every day, and he did his job even better.
 
 ---
 
@@ -108,11 +144,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 Он часто говорит нам: «Здоровье — самое главное. Нужно каждый день нормально питаться и беречь себя. Если заболеешь, никакие деньги не помогут».
 
+He often told us: 'Health is the most important thing. We must eat properly every day and pay more attention to our bodies. If your body gets sick, having even more money is useless.'
+
 ---
 
 现在，受到小王的影响，我们办公室的很多人也开始注意饮食了。
 
 Теперь под влиянием Сяо Вана многие в нашем офисе тоже стали следить за питанием.
+
+Now, influenced by Xiao Wang, many people in our office have also started paying attention to their diet.
 
 ---
 
@@ -120,11 +160,15 @@ Source: https://mandarinbean.com/xiao-wangs-healthy-life/
 
 В обеденный перерыв коллеги часто болтают за домашними обедами, принесёнными с собой.
 
+During the lunch break, everyone often eats homemade lunches while chatting.
+
 ---
 
 好的生活习惯不但可以带给自己好处，还可以帮助别人。
 
 Хорошие привычки приносят пользу не только самому человеку, но и вдохновляют окружающих.
+
+Good lifestyle habits can not only bring benefits to yourself, but also help others.
 
 ---
 
